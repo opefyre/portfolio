@@ -204,25 +204,37 @@ function TickerDriver({ onSlow }: { onSlow: () => void }) {
     let clock = 0;
     let last = 0;
     let stopped = false;
-    const overBudget = createRenderBudget();
+    let overBudget = createRenderBudget();
+    let lastFrame = 0;
+    const pauseBudget = () => {
+      if (lastFrame) overBudget = createRenderBudget();
+      lastFrame = 0;
+      last = 0;
+    };
     const tick = (time: number) => {
-      if (stopped || document.hidden) return;
+      if (stopped) return;
+      if (document.hidden) { pauseBudget(); return; }
+      const needed = anyAnchorNear() || lensStore.placement.visible || glImagesActive();
+      if (!needed || (lensStore.reducedMotion && !lensStore.dirty)) { pauseBudget(); return; }
       const real = last ? time - last : 1 / 60;
       last = time;
-      const needed = anyAnchorNear() || lensStore.placement.visible || glImagesActive();
-      if (!needed) return;
-      if (lensStore.reducedMotion && !lensStore.dirty) return;
       lensStore.dirty = false;
       clock += Math.min(Math.max(real, 0), 1 / 30);
       const start = performance.now();
+      const interval = lastFrame ? start - lastFrame : 0;
+      lastFrame = start;
       advance(clock);
-      if (overBudget(performance.now() - start)) {
+      if (overBudget(performance.now() - start, interval)) {
         stopped = true;
         onSlow();
       }
     };
+    document.addEventListener("visibilitychange", pauseBudget);
     gsap.ticker.add(tick);
-    return () => gsap.ticker.remove(tick);
+    return () => {
+      document.removeEventListener("visibilitychange", pauseBudget);
+      gsap.ticker.remove(tick);
+    };
   }, [advance, onSlow]);
   return null;
 }
