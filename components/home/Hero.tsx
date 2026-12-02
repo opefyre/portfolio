@@ -17,7 +17,7 @@ const rand = (i: number) => {
 };
 
 export function Hero() {
-  preload("/lens/lens-still.webp", { as: "image", fetchPriority: "high" });
+  preload("/lens/lens-still.avif", { as: "image", type: "image/avif", fetchPriority: "high" });
   const root = useRef<HTMLElement>(null);
 
   useLayoutEffect(() => {
