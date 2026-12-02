@@ -497,7 +497,7 @@ html[data-js] .gl-image[data-inview="true"]:not([data-gl="ready"]) img {
 .hero-lens-art img {
   display: block;
   width: 100%;
-  height: 100%;
+  height: auto;
 }
 html[data-lens-frame="ready"]:not([data-lens="fallback"]) .hero-lens-art {
   display: none;
