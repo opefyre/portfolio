@@ -20,7 +20,9 @@ function webgl2Available() {
 function probeWebgl2() {
   try {
     const c = document.createElement("canvas");
-    const gl = c.getContext("webgl2");
+    // Keep the existing still when the browser flags a slow graphics path,
+    // such as software rendering. A context alone does not mean responsive 3D.
+    const gl = c.getContext("webgl2", { failIfMajorPerformanceCaveat: true });
     if (!gl) return false;
     gl.getExtension("WEBGL_lose_context")?.loseContext();
     return true;
