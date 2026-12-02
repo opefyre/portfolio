@@ -8,6 +8,22 @@ const sitemap = readFileSync(path.join(out, "sitemap.xml"), "utf8");
 const decode = (text) => text.replace(/&(amp|quot|apos|lt|gt);/g, (_, name) => ({ amp: "&", quot: '"', apos: "'", lt: "<", gt: ">" })[name]);
 const urls = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map((match) => decode(match[1]));
 const errors = [];
+const sitemapDates = new Map();
+for (const [, entry] of sitemap.matchAll(/<url>([\s\S]*?)<\/url>/g)) {
+  const url = decode(entry.match(/<loc>(.*?)<\/loc>/)?.[1] ?? "");
+  const modified = entry.match(/<lastmod>(.*?)<\/lastmod>/)?.[1];
+  if (!modified) continue; // Optional when no reliable content date exists.
+  const day = modified.slice(0, 10);
+  const parsedDay = Date.parse(day);
+  const time = Date.parse(modified);
+  // Allow today's date-only editorial records across time zones.
+  if (!/^\d{4}-\d{2}-\d{2}(?:T.+(?:Z|[+-]\d{2}:\d{2}))?$/.test(modified) ||
+      !Number.isFinite(parsedDay) || new Date(parsedDay).toISOString().slice(0, 10) !== day ||
+      !Number.isFinite(time) || time > Date.now() + 24 * 60 * 60 * 1000) {
+    errors.push(`${url}: invalid or future sitemap modification date`);
+  }
+  sitemapDates.set(url, modified);
+}
 const titles = new Set();
 const descriptions = new Set();
 
@@ -43,6 +59,9 @@ for (const url of urls) {
     catch { errors.push(`${url}: invalid structured data JSON`); continue; }
     const visit = (value) => {
       if (!value || typeof value !== "object") return;
+      if (["Article", "BlogPosting"].includes(value["@type"]) && sitemapDates.get(url)?.slice(0, 10) !== value.dateModified?.slice(0, 10)) {
+        errors.push(`${url}: sitemap date differs from article modification date`);
+      }
       if (value["@type"] === "VideoObject") {
         if (!value.name || !value.thumbnailUrl || !value.uploadDate || Number.isNaN(Date.parse(value.uploadDate))) errors.push(`${url}: incomplete video name, thumbnail or upload date`);
         if (!value.contentUrl && !value.embedUrl) errors.push(`${url}: video has no content file or player URL`);
