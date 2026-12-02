@@ -19,13 +19,14 @@ function noteImages(html: string) {
  * automatically. /lab is excluded (dev only, disallowed in robots.txt).
  */
 export default function sitemap(): MetadataRoute.Sitemap {
-  const now = new Date();
   const notes = getNotes();
-  const latestNote = notes.length ? new Date(`${notes.map(n => n.updated).sort().at(-1)}T12:00:00Z`) : now;
+  const latestNote = notes.length ? new Date(`${notes.map(n => n.updated).sort().at(-1)}T12:00:00Z`) : undefined;
+
+  // Only emit dates recorded against content. A rebuild (including the daily
+  // Instagram refresh) does not establish that every page changed.
 
   const home: Entry = {
     url: abs("/"),
-    lastModified: now,
     changeFrequency: "weekly",
     priority: 1,
     images: [abs(ogImage.url), ...works.filter((w) => w.featured).map((w) => abs(w.image.src))],
@@ -33,7 +34,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const workPages: Entry[] = works.map((w) => ({
     url: abs(`/work/${w.slug}/`),
-    lastModified: now,
     changeFrequency: "monthly",
     priority: w.featured ? 0.8 : 0.7,
     images: [w.image, ...w.gallery].map((g) => abs(g.src)),
@@ -41,7 +41,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const about: Entry = {
     url: abs("/about/"),
-    lastModified: now,
     changeFrequency: "monthly",
     priority: 0.8,
     images: [abs("/about/portrait.webp")],
