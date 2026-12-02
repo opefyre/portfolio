@@ -9,7 +9,7 @@ import { LensAnchor } from "@/components/lens/LensAnchor";
 import { GLImage } from "@/components/media/GLImage";
 import { SocialLinks } from "@/components/site/SocialLinks";
 import { author, site } from "@/content/site";
-import { videos, videoUrl } from "@/content/videos";
+import { videos } from "@/content/videos";
 import { getNote, getNotes } from "@/lib/notes";
 
 export const dynamicParams = false;
@@ -126,7 +126,6 @@ export default async function NotePage({ params }: Params) {
         description: `${videos[id].title}. A Vrolen video referenced in "${n.title}".`,
         thumbnailUrl: `${site.url}/notes/videos/${id}.webp`,
         uploadDate: videos[id].uploaded,
-        contentUrl: videoUrl(id),
         embedUrl: `https://www.youtube-nocookie.com/embed/${id}`,
         publisher: { "@type": "Organization", name: "Vrolen", url: "https://vrolen.com" },
       })),

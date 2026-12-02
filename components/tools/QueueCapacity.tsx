@@ -1,6 +1,7 @@
 'use client';
 import {Component,useEffect,useId,useMemo,useRef,useState,type ReactNode} from 'react';
 import dynamic from 'next/dynamic';
+import { DeferredScene } from './DeferredScene';
 import Link from 'next/link';
 import {queueSchedule,queueSnapshot,queuePlot,type QueueSchedule} from './queue-capacity-model';
 import {advancePlayback} from './batch-flow-playback';
@@ -11,7 +12,7 @@ const num=(n:number)=>Number.isInteger(n)?String(n):n.toFixed(1);
 class Boundary extends Component<{children:ReactNode},{failed:boolean}>{state={failed:false};static getDerivedStateFromError(){return{failed:true};}render(){return this.state.failed?<p className="bf-loading">The 3D view is unavailable. The counts and chart still work.</p>:this.props.children;}}
 function Row({schedule,time,group,reduced}:{schedule:QueueSchedule;time:number;group:number;reduced:boolean}){
  const s=queueSnapshot(schedule,time),even=group===1;
- return <section className={`bf-lane ${even?'copper':'blue'}`} aria-label={even?'Even arrivals':'Grouped arrivals'}><header><div><p className="bf-row-tag">{even?'Top / evenly spaced':'Bottom / grouped'}</p><h2>{even?'One every '+num(60/schedule.jobs.length)+' min':group+' arrive together'}</h2></div><span className="qc-arrived">{s.arrived} / {schedule.jobs.length} arrived</span></header><div className="qc-stations"><span>Waiting</span><span>Workbench<small>{s.busy?'Working':'Idle'}</small></span><span>Finished</span></div><div className="bf-scene"><Boundary><Scene schedule={schedule} time={time} color={even?'#b87754':'#4b8ca3'} reduced={reduced}/></Boundary></div><dl className="qc-counts"><div><dt>Waiting now</dt><dd>{s.waiting}</dd></div><div><dt>Finished</dt><dd>{s.completed} <small>/ {schedule.jobs.length}</small></dd></div><div><dt>Longest wait so far</dt><dd>{num(s.longestWait)} <small>min</small></dd></div></dl></section>;
+ return <section className={`bf-lane ${even?'copper':'blue'}`} aria-label={even?'Even arrivals':'Grouped arrivals'}><header><div><p className="bf-row-tag">{even?'Top / evenly spaced':'Bottom / grouped'}</p><h2>{even?'One every '+num(60/schedule.jobs.length)+' min':group+' arrive together'}</h2></div><span className="qc-arrived">{s.arrived} / {schedule.jobs.length} arrived</span></header><div className="qc-stations"><span>Waiting</span><span>Workbench<small>{s.busy?'Working':'Idle'}</small></span><span>Finished</span></div><DeferredScene><Boundary><Scene schedule={schedule} time={time} color={even?'#b87754':'#4b8ca3'} reduced={reduced}/></Boundary></DeferredScene><dl className="qc-counts"><div><dt>Waiting now</dt><dd>{s.waiting}</dd></div><div><dt>Finished</dt><dd>{s.completed} <small>/ {schedule.jobs.length}</small></dd></div><div><dt>Longest wait so far</dt><dd>{num(s.longestWait)} <small>min</small></dd></div></dl></section>;
 }
 export function QueueCapacity({hero}:{hero:ReactNode}){
  const id=useId(),[count,setCount]=useState(10),[duration,setDuration]=useState(5),[group,setGroup]=useState<2|4>(4),[playhead,setPlayhead]=useState(0),[running,setRunning]=useState(false),[speed,setSpeed]=useState(1),[reduced,setReduced]=useState(false);

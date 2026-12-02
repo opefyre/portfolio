@@ -37,6 +37,21 @@ for (const url of urls) {
   if (!/<h1\b[^>]*>[\s\S]*?\S[\s\S]*?<\/h1>/.test(html)) errors.push(`${url}: no populated h1`);
   if (meta("robots").some((tag) => /noindex/.test(tag.content))) errors.push(`${url}: sitemap page is noindex`);
   for (const key of ["og:title", "og:description", "og:type", "og:url", "og:image", "twitter:card", "twitter:title", "twitter:description"]) requireMeta(key);
+  for (const script of html.matchAll(/<script\b[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)) {
+    let data;
+    try { data = JSON.parse(script[1]); }
+    catch { errors.push(`${url}: invalid structured data JSON`); continue; }
+    const visit = (value) => {
+      if (!value || typeof value !== "object") return;
+      if (value["@type"] === "VideoObject") {
+        if (!value.name || !value.thumbnailUrl || !value.uploadDate || Number.isNaN(Date.parse(value.uploadDate))) errors.push(`${url}: incomplete video name, thumbnail or upload date`);
+        if (!value.contentUrl && !value.embedUrl) errors.push(`${url}: video has no content file or player URL`);
+        if (value.contentUrl && /^https?:\/\/(?:www\.)?(?:youtube\.com\/watch|youtu\.be\/)/.test(value.contentUrl)) errors.push(`${url}: video contentUrl points to a watch page instead of video bytes; use embedUrl`);
+      }
+      for (const child of Object.values(value)) visit(child);
+    };
+    visit(data);
+  }
 }
 
 if (!urls.length) errors.push("Sitemap contains no pages");

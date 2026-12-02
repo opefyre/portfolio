@@ -2,6 +2,7 @@
 
 import { Component, useEffect, useId, useMemo, useRef, useState, type ReactNode } from 'react';
 import dynamic from 'next/dynamic';
+import { DeferredScene } from './DeferredScene';
 import Link from 'next/link';
 import { itemState, scheduleFlow, type FlowSchedule, type TransferSize } from './batch-flow-model';
 import './batch-flow.css';
@@ -39,7 +40,7 @@ function Lane({ schedule, time, fixed, reduced }: {
       return <span key={station}>Step {station+1}<small>{stage[0].end-stage[0].start} min / piece<br/>{time === 0 ? 'Not started' : active ? 'Working' : complete ? 'Done' : 'Waiting'}</small></span>;
     })}<span>Finished</span></div>
     <p className="bf-pallet-help"><span>Moving press = working now.</span></p>
-    <div className="bf-scene"><SceneBoundary><Scene schedule={schedule} time={time} color={fixed ? '#b87754' : '#4b8ca3'} reduced={reduced}/></SceneBoundary></div>
+    <DeferredScene><SceneBoundary><Scene schedule={schedule} time={time} color={fixed ? '#b87754' : '#4b8ca3'} reduced={reduced}/></SceneBoundary></DeferredScene>
     <div className="bf-lane-bottom">
       <p className="bf-live-note">{time === 0 ? '10 pieces ready' : done === 10 ? 'All 10 pieces finished' : `${waiting} ${waiting === 1 ? 'piece waiting' : 'pieces waiting'} between steps`}</p>
       <dl><div><dt>First piece finished</dt><dd>{time >= schedule.first ? `${number(schedule.first)} min` : 'Not yet'}</dd></div><div><dt>All 10 finished</dt><dd>{time >= schedule.finish ? `${number(schedule.finish)} min` : 'Not yet'}</dd></div></dl>
