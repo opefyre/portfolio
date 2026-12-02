@@ -488,6 +488,7 @@ html[data-js] .gl-image[data-inview="true"]:not([data-gl="ready"]) img {
 /* No WebGL: a still of the lens in the hero, and fragments printed as text  */
 /* ------------------------------------------------------------------------ */
 
+html:not([data-lens-frame="ready"]) [data-lens-anchor="hero"]::before,
 html[data-lens="fallback"] [data-lens-anchor="hero"]::before {
   content: "";
   position: absolute;
