@@ -32,8 +32,8 @@ function probeWebgl2() {
 const noopSubscribe = () => () => {};
 
 /**
- * The lens host. WebGL is the experience; the still image is used ONLY when
- * WebGL genuinely can't run (no WebGL2, or the context is lost).
+ * Retain the interactive lens where WebGL can run responsively. Use the
+ * existing still for unavailable contexts or sustained rendering stalls.
  */
 function LensHost() {
   const requested = useSyncExternalStore(subscribeToLensProximity, lensStageRequested, () => false);
@@ -47,6 +47,11 @@ function LensHost() {
   const mode = lost ? "fallback" : requested ? detected : "pending";
   useEffect(() => {
     document.documentElement.dataset.lens = mode;
+    if (mode === "fallback") {
+      // The WebGL planes no longer replace these images after a context
+      // loss or a performance fallback. Show the real DOM images again.
+      document.querySelectorAll<HTMLElement>('.gl-image[data-gl="ready"]').forEach(el => { delete el.dataset.gl; });
+    }
   }, [mode]);
   if (mode === "webgl") return <LensStage onUnavailable={() => setLost(true)} />;
   return null;
