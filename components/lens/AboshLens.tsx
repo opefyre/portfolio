@@ -20,8 +20,10 @@ export type AboshLensProps = {
 };
 
 const QUALITY = {
-  high: { detail: 56, samples: 8 },
-  low: { detail: 28, samples: 4 },
+  // Smooth normals preserve the glass surface without tens of thousands
+  // of extra triangles running the deformation shader every frame.
+  high: { detail: 28, samples: 8 },
+  low: { detail: 12, samples: 4 },
 } as const;
 
 const tmpDir = new THREE.Vector3();
