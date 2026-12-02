@@ -1,6 +1,7 @@
 "use client";
 
 import { useLayoutEffect, useRef } from "react";
+import { preload } from "react-dom";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { LensAnchor } from "@/components/lens/LensAnchor";
@@ -16,6 +17,7 @@ const rand = (i: number) => {
 };
 
 export function Hero() {
+  preload("/lens/lens-still.avif", { as: "image", type: "image/avif", fetchPriority: "high" });
   const root = useRef<HTMLElement>(null);
 
   useLayoutEffect(() => {

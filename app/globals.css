@@ -488,11 +488,13 @@ html[data-js] .gl-image[data-inview="true"]:not([data-gl="ready"]) img {
 /* No WebGL: a still of the lens in the hero, and fragments printed as text  */
 /* ------------------------------------------------------------------------ */
 
+html:not([data-lens-frame="ready"]) [data-lens-anchor="hero"]::before,
 html[data-lens="fallback"] [data-lens-anchor="hero"]::before {
   content: "";
   position: absolute;
   inset: -30%;
   background: url("/lens/lens-still.webp") center / 100% 100% no-repeat;
+  background-image: image-set(url("/lens/lens-still.avif") type("image/avif"), url("/lens/lens-still.webp") type("image/webp"));
   pointer-events: none;
 }
 

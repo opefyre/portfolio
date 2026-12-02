@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "prebuild": "node --env-file-if-exists=.env.local --import tsx scripts/prepare-profile.ts && node scripts/prepare-site-icons.mjs && node scripts/prepare-note-figures.mjs && tsx scripts/fetch-instagram.ts",
+    "prebuild": "node --env-file-if-exists=.env.local --import tsx scripts/prepare-profile.ts && node scripts/prepare-site-icons.mjs && node scripts/prepare-lens-art.mjs && node scripts/prepare-note-figures.mjs && tsx scripts/fetch-instagram.ts",
     "build": "next build",
     "start": "next start",
     "lint": "eslint",

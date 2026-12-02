@@ -49,11 +49,12 @@ function visibleScore(r: DOMRect, H: number, priority: number) {
  * DOM anchors. Scroll is tracked exactly; moves between anchors and pointer
  * following use springs, so the object has mass.
  */
-function LensRig({ children }: { children: React.ReactNode }) {
+function LensRig({ children, onReady }: { children: React.ReactNode; onReady: () => void }) {
   const camera = useThree((s) => s.camera) as THREE.PerspectiveCamera;
   const size = useThree((s) => s.size);
   const group = useRef<THREE.Group>(null!);
   const plate = useRef<PlateHandle>(null!);
+  const ready = useRef(false);
   const st = useRef<RigState>({
     active: null,
     offX: spring(),
@@ -163,6 +164,11 @@ function LensRig({ children }: { children: React.ReactNode }) {
 
     group.current.position.set(baseX + s.offX.x + s.localX.x, baseY + s.offY.x + s.localY.x, 0);
     group.current.scale.setScalar(Math.max(0.0001, s.scale.x));
+    if (!ready.current && s.scale.x >= ((diameter * upp) / LENS_BASE) * 0.98) {
+      ready.current = true;
+      onReady();
+    }
+    group.current.visible = next.opts.id !== "hero" || ready.current;
 
     const u = plate.current.material.uniforms;
     u.uLineStrength.value = 0.48 * THREE.MathUtils.clamp(s.lines.x, 0, 1);
@@ -229,16 +235,29 @@ function TickerDriver({ onSlow }: { onSlow: () => void }) {
 
 function Scene({ quality, images, onSlow }: { quality: LensQuality; images: boolean; onSlow: () => void }) {
   const buffer = useLensBuffer(quality === "high" ? 0.8 : 0.6);
+  const ready = useRef(false);
+  const shown = useRef(false);
+  useEffect(() => () => {
+    shown.current = false;
+    document.documentElement.removeAttribute("data-lens-frame");
+  }, []);
+  const afterRender = (renderer: THREE.WebGLRenderer) => {
+    if (ready.current && !shown.current) {
+      shown.current = true;
+      document.documentElement.setAttribute("data-lens-frame", "ready");
+    }
+    if (process.env.NODE_ENV !== "production") devCaptureAfterRender(renderer);
+  };
   return (
     <>
       <StudioLighting />
       <directionalLight position={[-3, 4, 5]} intensity={1.4} color="#ffffff" />
-      <LensRig>
+      <LensRig onReady={() => { ready.current = true; }}>
         <AboshLens buffer={buffer.texture} quality={quality} />
       </LensRig>
       <FragmentsLayer />
       {images && <GLImagesLayer />}
-      <LensRenderer buffer={buffer} background={BG} onAfterRender={process.env.NODE_ENV === "production" ? undefined : devCaptureAfterRender} />
+      <LensRenderer buffer={buffer} background={BG} onAfterRender={afterRender} />
       <TickerDriver onSlow={onSlow} />
     </>
   );
