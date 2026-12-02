@@ -11,6 +11,11 @@ on:
   schedule:
     - cron: '0 6 * * *'
   workflow_dispatch:
+    inputs:
+      preserve_published_profile:
+        description: Preserve the current public career and credentials if database quota is unavailable. Do not use for profile edits.
+        type: boolean
+        default: false
 
 # Least privilege by default; jobs widen only what they need.
 permissions:
@@ -24,6 +29,7 @@ jobs:
     permissions:
       contents: read
     env:
+        ABOSH_PRESERVE_PUBLISHED_PROFILE: ${{ inputs.preserve_published_profile && '1' || '0' }}
         # Provide the service account key so the build can fetch data from Firestore
         FIREBASE_SERVICE_ACCOUNT_KEY: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_KEY }}
         # Read-only Instagram token (seed); the refreshed one lives in Firestore.
@@ -58,7 +64,7 @@ jobs:
         run: node --import tsx --test components/notes/industrial-ci-models.test.ts
 
       - name: Verify rendering compatibility
-        run: node --import tsx --test scripts/fiber-timer.test.mjs scripts/instagram-assets.test.ts components/lens/image-ready.test.ts components/shell/link-navigation.test.ts lib/note-figure.test.ts lib/notes-index.test.ts
+        run: node --import tsx --test scripts/fiber-timer.test.mjs scripts/instagram-assets.test.ts components/lens/image-ready.test.ts components/shell/link-navigation.test.ts lib/note-figure.test.ts lib/notes-index.test.ts lib/published-profile.test.ts
 
       - name: Verify aggregate analytics privacy controls
         run: node --import tsx --test lib/site-metrics.test.ts infra/metrics/worker.test.mjs

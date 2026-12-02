@@ -65,3 +65,7 @@ public/resume.pdf
 # Instagram feed, generated at build (scripts/fetch-instagram.ts)
 /content/instagram.generated.json
 /public/instagram/
+
+# Public profile snapshot shared by static build workers
+/content/profile.generated.json
+/content/profile.generated.json.*.tmp
