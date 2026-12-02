@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { SiteFooter } from "@/components/site/SiteFooter";
 import { site } from "@/content/site";
 
-const description = "How abosh.io and the abosh publisher handle data: no trackers on this site, and the publisher only posts to and reads statistics from the owner's own channels.";
+const description = "How abosh.io counts page views and tool use without cookies or visitor IDs, and how the owner's private video publisher handles account data.";
 
 export const metadata: Metadata = {
   title: "Privacy policy",
@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/privacy/" },
 };
 
-const updated = "11 November 2026";
+const updated = "2 December 2026";
 
 export default function PrivacyPage() {
   return (
@@ -32,7 +32,13 @@ export default function PrivacyPage() {
 
               <h2>This website</h2>
               <p>
-                abosh.io sets no cookies and runs no analytics, advertising or tracking scripts. The hosting provider (Google Firebase Hosting) keeps standard server logs, such as IP address and requested page, to deliver and protect the site.
+                abosh.io sets no cookies and uses no persistent visitor IDs, browser storage, advertising trackers or session recordings. It counts page views, the first use of tool controls on each page visit, and clicks on email and LinkedIn contact links.
+              </p>
+              <p>
+                These counters store only a day, a known public page path, an event category and a broad source label, such as Google or an internal link. They do not store IP addresses, search queries, full referrer URLs, calculator inputs or message contents. A contact click records interest, not a message sent. The counters cannot identify unique visitors or connect visits over time.
+              </p>
+              <p>
+                Cloudflare processes the counter requests and stores the daily totals. A daily cleanup removes totals more than 180 days old. The browser sends no cookies with these requests. Collection stops when the browser signals Do Not Track or Global Privacy Control. Cloudflare and the hosting provider, Google Firebase Hosting, also process standard network information needed to deliver and protect the site.
               </p>
               <p>
                 Some Notes include Vrolen videos. Nothing loads from YouTube until you press play. The video then plays from YouTube&rsquo;s privacy-enhanced domain (youtube-nocookie.com), and Google&rsquo;s privacy policy applies to that playback.

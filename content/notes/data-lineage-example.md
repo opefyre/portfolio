@@ -1,7 +1,7 @@
 ---
 title: Data lineage explained: trace a number to its source
 date: 2026-10-20
-updated: 2026-11-04
+updated: 2026-12-02
 summary: A report says 50 pieces are available. Trace the source fields, calculation version and downstream uses so the team can explain the number and check what a change affects.
 seoTitle: Data lineage explained with a stock-data example
 seoDescription: Trace a stock figure through source fields, transformation rules and reports. A data-lineage example shows how to investigate errors and assess a rule change.
@@ -80,6 +80,8 @@ A small maintained diagram and a field table can be enough for a bounded example
 A runtime log answers when a job ran and what it did. Lineage describes the derivation and dependencies; a particular record or event log can add evidence of what happened in one run. Keep both when the decision requires them.
 
 Before changing this stock rule, reproduce 50 from the recorded snapshot, explain the earlier 70 and list the affected reports. Give each report owner the revised rule and the checks needed before release.
+
+Storage and reporting have different jobs in that trace. The [data lake vs data warehouse example](/notes/data-lake-vs-data-warehouse/) uses three stock records to show what original files and prepared analytical tables each retain.
 
 ## Source and example notes
 

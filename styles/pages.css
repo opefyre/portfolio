@@ -533,6 +533,10 @@
 .prose td strong {
   font-weight: 600;
 }
+/* Keep the forecast comparison readable within the existing scrollable table. */
+.prose #mape-vs-wape-vs-mae-the-differences + table :is(th, td) {
+  min-width: 10rem;
+}
 .note-figure {
   margin: 2.2em 0;
 }

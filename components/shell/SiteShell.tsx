@@ -5,8 +5,10 @@ import { useEffect, useState, useSyncExternalStore } from "react";
 import { LiquidNav } from "@/components/nav/LiquidNav";
 import { SmoothScroll } from "./SmoothScroll";
 import { RouteChangeHandler } from "./transitions";
+import { lensStageRequested, subscribeToLensProximity } from "@/components/lens/anchors";
+import { SiteMetrics } from "./SiteMetrics";
 
-// The WebGL stage is client-only and loaded after first paint.
+// Load WebGL only as a lens anchor approaches the viewport.
 const LensStage = dynamic(() => import("@/components/lens/LensStage"), { ssr: false });
 
 let webgl2: boolean | null = null;
@@ -34,6 +36,7 @@ const noopSubscribe = () => () => {};
  * WebGL genuinely can't run (no WebGL2, or the context is lost).
  */
 function LensHost() {
+  const requested = useSyncExternalStore(subscribeToLensProximity, lensStageRequested, () => false);
   // Server + hydration render "pending"; the client then probes once.
   const detected = useSyncExternalStore(
     noopSubscribe,
@@ -41,7 +44,7 @@ function LensHost() {
     () => "pending",
   );
   const [lost, setLost] = useState(false);
-  const mode = lost ? "fallback" : detected;
+  const mode = lost ? "fallback" : requested ? detected : "pending";
   useEffect(() => {
     document.documentElement.dataset.lens = mode;
   }, [mode]);
@@ -58,6 +61,7 @@ export function SiteShell() {
       <LiquidNav />
       <SmoothScroll />
       <RouteChangeHandler />
+      <SiteMetrics />
     </>
   );
 }

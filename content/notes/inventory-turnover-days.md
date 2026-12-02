@@ -2,19 +2,21 @@
 title: Inventory turnover and inventory days: what does the ratio tell you?
 date: 2026-10-14
 summary: Six inventory turns a year becomes 61 inventory days. A worked example shows how to calculate both, why sales revenue gives a different answer and when a higher ratio needs a closer look.
-seoTitle: Inventory turnover and inventory days: an example
+seoTitle: Inventory turnover formula and days: worked example
 seoDescription: Calculate inventory turnover and inventory days, then compare the inventory-to-sales ratio. See how periods, valuation and service change the interpretation.
-updated: 2026-10-19
+updated: 2026-12-02
 status: published
 topic: Supply chain
 keywords: inventory turnover formula, inventory days calculation, days inventory outstanding, inventory turnover example, average inventory, inventory to sales ratio
 ---
 
+**Inventory turnover = cost of goods sold ÷ average inventory. Inventory days = days in the period ÷ inventory turnover.** Use the same period and cost basis for both.
+
 A warehouse reports six inventory turns a year. Someone converts that to 61 days and concludes that every item spends about two months on the shelf.
 
 The ratio describes the stock balance relative to annual sales activity. It does not track each item's age.
 
-**Inventory turnover compares the cost of goods sold during a period with the average inventory value held during that period.** Inventory days expresses the same relationship in days.
+The calculation compares sales activity at cost with the stock held to support it. It does not measure each item’s time on the shelf.
 
 The ratios help you judge how much stock the business carries relative to what it sells. You still need item records and service results to decide whether that stock is doing its job.
 

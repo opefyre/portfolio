@@ -1,30 +1,34 @@
 ---
-title: Forecast accuracy: MAPE vs WAPE, with a worked example
+title: MAPE vs WAPE vs MAE: formulas and a worked example
 date: 2026-10-03
-updated: 2026-11-23
+updated: 2026-12-02
 summary: MAPE and WAPE can pick different winners from the same forecasts. Compare their formulas, try the calculator and see what each score hides.
 status: published
 topic: Supply chain
-keywords: MAPE vs WAPE, WMAPE, forecast accuracy calculator, forecast bias, demand planning
-seoTitle: Forecast accuracy: MAPE vs WAPE worked example
-seoDescription: Compare MAPE and WAPE with a worked example and interactive calculator. Change demand and forecasts to see how volume, zero demand and bias affect the scores.
+keywords: MAPE vs WAPE, WAPE vs MAE, WMAPE, forecast accuracy calculator, forecast bias, demand planning
+seoTitle: MAPE vs WAPE vs MAE: formulas and calculator
+seoDescription: Compare MAPE, WAPE and MAE formulas with the same forecasts. Try the calculator, check zero-demand limits and see why the metrics can pick different winners.
 ---
+
+**MAPE averages percentage errors, WAPE expresses total absolute error as a percentage of actual demand, and MAE reports the average absolute error in the original units.** They answer different questions, even when they use the same forecasts.
 
 The planning team brings two forecasts to the review. Forecast A has the lower average percentage error. Forecast B misses far fewer units. Before purchasing chooses a forecast, the team needs to agree whether the decision depends on relative error, units missed or the cost of the resulting shortage.
 
-The difference is simple: **MAPE averages each observation's percentage error. WAPE adds the absolute errors and divides by total actual demand.** A small product can dominate MAPE; a large product has more influence on WAPE. Neither tells you how costly a miss will be.
+A small product can dominate MAPE; a large product has more influence on WAPE. MAE keeps the size of the miss in units. None tells you how costly that miss will be.
 
-## MAPE vs WAPE: the differences
+For the direct comparison, jump to [WAPE vs MAE](#wape-vs-mae-the-same-errors-in-different-units). MAE stays usable when all actuals are zero; WAPE does not.
 
-| Question | MAPE | WAPE |
-| --- | --- | --- |
-| What does it measure? | Average absolute percentage error per observation | Total absolute error relative to total actual demand |
-| How is it calculated? | Average of (absolute error ÷ actual) × 100 | Sum of absolute errors ÷ sum of absolute actuals × 100 |
-| What gets more weight? | Each observation's percentage error has equal weight | For positive demand, larger actual quantities have more weight |
-| What if actual demand is zero? | Undefined for a set containing any zero actual | Still usable if total absolute actual demand is positive |
-| What should you watch? | Small actuals can produce huge percentages | Large products can hide small but critical ones; changing demand changes the denominator |
+## MAPE vs WAPE vs MAE: the differences
 
-An observation could be one product in one month, or one week for a single product. Agree that level before comparing scores. The [forecasting textbook](https://otexts.com/fpp3/accuracy.html) and [Rob Hyndman's WAPE explanation](https://robjhyndman.com/hyndsight/wape.html) set out the definitions and limitations.
+| Question | MAPE | WAPE | MAE |
+| --- | --- | --- | --- |
+| What does it measure? | Average absolute percentage error per observation | Total absolute error relative to total actual demand | Average absolute error in the original units |
+| How is it calculated? | Average of (absolute error ÷ actual) × 100 | Sum of absolute errors ÷ sum of absolute actuals × 100 | Sum of absolute errors ÷ number of observations |
+| What gets more weight? | Each observation's percentage error has equal weight | For positive demand, larger actual quantities have more weight | Every unit missed contributes equally to total error |
+| What if actual demand is zero? | Undefined for a set containing any zero actual | Still usable if total absolute actual demand is positive | Defined, including when every actual is zero |
+| What should you watch? | Small actuals can produce huge percentages | Large products can hide small but critical ones; changing demand changes the denominator | Keep units consistent; larger-volume products can dominate the result |
+
+An observation could be one product in one month, or one week for a single product. Agree that level before comparing scores. The [forecasting textbook](https://otexts.com/fpp3/toolbox.html#evaluating-point-forecast-accuracy) and [Rob Hyndman's WAPE explanation](https://robjhyndman.com/hyndsight/wape.html) set out the definitions and limitations.
 
 You may also see **WMAPE** or weighted MAPE. [SAP's definition](https://help.sap.com/doc/f34f13519204438c95bf0631a85ac4da/1908/en-US/89eed15489e16374e10000000a44538d.html) uses the summed-error ratio above. Check the formula in your own report. For zero-demand rows, use that ratio rather than multiplying an undefined percentage by a zero weight.
 
@@ -129,7 +133,7 @@ At the next review, name the product group, forecast date, horizon and measure. 
 
 ## Sources
 
-- Hyndman, R. J. and Athanasopoulos, G. [Evaluating point forecast accuracy](https://otexts.com/fpp3/accuracy.html). Forecasting: Principles and Practice, third edition.
+- Hyndman, R. J. and Athanasopoulos, G. [Evaluating point forecast accuracy](https://otexts.com/fpp3/toolbox.html#evaluating-point-forecast-accuracy). Forecasting: Principles and Practice, third edition.
 - Hyndman, R. J. [WAPE: Weighted Absolute Percentage Error](https://robjhyndman.com/hyndsight/wape.html). Definition, zero-demand limitations and changing denominators.
 - SAP. [Weighted mean absolute percentage error](https://help.sap.com/doc/f34f13519204438c95bf0631a85ac4da/1908/en-US/89eed15489e16374e10000000a44538d.html). The WMAPE naming used in its documentation.
 

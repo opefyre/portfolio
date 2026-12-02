@@ -1,0 +1,21 @@
+{
+  "name": "abosh-site-metrics",
+  "main": "worker.mjs",
+  "account_id": "b53df72f41f5135daf312100e73ff6a1",
+  "compatibility_date": "2026-12-02",
+  "workers_dev": true,
+  "preview_urls": false,
+  "observability": { "enabled": false },
+  "limits": { "cpu_ms": 10 },
+  "d1_databases": [{
+    "binding": "DB",
+    "database_name": "abosh-site-metrics",
+    "database_id": "ddc9bdb3-8901-4ae2-8367-140d6d4cd275"
+  }],
+  "ratelimits": [{
+    "name": "EVENT_LIMIT",
+    "namespace_id": "2026120201",
+    "simple": { "limit": 100, "period": 60 }
+  }],
+  "triggers": { "crons": ["17 2 * * *"] }
+}
