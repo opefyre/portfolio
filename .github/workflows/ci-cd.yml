@@ -63,6 +63,9 @@ jobs:
       - name: Verify aggregate analytics privacy controls
         run: node --import tsx --test lib/site-metrics.test.ts infra/metrics/worker.test.mjs
 
+      - name: Verify responsive lens fallback
+        run: node --import tsx --test components/lens/render-budget.test.ts
+
       - name: Verify Build
         # This runs 'next build' which does the static export.
         # It needs DB access to fetch content.

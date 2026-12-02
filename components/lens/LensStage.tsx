@@ -17,6 +17,7 @@ import { lensStore, startPointerTracking } from "./lensStore";
 import { spring, stepSpring, decay } from "./physics";
 import { devCaptureAfterRender, installDevCapture } from "./devCapture";
 import { lensStore as _ls } from "./lensStore";
+import { createRenderBudget } from "./render-budget";
 
 /** Visual diameter of the lens at scale 1, in world units. */
 const LENS_BASE = 2.3;
@@ -197,12 +198,15 @@ function LensRig({ children }: { children: React.ReactNode }) {
  * DOM and WebGL therefore always describe the same scroll position: no
  * one-frame lag, no shimmer between the page and the planes behind it.
  */
-function TickerDriver() {
+function TickerDriver({ onSlow }: { onSlow: () => void }) {
   const advance = useThree((s) => s.advance);
   useEffect(() => {
     let clock = 0;
     let last = 0;
+    let stopped = false;
+    const overBudget = createRenderBudget();
     const tick = (time: number) => {
+      if (stopped || document.hidden) return;
       const real = last ? time - last : 1 / 60;
       last = time;
       const needed = anyAnchorNear() || lensStore.placement.visible || glImagesActive();
@@ -210,15 +214,20 @@ function TickerDriver() {
       if (lensStore.reducedMotion && !lensStore.dirty) return;
       lensStore.dirty = false;
       clock += Math.min(Math.max(real, 0), 1 / 30);
+      const start = performance.now();
       advance(clock);
+      if (overBudget(performance.now() - start)) {
+        stopped = true;
+        onSlow();
+      }
     };
     gsap.ticker.add(tick);
     return () => gsap.ticker.remove(tick);
-  }, [advance]);
+  }, [advance, onSlow]);
   return null;
 }
 
-function Scene({ quality, images }: { quality: LensQuality; images: boolean }) {
+function Scene({ quality, images, onSlow }: { quality: LensQuality; images: boolean; onSlow: () => void }) {
   const buffer = useLensBuffer(quality === "high" ? 0.8 : 0.6);
   return (
     <>
@@ -230,7 +239,7 @@ function Scene({ quality, images }: { quality: LensQuality; images: boolean }) {
       <FragmentsLayer />
       {images && <GLImagesLayer />}
       <LensRenderer buffer={buffer} background={BG} onAfterRender={process.env.NODE_ENV === "production" ? undefined : devCaptureAfterRender} />
-      <TickerDriver />
+      <TickerDriver onSlow={onSlow} />
     </>
   );
 }
@@ -304,7 +313,7 @@ export default function LensStage({ onUnavailable }: { onUnavailable: () => void
           onDecline={() => setDpr((d) => Math.max(1.25, d - 0.25))}
           onIncline={() => setDpr((d) => Math.min(maxDpr, d + 0.25))}
         />
-        <Scene quality={quality} images={images} />
+        <Scene quality={quality} images={images} onSlow={onUnavailable} />
       </Canvas>
     </div>
   );
