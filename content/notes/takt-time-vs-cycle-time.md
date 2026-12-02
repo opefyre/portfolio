@@ -4,7 +4,7 @@ date: 2026-10-14
 summary: Three stations average 60 seconds. The middle one takes 75. Compare each station with takt to see why the average can hide a capacity gap.
 seoTitle: Takt time vs cycle time: formula and example
 seoDescription: Calculate takt time and compare it with each station's cycle time. An interactive example shows why an average can hide the station limiting output.
-updated: 2026-11-25
+updated: 2026-12-02
 status: published
 topic: Operational excellence
 keywords: takt time vs cycle time, takt time formula, cycle time example, takt time calculation, line balancing, takt vs lead time
@@ -118,6 +118,8 @@ Try the [batch vs one-piece flow tool](/tools/batch-vs-flow/) to change the grou
 For a written companion, [Vrolen's three-clocks guide](https://vrolen.com/blog/takt-time-vs-cycle-time-vs-lead-time/) explains those boundaries in more detail.
 
 Start the next capacity review with demand for the period, planned production time and the repeat time at each relevant station. In our line, the first investigation belongs at B. An average of 60 seconds doesn't make its 75-second cycle disappear.
+
+To test whether work can move between operators, use the [Yamazumi chart example](/notes/yamazumi-chart/). It breaks the 55, 75 and 50-second station totals into work elements and checks whether a transfer actually brings the line below takt.
 
 ## Sources
 

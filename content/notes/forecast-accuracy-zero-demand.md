@@ -1,10 +1,10 @@
 ---
 title: Forecast accuracy when demand is zero: what to use instead of MAPE
 date: 2026-10-12
-updated: 2026-11-23
+updated: 2026-12-02
 summary: Zero demand makes MAPE undefined. A spare-part example shows what WAPE, absolute error and a historical baseline can tell you without deleting the awkward weeks.
-seoTitle: Forecast accuracy with zero demand: beyond MAPE
-seoDescription: Zero demand makes MAPE undefined. Compare WAPE, absolute error and MASE with a worked example, and keep quiet weeks visible in your planning review.
+seoTitle: Zero-demand forecast accuracy: MAPE, WAPE and MAE
+seoDescription: Compare MAE, WAPE and MAPE when demand is zero. See which scores remain defined, keep zero-demand weeks and work through the spare-part example.
 status: published
 topic: Supply chain
 keywords: MAPE zero actual, forecast accuracy zero demand, intermittent demand, WAPE, MASE, RMSSE
@@ -17,6 +17,17 @@ A spare part sells nothing for two weeks. In the third week, a customer buys 12.
 **MAPE is undefined when actual demand is zero.** WAPE can still work if the evaluation period has some demand. Absolute error stays readable even when the whole period is quiet. The useful choice depends on what you need to compare.
 
 The temptation is to delete the zero weeks. That makes the calculation easier and removes part of the planning problem.
+
+## MAE vs WAPE when demand is zero
+
+MAE reports the average absolute miss in units. WAPE reports total absolute error as a percentage of total actual demand. Both keep zero-demand weeks in the comparison, but WAPE needs a positive denominator.
+
+| Actual demand in the evaluation period | MAE | WAPE | MAPE |
+| --- | --- | --- | --- |
+| Some weeks are zero, total demand is positive | Defined | Defined | Undefined if any actual is zero |
+| Every week is zero | Defined | Undefined | Undefined |
+
+For the same observations and positive total demand, MAE and WAPE rank forecasts in the same order. Their units differ. The [full WAPE vs MAE calculation](/notes/forecast-accuracy-mape-wape/#wape-vs-mae-the-same-errors-in-different-units) shows that relationship using the same errors.
 
 ## Two forecasts that look equal after deleting zeros
 
@@ -42,15 +53,13 @@ Then WAPE's denominator is also zero. Report it as unavailable, even if every fo
 
 Mean absolute error, or **MAE**, still works. It averages the absolute misses in the original units. If actuals are 0, 0 and 0 and forecasts are 2, 2 and 2, MAE is 2 units per week. If the forecasts are all zero, MAE is 0.
 
-MAE and WAPE rank forecasts in the same order when they use the same weeks and total demand is positive. The [WAPE vs MAE comparison](/notes/forecast-accuracy-mape-wape/#wape-vs-mae-the-same-errors-in-different-units) shows how the same absolute errors become either units per week or a percentage of demand.
-
 | Situation | Useful report | Important limit |
 | --- | --- | --- |
 | Some weeks have zero demand | WAPE alongside absolute errors by week | Total demand must be positive; don't omit quiet weeks |
 | All actuals are zero | MAE and total forecast units | There is no actual-demand percentage denominator |
 | Comparing products with different volumes | A scaled measure such as MASE or RMSSE | Needs a suitable historical baseline with nonzero error |
 
-The [forecasting textbook](https://otexts.com/fpp3/accuracy.html) explains MAE and scaled errors. [Kim and Kim's research](https://doi.org/10.1016/j.ijforecast.2015.12.003) examines percentage-error problems for intermittent demand, where zero periods recur.
+The [forecasting textbook](https://otexts.com/fpp3/toolbox.html#evaluating-point-forecast-accuracy) explains MAE and scaled errors. [Kim and Kim's research](https://doi.org/10.1016/j.ijforecast.2015.12.003) examines percentage-error problems for intermittent demand, where zero periods recur.
 
 Replacing zero with a tiny number does not fix MAPE. It makes the result depend on the number you invented. Switching to sMAPE also needs care: when actual and forecast are both zero, its usual formula still has a zero denominator.
 
@@ -86,7 +95,7 @@ For the review, keep the zero periods, report the units missed, and name the per
 ## Sources
 
 - Kim, S. and Kim, H. [A new metric of absolute percentage error for intermittent demand forecasts](https://doi.org/10.1016/j.ijforecast.2015.12.003). International Journal of Forecasting, 2016.
-- Hyndman, R. J. and Athanasopoulos, G. [Evaluating point forecast accuracy](https://otexts.com/fpp3/accuracy.html). MAE, MAPE and scaled measures.
+- Hyndman, R. J. and Athanasopoulos, G. [Evaluating point forecast accuracy](https://otexts.com/fpp3/toolbox.html#evaluating-point-forecast-accuracy). MAE, MAPE and scaled measures.
 - Hyndman, R. J. [WAPE: Weighted Absolute Percentage Error](https://robjhyndman.com/hyndsight/wape.html). Zero denominators and mean versus median forecasts.
 
 *The spare part, forecasts and training history are fictional. The short examples explain calculation choices, not the performance of a forecasting method.*

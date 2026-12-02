@@ -1,7 +1,7 @@
 ---
 title: AI visual inspection ROI: a worked business case
 date: 2026-10-03
-updated: 2026-11-04
+updated: 2026-12-02
 summary: A pilot reports 98% accuracy. Translate that into missed defects, false alarms and annual cost, then calculate the payback against today's inspection process. Includes an Excel model.
 status: published
 topic: Industrial AI
@@ -133,6 +133,8 @@ Before approving the investment, compare the cost of defects prevented with the 
 :::link /notes/what-to-automate-first/ | Choose the process before buying the technology
 Use the automation scoring model to compare candidates before building a detailed case for one inspection point.
 :::
+
+For the wider context, the [industrial AI guide](/notes/industrial-ai-explained/) compares inspection, maintenance and planning applications, including the operating decisions each output supports.
 
 ## Sources
 

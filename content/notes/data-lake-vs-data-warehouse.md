@@ -1,8 +1,9 @@
 ---
-title: Data lake vs data warehouse: follow the records into the report
+title: Data lake vs data warehouse: differences and an example
 date: 2026-10-24
+updated: 2026-12-02
 summary: Two cases, five pieces and an unknown quantity need more than somewhere to land. Follow the same records through raw storage and prepared reporting tables.
-seoTitle: Data lake vs data warehouse: roles and differences
+seoTitle: Data lake vs data warehouse: differences and example
 seoDescription: Compare data lakes and data warehouses using three inventory records. See how S3, SQL, ETL, ELT and prepared reporting tables fit the same data journey.
 status: published
 topic: Digital transformation
@@ -13,7 +14,7 @@ A data lake stores data in forms that can support several later uses, often reta
 
 Modern systems can combine these roles, so a product name alone may not tell you where preparation or querying happens.
 
-[AWS's analytical-storage guidance](https://docs.aws.amazon.com/whitepapers/latest/data-warehousing-on-aws/data-storage.html) describes warehouses, marts and combined lakehouse arrangements. A lakehouse brings lake storage and warehouse-style analytical capabilities together; it is not proof that the records are ready to use.
+[AWS's storage comparison](https://aws.amazon.com/compare/the-difference-between-a-data-warehouse-data-lake-and-data-mart/) describes warehouses, marts, lakes and lakehouses. A lakehouse brings lake storage and warehouse-style analytical capabilities together; it is not proof that the records are ready to use.
 
 A planner needs to know which stored quantity reaches the report and which rules made it suitable for that decision.
 
@@ -44,11 +45,17 @@ Neither activity supplies C's missing quantity. Storing the blank in a different
 
 These columns describe roles, not exclusive feature lists. A warehouse can keep raw or semi-structured data. A lake can support curated tables and SQL queries.
 
+## Which role does the team need?
+
+For the inventory example, keep the original file when someone needs to trace a correction back to what arrived. Use the prepared analytical table when planners need a consistent quantity and unit in their report. Those requirements can coexist.
+
+Start with the questions the data must answer. If the job is reporting approved inventory balances, specify the reporting definitions and exceptions first. If the team also needs original records for other analyses, specify how those records stay connected to the prepared results. A lakehouse can combine storage and analytical capabilities, but the team still has to define the conversion for A and resolve the missing quantity for C.
+
 ## S3 is storage; SQL is a language
 
 [Amazon S3 is object storage that can provide the storage layer for a data lake](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html). Creating a bucket does not also create the catalogue, access rules, preparation logic and reporting definitions the business needs.
 
-SQL is a query language. Teams can use it with warehouses and with engines that query data stored in a lake. [AWS documents querying lake and warehouse data together](https://docs.aws.amazon.com/whitepapers/latest/data-warehousing-on-aws/data-storage.html), including data kept in place.
+SQL is a query language. Teams can use it with warehouses and with engines that query data stored in a lake. The language alone does not tell you how the records were prepared.
 
 For item A, an SQL query still needs the correct ten-pieces-per-case reference. A successful query does not establish that the reference applies to this item and effective time.
 
@@ -74,7 +81,7 @@ Before choosing storage products, ask the team to trace these three records into
 
 ## Sources and example notes
 
-- [AWS: analytical data storage](https://docs.aws.amazon.com/whitepapers/latest/data-warehousing-on-aws/data-storage.html), warehouses, marts, lakehouses and queries across storage roles.
+- [AWS: analytical data storage](https://aws.amazon.com/compare/the-difference-between-a-data-warehouse-data-lake-and-data-mart/), warehouses, marts, lakehouses and queries across storage roles.
 - [The existing ETL/ELT example](/notes/etl-vs-elt/), fictional inventory inputs, conversion and unresolved quantity reused here.
 
 The article compares roles using the teaching records. It does not rank products, measure query speed or estimate cost. Exact features and access controls depend on the selected products and design.

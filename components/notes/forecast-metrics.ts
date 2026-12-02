@@ -1,6 +1,6 @@
 export type ForecastInput = { id: number; label: string; actual: string; a: string; b: string };
 export type ForecastRow = { id: number; label: string; actual: number; a: number; b: number };
-export type ForecastScore = { total: number; absolute: number; mape: number | null; wape: number | null; bias: number | null };
+export type ForecastScore = { total: number; absolute: number; mae: number; mape: number | null; wape: number | null; bias: number | null };
 export type ForecastResult = {
   rows: ForecastRow[];
   issues: { id: number; fields: ("actual" | "a" | "b")[] }[];
@@ -62,7 +62,8 @@ export function calculateForecastMetrics(inputs: ForecastInput[]): ForecastResul
     const mape = result.zeroRows ? null : result.rows.reduce((sum, row) => sum + Math.abs(row[key] - row.actual) / row.actual, 0) / result.rows.length * 100;
     const wape = result.actual > 0 ? absolute / result.actual * 100 : null;
     const bias = result.actual > 0 ? signed / result.actual * 100 : null;
-    return { total, absolute, mape, wape, bias };
+    const mae = absolute / result.rows.length;
+    return { total, absolute, mae, mape, wape, bias };
   }
   result.a = score("a"); result.b = score("b");
   result.overflow = !Number.isFinite(result.actual) || [result.a, result.b].some(score => Object.values(score).some(value => value !== null && !Number.isFinite(value)));

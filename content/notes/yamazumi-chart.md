@@ -1,8 +1,9 @@
 ---
 title: Yamazumi chart: balance work between operators
 date: 2026-11-18
+updated: 2026-12-02
 summary: Stack the work elements for each operator against takt time. Use the chart to test a different work split, then check whether that sequence works on the floor.
-seoTitle: Yamazumi chart: operator balancing explained
+seoTitle: Yamazumi chart: example and line balancing steps
 seoDescription: Learn how to build a Yamazumi chart, compare operator workloads with takt time and test a different work split without hiding travel or machine constraints.
 status: published
 topic: Continuous improvement
@@ -14,6 +15,15 @@ A Yamazumi chart, also called an operator balance chart, stacks the time for ind
 The chart helps a team see where the work is uneven and which elements might move. It also keeps the discussion specific. “Station B is too slow” becomes a review of the actual tasks, sequence and conditions at B.
 
 The [Lean Enterprise Institute's definition](https://www.lean.org/lexicon-terms/operator-balance-chart/) describes this use of stacked work elements against takt. Our existing [takt-time example](/notes/takt-time-vs-cycle-time/) has three stations taking 55, 75 and 50 seconds. Here, we will break those same station totals into elements to examine a proposed transfer.
+
+## How to build a Yamazumi chart
+
+1. Calculate takt time from available production time and customer demand.
+2. Time the work elements using the same start and finish boundaries.
+3. Stack each operator’s elements in one bar and draw the takt line across the chart.
+4. Test a possible transfer, then time the whole revised sequence with the operators.
+
+The example below keeps total work unchanged. Moving a task only helps if the receiving operator can actually do it in the proposed time and sequence.
 
 ## Start with observed work elements
 

@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "prebuild": "node scripts/prepare-note-figures.mjs && tsx scripts/fetch-instagram.ts",
+    "prebuild": "node scripts/prepare-site-icons.mjs && node scripts/prepare-note-figures.mjs && tsx scripts/fetch-instagram.ts",
     "build": "next build",
     "start": "next start",
     "lint": "eslint",

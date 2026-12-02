@@ -55,6 +55,20 @@ const DEFAULTS: Omit<Required<LensAnchorOptions>, "id"> = {
 
 export const anchors = new Map<string, AnchorEntry>();
 
+// Keep the stage loaded after its first visible use, including route changes.
+let stageRequested = false;
+const proximityListeners = new Set<() => void>();
+export const lensStageRequested = () => stageRequested;
+export function subscribeToLensProximity(listener: () => void) {
+  proximityListeners.add(listener);
+  return () => { proximityListeners.delete(listener); };
+}
+function notifyProximity() {
+  if (stageRequested || !anyAnchorNear()) return;
+  stageRequested = true;
+  for (const listener of proximityListeners) listener();
+}
+
 let observer: IntersectionObserver | null = null;
 function getObserver() {
   if (observer || typeof window === "undefined") return observer;
@@ -64,6 +78,7 @@ function getObserver() {
         for (const a of anchors.values()) if (a.el === e.target) a.near = e.isIntersecting;
       }
       lensStore.dirty = true;
+      notifyProximity();
     },
     // "near" = within one viewport of the screen, so the lens is ready early
     { rootMargin: "100% 0px 100% 0px" },
