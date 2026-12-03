@@ -33,10 +33,15 @@ function useUnderTone(navRef: React.RefObject<HTMLElement | null>, pathname: str
       setTone(t === "light" ? "light" : "dark");
     };
     const frame = requestAnimationFrame(probe);
+    // The arriving page moves during its transition. Check again when that
+    // class clears, so the nav reads the new surface without needing a scroll.
+    const observer = new MutationObserver(probe);
+    observer.observe(document.documentElement, { attributes: true, attributeFilter: ["class"] });
     window.addEventListener("scroll", probe, { passive: true });
     window.addEventListener("resize", probe);
     return () => {
       cancelAnimationFrame(frame);
+      observer.disconnect();
       window.removeEventListener("scroll", probe);
       window.removeEventListener("resize", probe);
     };
