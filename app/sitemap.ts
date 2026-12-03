@@ -64,5 +64,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     };
   });
 
-  return [home, ...workPages, about, notesIndex, { url: abs("/tools/batch-vs-flow/"), lastModified: new Date("2026-11-25T12:00:00Z"), changeFrequency: "monthly", priority: 0.7, images: [abs(toolHeroes["batch-vs-flow"].src)] }, { url: abs("/tools/queue-capacity/"), lastModified: new Date("2026-11-25T12:00:00Z"), changeFrequency: "monthly", priority: 0.7, images: [abs(toolHeroes["queue-capacity"].src)] }, { url: abs("/tools/bottleneck-finder/"), lastModified: new Date("2026-11-25T12:00:00Z"), changeFrequency: "monthly", priority: 0.7, images: [abs(toolHeroes["bottleneck-finder"].src)] }, ...notePages];
+  const tools: Entry[] = Object.entries(toolHeroes).map(([slug, hero]) => ({
+    url: abs(`/tools/${slug}/`),
+    lastModified: new Date(`${['adjust-or-leave-it', 'faster-changeovers', 'project-delay-lab'].includes(slug) ? '2026-12-03' : '2026-11-25'}T12:00:00Z`),
+    changeFrequency: 'monthly', priority: 0.7, images: [abs(hero.src)],
+  }));
+  return [home, ...workPages, about, notesIndex, ...tools, ...notePages];
 }

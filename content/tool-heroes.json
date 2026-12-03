@@ -19,5 +19,26 @@
     "width": 1600,
     "height": 900,
     "alt": "Three tactile clay presses with copper parts waiting before the middle step."
+  },
+  "adjust-or-leave-it": {
+    "src": "/tools/adjust-or-leave-it/hero-1600-412798d5bddb.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "Two clay funnels over target trays, with clustered copper marbles and scattered blue marbles.",
+    "smallSrc": "/tools/adjust-or-leave-it/hero-960-a0c7e8a20c71.webp"
+  },
+  "faster-changeovers": {
+    "src": "/tools/faster-changeovers/hero-1600-5403c7582ada.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "A clay manufacturing press with a prepared blue tool insert, tools and setup card on a wheeled cart.",
+    "smallSrc": "/tools/faster-changeovers/hero-960-d053420e13cf.webp"
+  },
+  "project-delay-lab": {
+    "src": "/tools/project-delay-lab/hero-1600-ea3fcc2f21fa.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "Two clay project routes, software and site preparation, meeting at a shared testing gate before the finish flag.",
+    "smallSrc": "/tools/project-delay-lab/hero-960-8e0e7a6b2380.webp"
   }
 }

@@ -13,7 +13,8 @@
     "postinstall": "node scripts/patch-fiber-timer.mjs",
     "predev": "node --env-file-if-exists=.env.local --import tsx scripts/prepare-profile.ts && node scripts/prepare-note-figures.mjs",
     "verify:heroes": "node scripts/check-note-heroes.mjs",
-    "verify:voice": "node scripts/check-note-voice.mjs"
+    "verify:voice": "node scripts/check-note-voice.mjs",
+    "verify:tools": "node scripts/check-tools.mjs"
   },
   "dependencies": {
     "@base-ui/react": "1.8.0",

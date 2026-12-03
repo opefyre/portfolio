@@ -17,7 +17,7 @@ const MotionGlass = motion.create(LiquidGlass);
 const spring = { type: "spring", stiffness: 420, damping: 34, mass: 0.8 } as const;
 
 /** The glass re-tints to the surface passing underneath it (data-nav-tone). */
-function useUnderTone(navRef: React.RefObject<HTMLElement | null>) {
+function useUnderTone(navRef: React.RefObject<HTMLElement | null>, pathname: string) {
   const [tone, setTone] = useState<"dark" | "light">("dark");
   useEffect(() => {
     const probe = () => {
@@ -32,14 +32,20 @@ function useUnderTone(navRef: React.RefObject<HTMLElement | null>) {
       const t = (toned as HTMLElement | undefined)?.closest<HTMLElement>("[data-nav-tone]")?.dataset.navTone;
       setTone(t === "light" ? "light" : "dark");
     };
-    probe();
+    const frame = requestAnimationFrame(probe);
+    // The arriving page moves during its transition. Check again when that
+    // class clears, so the nav reads the new surface without needing a scroll.
+    const observer = new MutationObserver(probe);
+    observer.observe(document.documentElement, { attributes: true, attributeFilter: ["class"] });
     window.addEventListener("scroll", probe, { passive: true });
     window.addEventListener("resize", probe);
     return () => {
+      cancelAnimationFrame(frame);
+      observer.disconnect();
       window.removeEventListener("scroll", probe);
       window.removeEventListener("resize", probe);
     };
-  }, [navRef]);
+  }, [navRef, pathname]);
   return tone;
 }
 
@@ -59,7 +65,7 @@ export function LiquidNav() {
   const scrolled = useScrolled();
   const [menuOpen, setMenuOpen] = useState(false);
   const navRef = useRef<HTMLElement>(null);
-  const tone = useUnderTone(navRef);
+  const tone = useUnderTone(navRef, pathname);
 
   // Navigating closes the mobile sheet (adjusted during render, not in an effect).
   const [seenPath, setSeenPath] = useState(pathname);

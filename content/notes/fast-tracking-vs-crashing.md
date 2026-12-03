@@ -1,6 +1,7 @@
 ---
 title: Fast-tracking vs crashing: differences, costs and a schedule example
 date: 2026-10-15
+updated: 2026-12-03
 summary: Overlap work or pay to shorten it? Compare both on one project, then add rework and watch the other branch become critical.
 seoTitle: Fast-tracking vs crashing: differences and costs
 seoDescription: Compare fast-tracking and crashing on one project schedule. Explore overlap, rework, extra cost and the critical path that limits further compression.
@@ -32,6 +33,8 @@ The configuration and site teams are separate and available when needed. This ex
 | E | Handover and release | 2 days | D finished |
 
 Configuration and site preparation run in parallel. Testing waits for both.
+
+Try [Project Delay Lab](/tools/project-delay-lab/) to add a delay to either branch and choose where to recover two days. The two boards show whether that change brings testing and the finish date forward.
 
 :::formula Baseline finish
 4 + max(8, 6) + 4 + 2 = 18 working days

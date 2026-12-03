@@ -1,12 +1,12 @@
 'use client';
 
-import { useId, useMemo, useRef, useState } from 'react';
+import { useId, useMemo, useRef, useState, type ReactNode } from 'react';
 import { TLink } from '@/components/shell/transitions';
 import { filterNotes, type NotesIndexItem } from '@/lib/notes-index';
 import { NotesField } from './NotesField';
 import './NotesBrowser.css';
 
-export function NotesBrowser({notes}:{notes:NotesIndexItem[]}) {
+export function NotesBrowser({notes,tools}:{notes:NotesIndexItem[];tools?:ReactNode}) {
   const [query,setQuery]=useState(''),[topic,setTopic]=useState('');
   const search=useRef<HTMLInputElement>(null),id=useId();
   const topics=useMemo(()=>[...new Set(notes.map(n=>n.topic).filter(Boolean))].sort().map(name=>({name,count:notes.filter(n=>n.topic===name).length})),[notes]);
@@ -32,6 +32,7 @@ export function NotesBrowser({notes}:{notes:NotesIndexItem[]}) {
         <div className="notes-search-actions"><p role="status" aria-live="polite">{filtered?`${visible.length} of ${notes.length} notes`: `${notes.length} notes to explore`}</p><button type="submit">View {visible.length===1?'note':'notes'} <span aria-hidden="true">↓</span></button></div>
       </form>
     </NotesField>
+    {tools}
     <section className="notes-index-list frame" id="latest" aria-labelledby="latest-title">
       <header className="notes-index-head notes-browser-head"><div><h2 id="latest-title">{filtered?'Search results':'Latest writing'}</h2><p>{visible.length} {visible.length===1?'note':'notes'}{topic?` in ${topic}`:''}</p></div><div className="notes-list-actions">{filtered&&<button type="button" onClick={clear}>Clear filters</button>}<button type="button" onClick={changeSearch}>Search & filters <span aria-hidden="true">↑</span></button></div></header>
       {topic==='Continuous improvement'&&<aside className="notes-topic-intro" aria-label="Continuous improvement foundations">

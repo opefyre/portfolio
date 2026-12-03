@@ -2,7 +2,7 @@
 title: How to read a control chart: common cause, special cause and the rules that matter
 date: 2026-09-29
 summary: Compare a run chart with a control chart using the same observations. Calculate provisional individuals limits, inspect signal rules and distinguish stability from meeting requirements.
-updated: 2026-11-11
+updated: 2026-12-03
 status: published
 topic: Operational excellence
 keywords: run chart vs control chart, run chart example, control chart, statistical process control, SPC, I-MR chart, individuals chart, Western Electric rules, common cause variation, special cause variation, Shewhart chart, control limits
@@ -15,6 +15,8 @@ A weekly result rises, and the team is asked to explain it. The next week it fal
 **A control chart plots a measure over time with limits calculated from the process data.** It helps identify observations or patterns worth investigating, rather than treating every movement as a separate event. Walter Shewhart developed the approach at Bell Labs in the 1920s.
 
 Start with a consistent measure and a suitable chart. Its signals guide investigation; they do not identify the cause on their own.
+
+Try [Adjust or Leave It](/tools/adjust-or-leave-it/) to see why adjusting after every small miss can add variation. Both funnels receive the same sequence of random nudges, so you can compare the effect of the adjustments.
 
 :::card The short version
 - Every process varies. Most of that variation is **common cause**: the normal noise of the system.
