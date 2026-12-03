@@ -5,7 +5,7 @@ Approved by the owner on 2 December 2026. The collector uses the existing Opefyr
 ## What is counted
 
 - `page_view`: once when a public page becomes visible; SPA page changes count too.
-- `tool_use`: first trusted click/change on a control inside one of the three operations tools during that page visit. Automatic playback does not count.
+- `tool_use`: first trusted click/change on a control inside one of the six interactive tools during that page visit. Automatic playback does not count.
 - `contact_click`: first email or LinkedIn contact-link click per type during that page visit. This is an intent signal, not a delivered message or a lead.
 
 The dimensions are UTC day, approved public path, fixed event/detail labels and a coarse referring-source bucket. Internal SPA navigation retains the document's original referrer bucket. The records cannot identify visitors, join visits, measure unique users or attribute a contact to a prior session. Direct also includes missing referrer information. Search-source counts are not a substitute for GSC clicks.

@@ -1,7 +1,7 @@
 ---
 title: SMED example: faster changeovers, smaller batches
 date: 2026-10-03
-updated: 2026-11-25
+updated: 2026-12-03
 summary: A changeover falls from 45 to 15 minutes. Use a worked schedule to decide whether the gain should become more output or smaller batches. Includes an Excel comparison sheet.
 status: published
 topic: Operational excellence
@@ -19,6 +19,8 @@ That leaves a planning decision. Should the recovered time make more units, or l
 ## Measure the changeover people actually experience
 
 SMED means Single-Minute Exchange of Die. The name refers to a goal of single-digit minutes, rather than a requirement that every setup must take one minute. [Vorne's guide](https://www.leanproduction.com/smed/) explains the distinction between internal work, which needs stopped equipment, and external work, which can happen while it runs.
+
+Try [Faster Changeovers](/tools/faster-changeovers/) to move preparation before the machine stops and compare the gap between products. The tool keeps the same task times in both scenarios.
 
 For the fictional cell in this example, measure from the last accepted unit at the established running rate to the first accepted unit at the new product's established rate. Include the restart and validation inside that boundary.
 

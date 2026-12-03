@@ -27,7 +27,7 @@ export function SiteMetrics() {
     const interaction = (event: Event) => {
       if (!event.isTrusted || !(event.target instanceof Element)) return;
       const control = event.target.closest("button,input,select");
-      if (toolPaths.has(path) && control?.closest(".bf-module") && !seen.current.has("tool_use")) {
+      if (toolPaths.has(path) && control?.closest(".bf-module,[data-tool-module]") && !seen.current.has("tool_use")) {
         seen.current.add("tool_use");
         send("tool_use");
       }

@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import worker, { validateEvent } from "./worker.mjs";
+import { toolPaths } from "../../lib/site-metrics.ts";
 
 const event = { path: "/", event: "page_view", detail: "", source: "google" };
 test("only known public paths and fixed event categories can reach storage", () => {
@@ -14,6 +15,7 @@ test("only known public paths and fixed event categories can reach storage", () 
     { ...event, event: "contact_click", detail: "private@example.com" },
   ]) assert.equal(validateEvent(bad), null);
   assert.ok(validateEvent({ ...event, event: "tool_use", path: "/tools/batch-vs-flow/" }));
+  for (const path of toolPaths) assert.ok(validateEvent({ ...event, event: "tool_use", path }));
 });
 
 test("invalid origins, oversized requests and privacy signals never write counters", async () => {

@@ -1,6 +1,11 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { metricPath, metricSource, metricsAllowed } from "./site-metrics";
+import { metricPath, metricSource, metricsAllowed, toolPaths } from "./site-metrics";
+
+test("all six tools have approved aggregate-counter paths", () => {
+  assert.equal(toolPaths.size, 6);
+  for (const path of toolPaths) assert.equal(metricPath(path), path);
+});
 
 test("only known public paths are accepted; queries and fragments are not recorded", () => {
   assert.equal(metricPath("/notes/yamazumi-chart"), "/notes/yamazumi-chart/");

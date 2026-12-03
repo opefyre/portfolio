@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { FreeTools } from "@/components/notes/FreeTools";
 import { NotesBrowser } from "@/components/notes/NotesBrowser";
 import { getNotesIndex } from "@/lib/notes-index-data";
 import { SiteFooter } from "@/components/site/SiteFooter";
@@ -19,7 +20,7 @@ export default function NotesPage() {
   return (
     <>
       <div className="paper notes-index" data-nav-tone="light">
-        <NotesBrowser notes={notes} />
+        <NotesBrowser notes={notes} tools={<FreeTools />} />
       </div>
       <SiteFooter />
     </>
