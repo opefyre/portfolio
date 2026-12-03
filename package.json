@@ -62,7 +62,7 @@
     "postcss": ">=8.5.18",
     "fast-uri": ">=4.1.4",
     "protobufjs": ">=7.6.5",
-    "websocket-driver": ">=0.7.5",
+    "websocket-driver": ">=0.8.3",
     "brace-expansion": ">=5.0.12",
     "morgan": ">=1.11.0",
     "form-data": ">=4.0.6",
