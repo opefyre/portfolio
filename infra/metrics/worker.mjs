@@ -1,7 +1,7 @@
 import paths from "./paths.json" with { type: "json" };
 
 const allowedPaths = new Set(paths);
-const tools = new Set(["/tools/batch-vs-flow/", "/tools/queue-capacity/", "/tools/bottleneck-finder/", "/tools/adjust-or-leave-it/", "/tools/faster-changeovers/", "/tools/project-delay-lab/"]);
+const tools = new Set(["/tools/batch-vs-flow/", "/tools/queue-capacity/", "/tools/bottleneck-finder/", "/tools/adjust-or-leave-it/", "/tools/faster-changeovers/", "/tools/project-delay-lab/", "/tools/ai-inspection-lab/", "/tools/move-less/", "/tools/shared-stock/"]);
 const sources = new Set(["google", "bing", "duckduckgo", "internal", "external", "direct"]);
 const origin = "https://abosh.io";
 

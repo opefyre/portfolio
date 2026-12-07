@@ -2,7 +2,7 @@ import paths from "@/infra/metrics/paths.json";
 
 export const METRICS_ENDPOINT = "https://abosh-site-metrics.opefyre.workers.dev/event";
 export const metricPaths = new Set(paths);
-export const toolPaths = new Set(["/tools/batch-vs-flow/", "/tools/queue-capacity/", "/tools/bottleneck-finder/", "/tools/adjust-or-leave-it/", "/tools/faster-changeovers/", "/tools/project-delay-lab/"]);
+export const toolPaths = new Set(["/tools/batch-vs-flow/", "/tools/queue-capacity/", "/tools/bottleneck-finder/", "/tools/adjust-or-leave-it/", "/tools/faster-changeovers/", "/tools/project-delay-lab/", "/tools/ai-inspection-lab/", "/tools/move-less/", "/tools/shared-stock/"]);
 export type MetricSource = "google" | "bing" | "duckduckgo" | "internal" | "external" | "direct";
 export type MetricEvent = { path: string; event: "page_view" | "tool_use" | "contact_click"; detail: "" | "email" | "linkedin"; source: MetricSource };
 

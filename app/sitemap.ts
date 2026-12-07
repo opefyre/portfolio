@@ -66,7 +66,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const tools: Entry[] = Object.entries(toolHeroes).map(([slug, hero]) => ({
     url: abs(`/tools/${slug}/`),
-    lastModified: new Date(`${['adjust-or-leave-it', 'faster-changeovers', 'project-delay-lab'].includes(slug) ? '2026-12-03' : '2026-11-25'}T12:00:00Z`),
+    lastModified: new Date(`${['ai-inspection-lab','move-less','shared-stock'].includes(slug) ? '2026-12-07' : ['adjust-or-leave-it', 'faster-changeovers', 'project-delay-lab'].includes(slug) ? '2026-12-03' : '2026-11-25'}T12:00:00Z`),
     changeFrequency: 'monthly', priority: 0.7, images: [abs(hero.src)],
   }));
   return [home, ...workPages, about, notesIndex, ...tools, ...notePages];

@@ -69,3 +69,5 @@ A separate packing-station example shows how tool locations, labels and refill r
 - [AHRQ: Workflow diagram](https://digital.ahrq.gov/health-it-tools-and-resources/evaluation-resources/workflow-assessment-health-it-toolkit/all-workflow-tools/workflow-diagram). Following movement, drawing repeated trips and reviewing the layout.
 
 The task, distances and proposed arrangement are fictional. The figure uses the stated route geometry; it is not a workstation specification. No walking speed, labour saving or output increase is assumed.
+
+Try [Move Less](/tools/move-less/). Move supplies beside a packing bench and compare the walking distance per order.

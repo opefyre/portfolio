@@ -136,6 +136,8 @@ Use the automation scoring model to compare candidates before building a detaile
 
 For the wider context, the [industrial AI guide](/notes/industrial-ai-explained/) compares inspection, maintenance and planning applications, including the operating decisions each output supports.
 
+Try [AI Inspection Lab](/tools/ai-inspection-lab/). Adjust the camera and count missed cracks and good parts held for review.
+
 ## Sources
 
 - Google. [Classification: accuracy, recall, precision, and related metrics](https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall). Definitions, denominators and threshold trade-offs.

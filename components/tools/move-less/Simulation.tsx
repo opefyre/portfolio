@@ -1,0 +1,10 @@
+'use client';
+import {useEffect,useRef} from 'react';
+import {start} from './run';
+import './style.css';
+const markup="<h2>How far will the packer walk?</h2><p>With everything in its usual place, the packer walks 64 m per order. Choose which supplies to store 1 m from the bench. Compare the distance for the same six pickups: boxes twice, tape once and labels three times.</p><section><fieldset><legend>Store beside the bench</legend><label><input type=\"checkbox\" checked> Boxes</label><label><input type=\"checkbox\"> Tape</label><label><input type=\"checkbox\"> Labels</label></fieldset><button id=\"play\">Play route</button><label>Speed<select id=\"speed\"><option value=\"1\">1\u00d7</option><option value=\"2\">2\u00d7</option></select></label></section><div class=\"comparison\"><aside><h3>Walking per order</h3><div>Usual shelves <b>64 m</b></div><div class=\"track\"><i></i></div><div><span id=\"layout\"></span> <b id=\"total\"></b></div><div class=\"track\"><i id=\"bar\"></i></div><output id=\"result\" aria-live=\"polite\"></output><p id=\"math\"></p></aside><div><h3 id=\"routeTitle\"></h3><strong id=\"counter\"></strong><svg id=\"scene\" viewBox=\"0 0 640 365\" role=\"img\" aria-label=\"Packing bench and three supply shelves. The copper line shows the current pickup route.\"></svg><p id=\"status\"></p></div></div><article><h2>Why the number of trips matters</h2><p>Each metre closer saves two metres per pickup: one going out and one coming back. Multiply that saving by how often the packer fetches the supply. Tape starts farthest away, but the packer only fetches it once.</p><p>On your own floor, follow one order and mark every return trip. A short walk repeated all shift can add up. <a href=\"https://abosh.io/notes/spaghetti-diagram-example/\">See how to draw a walking route</a>.</p></article>";
+export default function Simulation(){
+ const root=useRef<HTMLDivElement>(null);
+ useEffect(()=>{if(root.current)return start(root.current)},[]);
+ return <div className="packing-tool" data-tool-module="move-less" ref={root} dangerouslySetInnerHTML={{__html:markup}}/>;
+}

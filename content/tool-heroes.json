@@ -40,5 +40,26 @@
     "height": 900,
     "alt": "Two clay project routes, software and site preparation, meeting at a shared testing gate before the finish flag.",
     "smallSrc": "/tools/project-delay-lab/hero-960-8e0e7a6b2380.webp"
+  },
+  "ai-inspection-lab": {
+    "src": "/tools/ai-inspection-lab/hero-46862d482cb6.webp",
+    "smallSrc": "/tools/ai-inspection-lab/hero-97769bf9cc84.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "A clay inspection camera above two trays of parts."
+  },
+  "move-less": {
+    "src": "/tools/move-less/hero-864d86237462.webp",
+    "smallSrc": "/tools/move-less/hero-f5039fea5c2a.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "A clay packing bench with boxes, tape and labels."
+  },
+  "shared-stock": {
+    "src": "/tools/shared-stock/hero-ebf6e0a33eeb.webp",
+    "smallSrc": "/tools/shared-stock/hero-b5027d12f10b.webp",
+    "width": 1600,
+    "height": 900,
+    "alt": "Two clay shops beside a pallet of boxes."
   }
 }

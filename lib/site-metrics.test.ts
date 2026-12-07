@@ -2,8 +2,8 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import { metricPath, metricSource, metricsAllowed, toolPaths } from "./site-metrics";
 
-test("all six tools have approved aggregate-counter paths", () => {
-  assert.equal(toolPaths.size, 6);
+test("all nine tools have approved aggregate-counter paths", () => {
+  assert.equal(toolPaths.size, 9);
   for (const path of toolPaths) assert.equal(metricPath(path), path);
 });
 

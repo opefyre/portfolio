@@ -9,6 +9,9 @@ const tools = [
   {slug:'adjust-or-leave-it',title:'Adjust or Leave It?',summary:'Compare a steady setting with adjustments after each miss.'},
   {slug:'faster-changeovers',title:'Faster Changeovers',summary:'Prepare before the stop and compare the gap between products.'},
   {slug:'project-delay-lab',title:'Project Delay Lab',summary:'Choose which task to shorten and watch the finish date.'},
+  {slug:'ai-inspection-lab',title:'AI Inspection Lab',summary:'Adjust the camera and count missed cracks and good parts held for review.'},
+  {slug:'move-less',title:'Move Less',summary:'Move supplies beside a packing bench and compare the walking distance per order.'},
+  {slug:'shared-stock',title:'Shared Stock',summary:'Give two shops the same orders and compare separate shelves with one shared stock.'},
 ] as const;
 
 export function FreeTools() {

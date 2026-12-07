@@ -82,6 +82,8 @@ Check concentration risk as well. A single pool can become a common point of fai
 
 Use the buffer calculation to test the opportunity. Then price the service, transport and operating changes that would make sharing possible. Only then can the stock reduction support a decision about where to hold inventory.
 
+Try [Shared Stock](/tools/shared-stock/). Give two shops the same orders and compare separate shelves with one shared stock.
+
 ## Sources and example notes
 
 - MIT OpenCourseWare, David Simchi-Levi. [Stochastic inventory models and supply contracts](https://ocw.mit.edu/courses/esd-273j-logistics-and-supply-chain-management-fall-2009/34e5cfa83eac1bf9711374828c260a22_MITESD_273JF09_lec05.pdf#page=78), pooling and centralisation trade-offs.
