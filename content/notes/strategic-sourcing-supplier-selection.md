@@ -74,6 +74,8 @@ Then use a [supplier scorecard](/notes/supplier-scorecard-example/) to compare a
 
 For this carton, C can be selected only after the decision owner accepts the trade-off and the agreed conditions are complete. A low quote, a passed trial and a high score each tell part of the story. The award record needs to connect them.
 
+Further reading: [A Supplier Scorecard That Explains a Missed Delivery](https://vrolen.com/blog/supplier-performance-scorecard/) on Vrolen.
+
 ## Sources
 
 - [CIPS: Strategic sourcing](https://www.cips.org/intelligence-hub/sourcing/strategic-sourcing). Long-term sourcing scope and review.

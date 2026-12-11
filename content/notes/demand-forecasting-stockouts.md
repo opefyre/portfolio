@@ -115,6 +115,8 @@ Use the safety stock and reorder point example to include lead time, uncertainty
 
 Before changing a model because its forecast ran high, check the availability record. It may have been predicting demand that the shop never had enough stock to serve.
 
+Further reading: [Check whether each forecast review improves the forecast](https://vrolen.com/blog/forecast-value-added-analysis/) on Vrolen.
+
 ## Sources
 
 - Wang and colleagues. [FreshRetailNet-50K](https://arxiv.org/abs/2505.16319), revised 18 June 2026. Stockout-annotated dataset and demand-recovery research. [Original dataset](https://huggingface.co/datasets/Dingdong-Inc/FreshRetailNet-50K).

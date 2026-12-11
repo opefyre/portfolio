@@ -87,6 +87,8 @@ Before calling a shelf-and-card arrangement a pull system, follow one actual wit
 
 ::video QNiBS2n4cyg | A digital design team decides what to do when a Kanban column reaches its WIP limit. Its numbers are separate from this note.
 
+Try the [Kanban calculator](https://vrolen.com/tools/kanban-calculator/) on Vrolen.
+
 ## Sources and example notes
 
 - [Lean Enterprise Institute: Kanban](https://www.lean.org/lexicon-terms/kanban/). Production and withdrawal signals, card information and replenishment authorisation.

@@ -8,7 +8,7 @@ status: published
 topic: Digital transformation
 keywords: SIT vs UAT, system integration testing, user acceptance testing example, SIT and UAT difference, acceptance criteria ERP
 updated: 2026-12-11
-searchAliases: sit vs uat|sit testing|what is sit in testing|uat and sit|uat vs sit|sit and uat|sit uat|system vs uat testing|sit uat meaning|uat vs system testing
+searchAliases: sit vs uat|sit testing|what is sit in testing|uat and sit|uat vs sit|sit and uat|sit uat|system vs uat testing|sit uat meaning|uat vs system testing|what is sit testing|what is sit|what is sit and uat|what is uat and sit|what is sit and uat?|what is the difference between sit and uat|what is uat and sit testing
 ---
 
 In system integration testing (SIT), the team checks whether connected systems pass the order correctly. In user acceptance testing (UAT), the people handling that order check whether they can finish the job.

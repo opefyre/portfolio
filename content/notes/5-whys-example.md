@@ -122,6 +122,8 @@ Once a countermeasure is in place, review whether the improvement holds under no
 
 If the proposed action is "retrain the operator", check whether the team found a knowledge or skill gap and how it will verify the training in use.
 
+Further reading: [Root cause analysis example: investigating six packaging jams](https://vrolen.com/blog/root-cause-analysis/) on Vrolen.
+
 ## Sources
 
 - ASQ. [Five Whys and Five Hows](https://asq.org/quality-resources/five-whys). The questioning method, use with other tools and flexible question count.

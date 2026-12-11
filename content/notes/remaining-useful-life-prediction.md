@@ -49,6 +49,8 @@ RUL makes a conditional statement about the remaining operation under its model.
 
 When reviewing a remaining-life display, ask for the predicted event, unit, issue time, uncertainty definition and assumed operating conditions. Without those fields, a precise-looking number is difficult to use responsibly.
 
+Further reading: [B10 life explained: how to calculate it in Excel with a Weibull model](https://vrolen.com/blog/weibull-b10-reliability/) on Vrolen.
+
 ## Sources
 
 - [MathWorks remaining useful life methods](https://www.mathworks.com/company/technical-articles/three-ways-to-estimate-remaining-useful-life-for-predictive-maintenance.html).

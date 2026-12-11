@@ -106,6 +106,8 @@ If the dashboard is deferred, keep it visible for a later investment decision wi
 
 The next time a useful request arrives, compare the revised work with the people and time available before promising a date. Then record the choice. The team can support the idea and still give an honest answer about its consequences.
 
+Further reading: [Engineering change control: from change request to production release](https://vrolen.com/blog/engineering-change-control-manufacturing/) on Vrolen.
+
 ## Sources and example notes
 
 - Abramovici, A., PMI, 2000. [Controlling scope creep](https://www.pmi.org/learning/library/controlling-scope-creep-4614). Accumulating additions, impact assessment and handling agreed changes. The barcode example and all calculations here are original.

@@ -95,6 +95,8 @@ For a related flow check, Vrolen's [Little's Law guide](https://vrolen.com/blog/
 
 Compare the supplier's orders with the customer purchases behind them. Check whether batching or order timing explains the extra swings before changing the forecast.
 
+Further reading: [The Bullwhip Effect: When Steady Sales Become Uneven Orders](https://vrolen.com/blog/bullwhip-effect-supply-chain/) on Vrolen.
+
 ## Sources
 
 - Lee, H. L., Padmanabhan, V. and Whang, S., 1997. [Information Distortion in a Supply Chain: The Bullwhip Effect](https://doi.org/10.1287/mnsc.43.4.546). Definition and four mechanisms identified in the research abstract. The interactive example is our own batching arithmetic, not a reproduction of the paper's model or data.

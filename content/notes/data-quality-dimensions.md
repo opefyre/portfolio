@@ -99,6 +99,8 @@ The [5 Whys example](/notes/5-whys-example/) is useful once the recurring failur
 
 Start with the fields that can change the order. Make those checks visible, and allow an unresolved result when the evidence isn't there. The planner needs a trustworthy quantity or a clear reason to investigate it.
 
+Further reading: [Agree what a factory event means before another team uses it](https://vrolen.com/blog/factory-data-contracts/) on Vrolen.
+
 ## Sources
 
 - UK Government. [Government guidance on data quality](https://www.gov.uk/government/publications/the-government-data-quality-framework/the-government-data-quality-framework), sections on dimensions and user needs. Definitions, the distinction between completeness and accuracy, and context-dependent trade-offs.

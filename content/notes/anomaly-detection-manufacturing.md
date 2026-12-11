@@ -54,6 +54,8 @@ Compare methods on the same records and the same event definitions. Retain the s
 
 For the next alert review, put the model output beside the operating state and the independent finding. If those cannot be joined, fix that record before using the alert history to train another model.
 
+Further reading: [Industrial AI Drift Monitoring: Did the Data Change or the Results Get Worse?](https://vrolen.com/blog/industrial-ai-drift-monitoring/) on Vrolen.
+
 ## Sources
 
 - [MathWorks predictive maintenance overview](https://www.mathworks.com/help/predmaint/gs/what-is-predictive-maintenance.html).

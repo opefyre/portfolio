@@ -52,6 +52,8 @@ Reducing instrumentation cost does not remove the need for reference evidence. T
 
 Before replacing a reported measurement with a soft-sensor output, label it as an estimate in the data record. Then document its validated range, reference method and fallback. That lets the next person using the number understand what it represents.
 
+Further reading: [Predictive quality: test the warning before changing the process](https://vrolen.com/blog/predictive-quality-manufacturing/) on Vrolen.
+
 ## Sources
 
 - [MathWorks virtual sensor modelling](https://ch.mathworks.com/videos/ai-with-model-based-design-virtual-sensor-modeling-1734713840907.html).

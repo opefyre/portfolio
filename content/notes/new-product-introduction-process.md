@@ -73,6 +73,8 @@ Transfer the accepted method, records, unresolved actions and named owners throu
 
 For this product, week 6 remains a proposal until the required conditions support it. A readiness map lets the team see which work can proceed now and which commitment still needs evidence.
 
+Further reading: [Keep quality planning connected to the evidence the customer approves](https://vrolen.com/blog/apqp-vs-ppap/) on Vrolen.
+
 ## Sources and example notes
 
 - [Oracle: Introduction to innovation management](https://docs.oracle.com/en/cloud/saas/supply-chain-and-manufacturing/26c/oaimi/an-introduction-to-innovation-management.html). Connection between concepts, product development, controlled item/BOM changes and manufacturing release.

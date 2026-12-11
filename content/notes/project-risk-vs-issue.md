@@ -8,6 +8,7 @@ seoDescription: Understand risks and issues through a missed supplier milestone.
 status: published
 topic: Project management
 keywords: risk vs issue project management, risk register vs issue log, when risk becomes issue, project issue example, risk trigger, issue management
+searchAliases: what is the difference between a risk and an issue|what is difference between risk and issue|what is the difference between an issue and a risk|what is the difference between risk and issue|what is an issue in project management
 ---
 
 The vendor was supposed to have the test environment ready today. It isn't available. The project report still lists “possible late access” as a risk.

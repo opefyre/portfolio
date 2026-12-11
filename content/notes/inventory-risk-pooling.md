@@ -8,7 +8,7 @@ seoDescription: Compare 66 units of separate safety stock with 47 in one shared 
 status: published
 topic: Supply chain
 keywords: risk pooling inventory example, demand correlation risk pooling, inventory centralization, shared safety stock
-searchAliases: pooled inventory|inventory pooling|risk pooling formula|risk pooling supply chain|what is risk pooling in supply chain
+searchAliases: pooled inventory|inventory pooling|risk pooling formula|risk pooling supply chain|what is risk pooling in supply chain|what is inventory pooling
 ---
 
 Inventory pooling lets several locations draw on the same stock. When North has a busy day and South has a quiet one, stock held for South can cover North’s orders if it can arrive in time. When both peak together, that spare stock is already spoken for.
@@ -82,6 +82,8 @@ Check concentration risk as well. A single pool can become a common point of fai
 Use the buffer calculation to test the opportunity. Then price the service, transport and operating changes that would make sharing possible. Only then can the stock reduction support a decision about where to hold inventory.
 
 Try [Shared Stock](/tools/shared-stock/). Give two shops the same orders and compare separate shelves with one shared stock.
+
+Further reading: [Safety Stock and Reorder Point: Size the Buffer You Actually Need](https://vrolen.com/blog/safety-stock-reorder-point/) on Vrolen.
 
 ## Sources and example notes
 

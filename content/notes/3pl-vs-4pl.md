@@ -7,6 +7,7 @@ seoDescription: Compare 3PL and 4PL logistics using one warehouse order. See who
 status: published
 topic: Supply chain
 keywords: 3PL vs 4PL, third party logistics, fourth party logistics, 4PL example, 2PL 3PL 4PL differences
+searchAliases: what is 4pl vs 3pl
 ---
 
 A third-party logistics provider, or 3PL, performs agreed logistics work for another business, such as warehousing, fulfilment or transport. A fourth-party logistics provider, or 4PL, coordinates a wider arrangement across logistics providers and activities.

@@ -132,6 +132,8 @@ Projects have failure modes too. Here's how to build a risk register that actual
 
 ::video F5GjLjVR8Fw | A furniture factory prepares to make a new wooden chair. A different process and different ratings from the order fulfilment example above.
 
+Further reading: [FMEA in Manufacturing: A Worked Example and Action Template](https://vrolen.com/blog/fmea-manufacturing/) on Vrolen.
+
 ## Sources
 
 - AIAG & VDA (2019). [FMEA Handbook](https://www.aiag.org/training-and-resources/manuals/details/FMEAAV-1), first edition. Design FMEA, process FMEA and FMEA for monitoring and system response.

@@ -109,6 +109,8 @@ That is part of what I'm building [Vrolen](/work/vrolen/) around: keeping the op
 
 Before approving plant three, ask the team to show how B's actual result compared with its proposal. If B took twice the setup effort and delivered half the expected saving, that belongs in the next estimate, even if A remains a success.
 
+Further reading: [Deploy industrial AI around a decision that people can verify.](https://vrolen.com/blog/industrial-ai-manufacturing/) on Vrolen.
+
 ## Sources
 
 - RAND (2024). [The Root Causes of Failure for Artificial Intelligence Projects](https://www.rand.org/pubs/research_reports/RRA2680-1.html). Interview study of 65 practitioners; the more-than-80% figure is a cited estimate, not its own measured failure rate.

@@ -8,7 +8,7 @@ seoDescription: August demand rose to 186 units. Use the chart to separate the u
 status: published
 topic: Supply chain
 keywords: trend vs seasonality, demand patterns examples, time series components, seasonal demand forecasting
-searchAliases: trend vs seasonality|how do seasonal trends affect course demand patterns?|how to evaluate year-round demand versus seasonal peaks in a market?|difference between trend and seasonality|how can i spot material demand shifts between from year to year?|product demand pattern and trend analysis|what does seasonality mean in demand planning? 2026|how can you separate promotional uplift from seasonality and trend?|trend and seasonality|seasonal pattern
+searchAliases: trend vs seasonality|how do seasonal trends affect course demand patterns?|how to evaluate year-round demand versus seasonal peaks in a market?|difference between trend and seasonality|how can i spot material demand shifts between from year to year?|product demand pattern and trend analysis|what does seasonality mean in demand planning? 2026|how can you separate promotional uplift from seasonality and trend?|trend and seasonality|seasonal pattern|what is trend in forecasting
 ---
 
 **A trend is the longer-term direction of demand. Seasonality is a pattern tied to a recurring calendar period. Noise is irregular variation.** A history can contain all of them at once. Separating them helps you decide which part might belong in the next forecast.

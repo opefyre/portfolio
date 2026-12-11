@@ -82,6 +82,8 @@ Nor does this matrix tell you how important your business is to the supplier. A 
 
 Start with a manageable group of purchases. Have purchasing, operations and the relevant technical team explain each placement, then record the next action and a review trigger. A source closing, a new qualification or a changed production role can matter more than the next annual spend ranking.
 
+Further reading: [A Supplier Scorecard That Explains a Missed Delivery](https://vrolen.com/blog/supplier-performance-scorecard/) on Vrolen.
+
 ## Sources and example notes
 
 - CIPS. [Kraljic matrix](https://www.cips.org/intelligence-hub/supplier-relationship-management/kraljic-matrix). Dimensions, purchasing situations and differentiated approaches.

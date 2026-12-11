@@ -75,6 +75,8 @@ A video explanation of the wider improvement loop, using a different worked exam
 
 Before the next trial, agree the factors, settings and response, plus the result that would change the proposed setting. Retain every planned run, including results that disagree with the preferred choice.
 
+Further reading: [Design of Experiments: See When Two Settings Interact](https://vrolen.com/blog/design-of-experiments-manufacturing/) on Vrolen.
+
 ## Sources and example notes
 
 - NIST/SEMATECH. [Full factorial designs](https://www.itl.nist.gov/div898/handbook/pri/section3/pri333.htm).

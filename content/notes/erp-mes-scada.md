@@ -88,6 +88,8 @@ Vrolen's [manufacturing software guide](https://vrolen.com/blog/manufacturing-so
 
 Before adding another screen, follow one order from release to recorded result. Put the quantities, units, quality status and update times beside each other. You can then see whether the missing piece is a function, an interface or an agreement about what the number means.
 
+Further reading: [Do You Need MES, OEE Software, Analytics, or a Continuous Improvement System?](https://vrolen.com/blog/mes-vs-oee-vs-manufacturing-analytics/) on Vrolen.
+
 ## Sources and example notes
 
 - [SAP: What is a manufacturing execution system?](https://www.sap.com/australia/resources/what-is-mes). Execution functions and ERP integration.

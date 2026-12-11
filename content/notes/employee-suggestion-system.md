@@ -51,6 +51,8 @@ Record who owns the changed method and when it will be checked. The [daily-manag
 
 Review one existing suggestion from receipt to response. Identify its current owner and next action, then close any unexplained gap before requesting a larger volume of ideas.
 
+Further reading: [Build continuous improvement into the way your factory operates.](https://vrolen.com/blog/continuous-improvement-manufacturing/) on Vrolen.
+
 ## Sources
 
 - [Toyota suggestion system history](https://www.toyota-global.com/company/history_of_toyota/75years/data/company_information/management_and_finances/management/tqm/change.html).

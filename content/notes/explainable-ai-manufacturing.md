@@ -50,6 +50,8 @@ Document the operating range and situations in which the explanation method is u
 
 For an acceptance review, select real output records, identify the exact explanation method and test the decisions the intended users must make with it. Keep explanation accuracy and user usefulness as separate findings.
 
+Further reading: [AI Root Cause Analysis: Check the Evidence Behind the Ranking](https://vrolen.com/blog/ai-root-cause-analysis-manufacturing/) on Vrolen.
+
 ## Sources
 
 - [NIST explainable AI principles](https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=933399).

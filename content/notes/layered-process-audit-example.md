@@ -7,6 +7,7 @@ seoDescription: Understand layered process audits through a label-control exampl
 status: published
 topic: Operational excellence
 keywords: layered process audit example, LPA checklist questions, layered process audit format, process audit layers
+searchAliases: what is layered process audit
 ---
 
 A **layered process audit**, or LPA, is a set of short checks of important process controls, carried out by different levels of the organisation. Team leaders, managers and plant leadership participate in verifying how the work is being done.
@@ -66,6 +67,8 @@ Use each where it helps. Passing an LPA does not eliminate the need for required
 Track completion of the planned checks, but keep recurring failures and verified closure visible too. If the same revision problem returns every week, the signature count is not enough to judge the system.
 
 For this station, the next review should be able to show the current revision, the mounted roll, what happened to affected work and whether the route that supplied R5 has been corrected.
+
+Further reading: [Manufacturing control plan: how to write and audit one](https://vrolen.com/blog/manufacturing-control-plan/) on Vrolen.
 
 ## Sources and example notes
 

@@ -7,6 +7,7 @@ seoDescription: Work through application rationalization with two supplier apps.
 status: published
 topic: Digital transformation
 keywords: application rationalization example, application portfolio rationalization, application rationalization process, software consolidation
+searchAliases: what is application rationalization|what is application rationalization process
 ---
 
 The application inventory lists two supplier portals. Each costs €18,000 a year. Removing one looks like an easy saving.

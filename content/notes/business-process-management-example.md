@@ -80,6 +80,8 @@ This is why BPM remains relevant even when a workflow is automated. A system can
 
 For this company, begin with the four requests that missed the service. Follow each from the agreed start to its current state, then use that evidence to change the handoff or decision that held it. Keep the person who owns supplier readiness involved after the fix is released.
 
+Further reading: [Process Discovery: Choose a SIPOC, a Map or an Event Log](https://vrolen.com/blog/process-discovery-sipoc-mapping/) on Vrolen.
+
 ## Sources and example notes
 
 - [IBM: Business process management](https://www.ibm.com/think/topics/business-process-management), repeatable end-to-end process scope, distinction from project work and one lifecycle model.

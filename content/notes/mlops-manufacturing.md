@@ -53,6 +53,8 @@ Agree who investigates missing data, reviews confirmed errors, approves a replac
 
 Before calling the pilot ready for operation, ask another member of the team to trace one prediction to its release record and walk through the rollback instructions. Missing evidence at that point is unfinished operating work.
 
+Further reading: [Industrial AI Drift Monitoring: Did the Data Change or the Results Get Worse?](https://vrolen.com/blog/industrial-ai-drift-monitoring/) on Vrolen.
+
 ## Sources
 
 - [Google production ML operations](https://docs.cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning).

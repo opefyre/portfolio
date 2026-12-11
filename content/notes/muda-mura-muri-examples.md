@@ -7,6 +7,7 @@ seoDescription: Compare muda, mura and muri using LEI's transport example. See h
 status: published
 topic: Continuous improvement
 keywords: muda mura muri examples, muda mura muri difference, three Ms Lean, unevenness vs overburden
+searchAliases: what is muri
 ---
 
 Muda means work that consumes resources without creating customer value. Mura means unevenness. Muri means overburden on people or equipment.
@@ -47,6 +48,8 @@ Similarly, a production levelling decision needs the required output, equipment 
 The [takt and cycle-time comparison](/notes/takt-time-vs-cycle-time/) helps put required pace beside the work the station can perform.
 
 Use the three terms during a process review to separate wasted activity, uneven loading and demands beyond capacity. Then check whether the proposed change improves all affected steps or merely moves one of those conditions elsewhere.
+
+Further reading: [Heijunka box example: how to level a production mix](https://vrolen.com/blog/heijunka-production-leveling/) on Vrolen.
 
 ## Sources
 

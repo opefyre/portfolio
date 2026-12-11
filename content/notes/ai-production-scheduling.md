@@ -49,6 +49,8 @@ Retain the input snapshot, constraints, objective and version used to create the
 
 Use the same jobs and operating rules for that comparison. Then review what happens when durations or availability differ from the assumptions. A solver can optimise the stated problem; the production team must establish that the stated problem matches the work.
 
+Further reading: [Check production schedules against material, capacity and changeovers](https://vrolen.com/blog/production-scheduling-optimization/) on Vrolen.
+
 ## Sources
 
 - [Google OR-Tools job shop example](https://developers.google.com/optimization/scheduling/job_shop).

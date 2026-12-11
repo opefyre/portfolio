@@ -127,6 +127,8 @@ Take the new setup time back to the planning table. The useful result is the pro
 
 ::video Ivx9hJuI-dw | A phone-case moulding machine changes moulds three times a day. A separate example from the figures in this note.
 
+Further reading: [Reduce changeover time without moving risk into startup.](https://vrolen.com/blog/smed-changeover-reduction/) on Vrolen.
+
 ## Sources
 
 - Vorne. [SMED: Single-Minute Exchange of Die](https://www.leanproduction.com/smed/). Internal and external work, measurement boundaries and setup reduction.

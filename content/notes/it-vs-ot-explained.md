@@ -8,7 +8,7 @@ status: published
 topic: Digital transformation
 keywords: IT vs OT, operational technology explained, IT OT convergence, IT OT differences, factory systems
 updated: 2026-12-11
-searchAliases: it/ot meaning|it vs ot|ot vs it|it vs ot examples|difference between it and ot
+searchAliases: it/ot meaning|it vs ot|ot vs it|it vs ot examples|difference between it and ot|what is the difference between it and ot|what is the difference between it transformation and ot transformation in a factory?|what is it and ot|what is the difference between ot and it?|what is it and ot systems|what is ot vs it
 ---
 
 Information technology (IT) stores, processes and shares information. Operational technology (OT) monitors or controls equipment and physical processes. In a packaging plant, the hourly reporting app is IT. The controller reading sensors and directing machine movements is OT.
@@ -45,6 +45,8 @@ Check how much data the collector reads, how often it reads and what happens if 
 
 The [ERP, MES and SCADA note](/notes/erp-mes-scada/) explains the functions of common factory applications. Here the focus is what an update or connection could change in the physical operation.
 
+For an IT change to the reporting app, check that the new report agrees with the production records and reaches the people who use it. For an OT change to the machine controller, agree an operating window and have the authorised team verify machine behaviour before release. A project that changes both needs both acceptance decisions.
+
 ## Why OT updates need an operating window
 
 NIST describes differences in availability, timing, equipment constraints and change testing. A general IT update routine may need adaptation before it reaches a machine-connected system.
@@ -72,6 +74,8 @@ For a practical discussion of manufacturing data exchange, Vrolen's [OPC UA and 
 Use the [handover checklist](/notes/project-handover-checklist/) to carry those responsibilities into support. Test a lost connection and recovery under agreed conditions, rather than leaving the first incident to reveal which team owns it.
 
 Before approving a factory software change, trace where its effects can travel. Identify any path that can change the physical process, and include its operating owner in the review.
+
+Further reading: [Connect industrial data without creating a larger blind spot.](https://vrolen.com/blog/industrial-iot-smart-manufacturing/) on Vrolen.
 
 ## Sources and example notes
 

@@ -78,6 +78,8 @@ Check it again when the schema, calculation or business rule changes. [Data-qual
 
 For the picking request, use the current item/location view, inspect its source time and read the pickable-quantity rule. The month-end valuation file remains useful for Finance. It simply serves a different decision.
 
+Further reading: [Agree what a factory event means before another team uses it](https://vrolen.com/blog/factory-data-contracts/) on Vrolen.
+
 ## Sources and example notes
 
 - [IBM: What is a data catalog?](https://www.ibm.com/think/topics/data-catalog), especially catalog versus dictionary and metadata context.

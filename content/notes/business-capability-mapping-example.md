@@ -8,6 +8,7 @@ seoDescription: Build a business capability map for customer orders. Separate ca
 status: published
 topic: Digital transformation
 keywords: business capability mapping example, business capability map, capability vs process, capability mapping
+searchAliases: how to create a business capability map|what is a capability map
 ---
 
 Sales has an order dashboard. Planning has another. The warehouse has a third. The next proposal is to combine them into one screen.

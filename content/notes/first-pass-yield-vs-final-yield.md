@@ -8,7 +8,7 @@ seoDescription: Calculate first pass yield from the original units entering a li
 status: published
 topic: Operational excellence
 keywords: first pass yield formula, first pass yield vs final yield, FPY calculation, rolled throughput yield, rework yield
-searchAliases: first pass yield smt|first pass yield|first pass yield formula|first pass yield definition asq|how to calculate first pass yield
+searchAliases: first pass yield smt|first pass yield|first pass yield formula|first pass yield definition asq|how to calculate first pass yield|what is first pass yield|what is a first pass yield|what is fpy|what is first pass yield in manufacturing
 ---
 
 First pass yield (%) = units that pass on the first attempt without rework ÷ units entering the process × 100. Count each unit once. Final yield also counts units that pass after repair.

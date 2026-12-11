@@ -53,6 +53,8 @@ Use [cycle counting](/notes/cycle-counting-inventory-accuracy/) to check those r
 
 Start with the parts supporting equipment that has no easy recovery route. Review their stock records, condition and supply arrangements with maintenance before placing another order.
 
+Further reading: [Critical spare parts: what to stock and how to store it](https://vrolen.com/blog/critical-spare-parts/) on Vrolen.
+
 ## Sources
 
 - [IAEA asset-management guidance](https://www-pub.iaea.org/MTCD/publications/PDF/TE-2084web.pdf), sections 4.6 and 4.7. Sector-specific guidance on spares and asset records.

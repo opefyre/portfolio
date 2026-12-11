@@ -178,6 +178,8 @@ Vrolen's guide discusses the two kinds of evidence together. Keep the method tie
 
 ::video TD2RB5fikFE | A separate example: a digital invoice keeps failing its matching check, followed through all five phases.
 
+Further reading: [Manufacturing control plan: how to write and audit one](https://vrolen.com/blog/manufacturing-control-plan/) on Vrolen.
+
 ## Sources
 
 - ASQ. [DMAIC process: define, measure, analyze, improve, control](https://asq.org/quality-resources/dmaic)

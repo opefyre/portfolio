@@ -78,6 +78,8 @@ When a supplier date or deliverable changes, update the relevant activity and re
 
 For the next schedule review, choose one overlap and ask the receiving team what must be ready before its work can start, and what must be true before it can finish. Put those conditions into the plan. The dates become much easier to defend when the dependency describes a handoff people recognise.
 
+Further reading: [Critical Path and Critical Chain When Projects Share People](https://vrolen.com/blog/critical-path-critical-chain/) on Vrolen.
+
 ## Sources and example notes
 
 - [PMI: Practice Standard for Scheduling, second edition](https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/practice-standard-scheduling.pdf?v=c7ca2721-8c26-4e07-ba47-069d0987bc0c), 2011, section 3.2.3 and Figure 3-1, printed pages 28–30. Relationship types and guidance on lag versus work activities.

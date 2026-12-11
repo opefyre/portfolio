@@ -50,6 +50,8 @@ The [yokoten guide](/notes/yokoten-explained/) examines transferring a practice 
 
 For the next benchmarking exercise, define one process and its measure, then collect the corresponding method and conditions from the reference organisation. Use those details to propose a bounded local test before adopting its performance target.
 
+Further reading: [Measure operational excellence without rewarding local optimization.](https://vrolen.com/blog/operational-excellence-metrics/) on Vrolen.
+
 ## Sources
 
 - [ASQ benchmarking](https://asq.org/quality-resources/benchmarking).

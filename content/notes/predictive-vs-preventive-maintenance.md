@@ -8,6 +8,7 @@ seoDescription: Compare predictive, preventive and condition-based maintenance. 
 status: published
 topic: Industrial AI
 keywords: predictive maintenance machine learning, predictive vs preventive maintenance, condition based vs predictive maintenance, AI predictive maintenance
+searchAliases: what is the difference between predictive and preventive maintenance|what is difference between preventive and predictive maintenance|what is the difference between preventive and predictive maintenance|what is the difference between predictive maintenance and preventive maintenance
 ---
 
 Preventive maintenance aims to reduce the chance of failure. It includes scheduled work and work based on equipment condition. [IEC's maintenance terminology](https://standards.iteh.ai/catalog/standards/iec/7a3811a1-2da2-4f5f-8feb-d1f1794ca94c/iec-ts-63060-2019) uses that broader meaning.
@@ -53,6 +54,8 @@ Vrolen's [maintenance-event guide](https://vrolen.com/blog/mtbf-vs-mttr-oee/) pr
 A machine with few recorded failures may not support a model that needs many run-to-failure histories. [Remaining-life methods](https://www.mathworks.com/company/technical-articles/three-ways-to-estimate-remaining-useful-life-for-predictive-maintenance.html) use different evidence, including component lifetime records, comparable degradation histories and a defined condition threshold.
 
 Keep scheduled tasks where the maintenance requirement calls for them. Before adding prediction, identify the decision it would change and collect the evidence needed to compare that decision with the current method.
+
+Further reading: [Predictive maintenance: check the warning and plan the response](https://vrolen.com/blog/predictive-maintenance-in-manufacturing/) on Vrolen.
 
 ## Sources
 

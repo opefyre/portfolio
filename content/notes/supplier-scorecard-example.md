@@ -8,7 +8,7 @@ status: published
 topic: Supply chain
 keywords: supplier scorecard example, supplier performance scorecard, supplier evaluation criteria, supplier performance metrics
 updated: 2026-12-11
-searchAliases: supplier scorecard|vendor scorecard|supplier performance scorecard|supplier scorecards examples|supplier performance management scorecard
+searchAliases: supplier scorecard|vendor scorecard|supplier performance scorecard|supplier scorecards examples|supplier performance management scorecard|how to calculate supplier score
 ---
 
 A supplier scorecard, also called a vendor scorecard, records how a supplier performed against agreed measures over a set period. In this quarterly review, the supplier scored 94.34 out of 100 against a target of 90. Yet 120 of 10,000 pieces failed inspection.
@@ -77,6 +77,8 @@ For this review, Quality needs to agree how the rejected pieces are contained an
 Record the action, owner, due date and evidence required for closure. Review repeat failures as well as completion of the actions. An action marked closed while the same defect returns deserves another look.
 
 Keep the scorecard short. If a measure has no clear definition, credible record or possible decision, repair it or remove it. The review should leave the supplier and the company knowing what they need to do before the next quarter's score arrives.
+
+Further reading: [A Supplier Scorecard That Explains a Missed Delivery](https://vrolen.com/blog/supplier-performance-scorecard/) on Vrolen.
 
 ## Sources and example notes
 

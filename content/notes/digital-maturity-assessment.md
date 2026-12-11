@@ -72,6 +72,8 @@ The [benefits realisation note](/notes/benefits-realisation-automation/) follows
 
 Before commissioning another assessment, decide which decision its findings should improve. For this warehouse, the next useful output is a reliable item record and a tested response to an alert. Repeat the same checks after the corrections, then assess whether the alert helps the stock decision.
 
+Further reading: [Digital Transformation in Operations: A Worked Example](https://vrolen.com/blog/digital-transformation-in-operations/) on Vrolen.
+
 ## Sources and example notes
 
 - [EDIH SME questionnaire v2.1](https://european-digital-innovation-hubs.ec.europa.eu/system/files/2024-02/DMA%20Questionnaire%20for%20SMEs_EDIH_network_EN_v2.1.pdf), 2024, documented assessment dimensions and questions.

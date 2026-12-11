@@ -87,6 +87,8 @@ For a broader explanation of flow and pull, [Vrolen's Lean manufacturing guide](
 
 For the next dispatch cycle, pair Monday's readiness check with dispatch against the original promise. Record the flagged order IDs, follow-up owners and review times, then check whether those actions reached the orders before their deadlines.
 
+Further reading: [Measure operational excellence without rewarding local optimization.](https://vrolen.com/blog/operational-excellence-metrics/) on Vrolen.
+
 ## Sources and example notes
 
 - [HSE: Developing process safety indicators, HSG254](https://books.hse.gov.uk/gempdf/hsg254.pdf), 2006, pages 7–8, 22–23 and 26. Paired leading and lagging measures, checks close to critical activities and review when measures and outcomes disagree. Its subject is major-hazard process safety; this article's order example is an original application to dispatch planning.

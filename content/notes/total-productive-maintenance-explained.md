@@ -8,7 +8,7 @@ status: published
 topic: Continuous improvement
 keywords: total productive maintenance explained, TPM example, autonomous vs planned maintenance, operator equipment care
 updated: 2026-12-11
-searchAliases: total productive maintenance|productive maintenance|total preventive maintenance|total productive maintenance examples|total productive maintenance checklist
+searchAliases: total productive maintenance|productive maintenance|total preventive maintenance|total productive maintenance examples|total productive maintenance checklist|what is total productive maintenance|what is total productive maintenance asking as: maintenance/operations manager|what is total productive maintenance?|how to implement total productive maintenance|what is total preventive maintenance
 ---
 
 In total productive maintenance (TPM), operators, technicians and engineers share responsibility for keeping equipment running reliably. Preventive maintenance covers part of that work. TPM also asks why the same faults, slow running and defects keep returning.
@@ -99,6 +99,8 @@ Record exposure too. A quiet week with little running is different from a full w
 For this conveyor, the immediate repair is complete. The next actions are to finish the recurrence review, agree any change, check the care instructions and evaluate the result after enough relevant operation.
 
 A TPM programme is broader than one conveyor. Starting with one recurring loss makes the responsibilities concrete: what the operator can do, what maintenance must plan, what engineering needs to change and what leaders must make possible.
+
+Further reading: [Total Productive Maintenance: Connect Equipment Care to Recurring Loss](https://vrolen.com/blog/total-productive-maintenance/) on Vrolen.
 
 ## Sources and example notes
 

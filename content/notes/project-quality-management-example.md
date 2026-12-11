@@ -57,6 +57,8 @@ The [requirements traceability example](/notes/requirements-traceability-matrix-
 
 Record the failed 75-carton result, the cause evidence, any agreed correction and the retest. Do not silently replace the original result with the best later hour. Keep enough history to show what changed and why the final acceptance decision is justified.
 
+Further reading: [Manufacturing control plan: how to write and audit one](https://vrolen.com/blog/manufacturing-control-plan/) on Vrolen.
+
 ## Sources and example notes
 
 - [APM: Quality management and control](https://www.apm.org.uk/resources/what-is-project-management/what-is-quality-management-and-control/). Quality planning, acceptance criteria and test arrangements.

@@ -50,6 +50,8 @@ Local devices need supported software, a deployment method and a recovery plan. 
 
 Before choosing, put the two complete designs beside the same decision deadline, outage response and data requirements. Price and test the design the plant will operate, including the work needed to keep its model current.
 
+Further reading: [Connect industrial data without creating a larger blind spot.](https://vrolen.com/blog/industrial-iot-smart-manufacturing/) on Vrolen.
+
 ## Sources
 
 - [NVIDIA edge AI definition](https://blogs.nvidia.com/blog/what-is-edge-ai/).

@@ -49,6 +49,8 @@ The [confidence-interval guide](/notes/confidence-interval-example/) uses a spec
 
 Write the population, selection method, group identity and missing-condition checks into the collection plan. Keep that plan with the data so the final average has a population it can actually describe.
 
+Further reading: [C=0 acceptance sampling: when do you accept or reject a lot?](https://vrolen.com/blog/acceptance-sampling-manufacturing/) on Vrolen.
+
 ## Sources
 
 - [OpenStax sampling methods](https://openstax.org/books/introductory-statistics-2e/pages/1-2-data-sampling-and-variation-in-data-and-sampling).

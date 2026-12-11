@@ -8,12 +8,14 @@ updated: 2026-12-11
 status: published
 topic: Supply chain
 keywords: make to stock vs make to order, MTS vs MTO, assemble to order example, ATO vs MTO, order decoupling point, manufacturing strategy
-searchAliases: make to order|make to stock vs make to order|make to order vs make to stock|make to stock|build to stock
+searchAliases: make to order|make to stock vs make to order|make to order vs make to stock|make to stock|build to stock|what is make-to-order vs make-to-stock manufacturing? in 2026|what is make to order|what is “make to stock” vs “engineered to order” vs “assembled to order” for swagelok?|what is make-to-order vs make-to-stock manufacturing? reddit
 ---
 
 With make to stock (also called build to stock), the manufacturer finishes goods before the customer orders. With make to order, the customer’s order triggers production. Assemble to order sits between them: the manufacturer holds components and waits for the order to assemble the requested version. [ASCM supply chain dictionary](https://learn.ascm.org/sfc/servlet.shepherd/document/download/069R3000006PlDHIA0?operationContext=S1).
 
 A customer wants 20 bench lights dispatched within three days. Sales knows assembly takes two. Whether it can promise dispatch within three days depends on what is ready today: finished lights, common housings, or raw material still waiting for the first operation.
+
+For a configured fitting, check what the supplier must do after the order arrives. Picking a finished catalogue item is make to stock. Combining existing components to an approved design is assemble to order. Designing a new fitting to the customer’s specification is engineer to order. Confirm the route for the particular item before quoting a date.
 
 ## One product, three starting points
 
@@ -78,6 +80,8 @@ A business can stock a few popular finished versions, assemble less common stand
 For the bench-light order, the next conversation is specific. Are the finished lights the requested version? If using ATO, are every required fitting and an assembly slot available? If using MTO, will the customer accept the longer dispatch time?
 
 Agree that dispatch promise before accepting the order. Then measure against it. The [OTIF article](/notes/otif-vs-on-time-delivery/) follows the next question: did the full order actually reach the customer within the agreed delivery window?
+
+Further reading: [MRP and MPS: A Material Plan Still Needs a Feasible Schedule](https://vrolen.com/blog/mrp-mps-production-planning/) on Vrolen.
 
 ## Sources and example notes
 

@@ -80,6 +80,8 @@ Start the next discussion with the order, delay or defect you can observe. Choos
 
 ::video Khlp3JJMtJo | One café order shows why wasted movement and inconsistent preparation need different investigations.
 
+Further reading: [Lean Manufacturing vs Six Sigma: Differences and When to Use Each](https://vrolen.com/blog/lean-manufacturing-vs-six-sigma/) on Vrolen.
+
 ## Sources and example notes
 
 - [LEI: Kaizen](https://www.lean.org/lexicon-terms/kaizen/), daily improvement, events and follow-up.

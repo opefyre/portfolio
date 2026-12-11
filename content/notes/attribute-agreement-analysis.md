@@ -54,6 +54,8 @@ If the model-training labels come from these decisions, resolve unclear categori
 
 For an inspection method, record the decision it must support and the consequences of its disagreements. Then repeat the appropriate study after clarifying the method. Retain the individual ratings so the team can see what changed.
 
+Further reading: [Attribute Agreement Analysis: Do Inspectors Agree on Pass or Fail?](https://vrolen.com/blog/attribute-agreement-analysis/) on Vrolen.
+
 ## Sources
 
 - [Minitab fabric rating study](https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/measurement-system-analysis/how-to/attribute-agreement-analysis/attribute-agreement-analysis/before-you-start/example/).

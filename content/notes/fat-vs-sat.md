@@ -7,6 +7,7 @@ seoDescription: Compare factory and site acceptance testing. Learn what to test,
 status: published
 topic: Project management
 keywords: FAT vs SAT, factory acceptance test, site acceptance test, equipment acceptance checklist, commissioning
+searchAliases: what is site acceptance testing
 ---
 
 A factory acceptance test, or FAT, checks the agreed equipment or automation scope before shipment, usually at the supplier. A site acceptance test, or SAT, checks the installed scope at its destination. Site utilities, field connections and neighbouring systems can introduce conditions the supplier's test could not reproduce.

@@ -51,6 +51,8 @@ Use the separate production example to review prediction, trial and follow-up. T
 
 For the next coaching session, bring the current process record and the previous prediction. Leave with one next check, its expected result and a time to review the learning.
 
+Further reading: [Use PDCA to test a change and learn from the result.](https://vrolen.com/blog/pdca-cycle/) on Vrolen.
+
 ## Sources
 
 - [LEI improvement and coaching kata](https://www.lean.org/lexicon-terms/kata/).

@@ -80,3 +80,5 @@ The video follows a separate improvement example from a proposed change to a res
 - [Lean Enterprise Institute: Line management](https://www.lean.org/explore-lean/line-management/). Daily management, response and support for frontline work.
 
 All factory events, times, quantities and actions are fictional. The output board is one part of a management routine, not a suggested universal set of measures or meeting tiers.
+
+Further reading: [Operational excellence: responsibilities, working methods and follow-up](https://vrolen.com/blog/operational-excellence-manufacturing/) on Vrolen.

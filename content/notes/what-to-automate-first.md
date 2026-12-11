@@ -137,6 +137,8 @@ Move a process up a level only when mistakes would be small, reversible and noti
 Automation changes how people work. Here's how to make sure they actually switch to the new way.
 :::
 
+Further reading: [Workflow Automation, RPA or AI: Fix the Handoff First](https://vrolen.com/blog/workflow-automation-rpa-ai/) on Vrolen.
+
 ## Sources
 
 - Gartner (2025). [Gartner predicts over 40% of agentic AI projects will be canceled by end of 2027](https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027). Press release.

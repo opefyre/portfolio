@@ -8,6 +8,7 @@ seoDescription: Learn rolling-wave planning through a three-site rollout. Compar
 status: published
 topic: Project management
 keywords: rolling wave planning example, rolling wave vs progressive elaboration, planning package, progressive elaboration project management
+searchAliases: what is rolling wave planning
 ---
 
 **Rolling-wave planning means planning near-term work in detail while keeping later work at a higher level until there is enough information to develop it.** The later work stays in the plan. Its uncertainty stays visible too.

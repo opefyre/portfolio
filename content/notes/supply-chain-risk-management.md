@@ -73,6 +73,8 @@ For systems risk, rehearse how people would find orders, allocate stock and reco
 
 The [risk-versus-issue guide](/notes/project-risk-vs-issue/) provides a related distinction for project reviews. In the supply chain, follow the disruption all the way to the customer and back through the response. Record which customer commitments the response can protect and what happens if it falls short.
 
+Further reading: [The Bullwhip Effect: When Steady Sales Become Uneven Orders](https://vrolen.com/blog/bullwhip-effect-supply-chain/) on Vrolen.
+
 ## Sources and example notes
 
 - [CIPS: Vendor risk assessment](https://1prd-dxp.cips.org/intelligence-hub/risk-management/vendor-risk/assessment), supplier checks and common risk factors.

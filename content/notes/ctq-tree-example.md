@@ -1,13 +1,14 @@
 ---
 title: Critical-to-quality (CTQ) tree: a worked customer requirements example
 date: 2026-10-15
-updated: 2026-11-04
+updated: 2026-12-11
 summary: A customer asks for reliable deliveries. Does that mean earlier, within a receiving window, complete or usable? Build a CTQ tree before deciding what to measure.
 seoTitle: CTQ tree example: voice of the customer to CTQ
 seoDescription: Build a CTQ tree from customer feedback. Turn reliable delivery into agreed timing, quantity and condition requirements, then test the same shipment.
 status: published
 topic: Continuous improvement
 keywords: CTQ tree example, voice of customer to CTQ, critical to quality requirements, VOC vs CTQ, CTQ delivery example
+searchAliases: what is voc to ctq mapping in customer service
 ---
 
 **A critical-to-quality requirement, or CTQ, describes a measurable characteristic that matters to the customer. A CTQ tree breaks a broad need into the factors that matter and specific requirements you can check.** Voice of the customer, often shortened to VOC, is the evidence about what customers need and experience.
@@ -17,6 +18,8 @@ keywords: CTQ tree example, voice of customer to CTQ, critical to quality requir
 The supplier hears that and promises earlier arrivals. The customer has a different problem: trucks arrive before the receiving shift or turn up with part of the order missing.
 
 Moving every arrival earlier could improve the supplier's report and make the customer's morning harder. Before changing the target, find out what reliable means in that customer's work.
+
+In customer service, start with the actual complaint and agree what evidence would count as success. For “I had to chase my delivery,” a useful requirement might be a status update by an agreed deadline. Record when the customer needed the update and when they received it. A fast automated acknowledgement alone says little about whether they got an answer.
 
 ## VOC vs CTQ: feedback is the start of the definition
 
@@ -84,6 +87,8 @@ For a system project, put the agreed requirements into a [traceability matrix](/
 For a production characteristic, the next question may be whether the process can meet the specification consistently. [Cp and Cpk](/notes/process-capability-cp-cpk/) assess capability under appropriate conditions; they do not decide what the customer should accept. Check the measurement method and process stability before using those indices.
 
 A delivery discussion does not need a large tree. For this customer, three clear branches expose the important disagreement. Take those definitions back to the people receiving the goods before spending time improving the wrong version of reliability.
+
+Further reading: [Build a Manufacturing KPI Tree and Check Its Links](https://vrolen.com/blog/manufacturing-kpi-tree/) on Vrolen.
 
 ## Sources and example notes
 

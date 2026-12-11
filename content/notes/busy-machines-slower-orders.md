@@ -86,6 +86,8 @@ Put simply: fewer things in flight, each one moving. That's Little's Law applied
 
 ::video GQtL71bBuOQ | A separate office example: one five-minute approval waits two days in a busy team. It shows the same split between working time and waiting time.
 
+Further reading: [Your OEE Went Up. Customer Output Didn’t. What Happened?](https://vrolen.com/blog/oee-improved-throughput-did-not/) on Vrolen.
+
 ## Sources
 
 - Little, J. D. C. (2011). [Little's Law as viewed on its 50th anniversary](https://doi.org/10.1287/opre.1110.0940). *Operations Research*.

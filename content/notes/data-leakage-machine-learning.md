@@ -8,7 +8,7 @@ status: published
 topic: Industrial AI
 keywords: data leakage in machine learning, time series data leakage, train test split manufacturing, data leakage examples
 updated: 2026-12-11
-searchAliases: data leakage machine learning|data leakage in machine learning|machine learning data leakage|what is data leakage in machine learning|information leakage machine learning
+searchAliases: data leakage machine learning|data leakage in machine learning|machine learning data leakage|what is data leakage in machine learning|information leakage machine learning|how to detect data leakage machine learning|how to avoid data leakage in machine learning|what is data leakage in data science|what is data leakage in the context of machine learning|what is leakage in machine learning|what is data leakage in ml|what is data leakage in machine learning?|what is leakage in data science|how to prevent data leakage machine learning
 ---
 
 Data leakage in machine learning means information enters training or evaluation that the model would not have for a new prediction. A factory model can look accurate if its inputs include the inspection result it is supposed to predict. By the time that result exists, the prediction is too late to help.
@@ -51,6 +51,8 @@ The [forecasting-methods Note](/notes/demand-forecasting-methods/) uses the same
 Use development data to choose the method and its settings. Retain a final evaluation period or group that does not repeatedly feed back into those choices.
 
 Record the split rule, data cutoff, preprocessing fit and model version with the result. If someone cannot reconstruct what the model knew at prediction time, the score is not yet a dependable basis for a pilot decision.
+
+Further reading: [Manufacturing AI Data Leakage: Why the Test Score Fails on the Line](https://vrolen.com/blog/manufacturing-ai-data-leakage/) on Vrolen.
 
 ## Sources
 

@@ -79,3 +79,5 @@ The review should end with a feasible commitment from each side, not another req
 - [CIPS: Supplier development](https://1prd-dxp.cips.org/intelligence-hub/managing-suppliers/supplier-development). Joint capability improvement, selection and resource commitments.
 
 Orders, causes, hours and trial results are fictional. The two groups each contain twenty orders under the same agreed rule. Their comparison illustrates follow-up; it is not a causal study or a promised service gain.
+
+Further reading: [A Supplier Scorecard That Explains a Missed Delivery](https://vrolen.com/blog/supplier-performance-scorecard/) on Vrolen.

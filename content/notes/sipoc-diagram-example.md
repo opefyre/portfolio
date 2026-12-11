@@ -8,6 +8,7 @@ seoDescription: Build a SIPOC diagram using a maintenance planning example. Defi
 status: published
 topic: Continuous improvement
 keywords: SIPOC diagram example, what is SIPOC, SIPOC suppliers inputs process outputs customers, SIPOC vs process map, SIPOC Six Sigma
+searchAliases: what is a sipoc|what is sipoc
 ---
 
 Maintenance says the request is complete. Production says the machine still isn't working. Both teams are looking at the same job, but “complete” means something different to each of them.
@@ -87,6 +88,8 @@ For our factory, the first improvement meeting can stay much smaller. Put one re
 If either answer is no, change the handoff definition before building a report that counts it as success.
 
 ::video q5z6Nbm8kB4 | Vrolen's SIPOC video builds the diagram for its own process example, separate from the maintenance boundary above.
+
+Further reading: [Process Discovery: Choose a SIPOC, a Map or an Event Log](https://vrolen.com/blog/process-discovery-sipoc-mapping/) on Vrolen.
 
 ## Sources and example notes
 

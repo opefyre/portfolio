@@ -51,6 +51,8 @@ Regression that predicts a numeric target is usually supervised learning. A meth
 
 Before requesting more data or a different algorithm, write down the target you need, where its reference values come from and how the result will be checked on new work. That will tell you more about the feasible approach than a list of popular model names.
 
+Further reading: [Predictive quality: test the warning before changing the process](https://vrolen.com/blog/predictive-quality-manufacturing/) on Vrolen.
+
 ## Sources
 
 - [IBM supervised and unsupervised learning](https://www.ibm.com/think/topics/supervised-vs-unsupervised-learning).

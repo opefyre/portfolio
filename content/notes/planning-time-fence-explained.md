@@ -7,6 +7,7 @@ seoDescription: Understand planning time fences with a six-week example. Compare
 status: published
 topic: Supply chain
 keywords: planning time fence explained, frozen production schedule, MRP time fences, frozen slushy liquid zones, planning fence vs demand fence
+searchAliases: what is planning time fence
 ---
 
 **A planning time fence marks a near-term period in which the planning system restricts changes to supply proposals.** The purpose is to protect commitments already being prepared or executed. The system settings and your planning policy determine which changes are restricted.
@@ -93,6 +94,8 @@ Too short a fence can leave execution chasing frequent revisions. Too long a fen
 As each planning date advances, the near-term boundary advances too. Review the rule when lead times or operating conditions change. Repeated exceptions deserve a discussion in the [S&OP process](/notes/sales-operations-planning-explained/), where demand and supply choices can be resolved beyond the next batch.
 
 For this workshop, begin with week 2's 40-piece difference. Decide whether to retain the batch or authorise a feasible change, and leave the revised requirement visible either way.
+
+Further reading: [MRP and MPS: A Material Plan Still Needs a Feasible Schedule](https://vrolen.com/blog/mrp-mps-production-planning/) on Vrolen.
 
 ## Sources and example notes
 

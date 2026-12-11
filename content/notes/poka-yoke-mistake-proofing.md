@@ -82,6 +82,8 @@ For our station, the next review should name the failure precisely: reversed cov
 
 A keyed fixture can solve the first problem while leaving the other two untouched. Knowing that boundary is part of making the improvement useful.
 
+Further reading: [Poka-Yoke: Test the Mistakes Your Device Must Prevent](https://vrolen.com/blog/poka-yoke-mistake-proofing/) on Vrolen.
+
 ## Sources and example notes
 
 - [Lean Enterprise Institute: Error-Proofing](https://www.lean.org/lexicon-terms/error-proofing/). Purpose and examples involving orientation, missing parts and part selection.

@@ -8,7 +8,7 @@ status: published
 topic: Project management
 keywords: requirements traceability matrix example, RTM explained, requirements to test cases, bidirectional traceability
 updated: 2026-12-11
-searchAliases: requirements traceability matrix|traceability matrix|requirements traceability|requirement traceability matrix|requirements traceability matrix example|requirement traceability|example of requirements traceability matrix|requirements verification traceability matrix|requirement verification matrix|example requirements traceability matrix
+searchAliases: requirements traceability matrix|traceability matrix|requirements traceability|requirement traceability matrix|requirements traceability matrix example|requirement traceability|example of requirements traceability matrix|requirements verification traceability matrix|requirement verification matrix|example requirements traceability matrix|what is a traceability matrix|what is traceability matrix|what is requirements traceability|how to create a traceability matrix|what is requirements traceability matrix|what is a requirements traceability matrix|what is a requirement traceability matrix|what is a traceability matrix?
 ---
 
 **Requirements traceability connects each requirement to its source, the work that implements it and the evidence used to check it.** A requirements traceability matrix, often shortened to RTM, puts those links beside each other so the team can see missing work and assess changes.

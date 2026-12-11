@@ -1,12 +1,14 @@
 ---
 title: Throughput accounting: formula and a product mix example
 date: 2026-10-20
+updated: 2026-12-11
 summary: Product A earns more per unit. Product B earns more per scarce test minute. Calculate the feasible mix and see why the unit margin can point production the wrong way.
 seoTitle: Throughput accounting: a product mix example
 seoDescription: Calculate throughput per unit and bottleneck minute, then compare two feasible product mixes. See the short-run cost and demand assumptions behind the result.
 status: published
 topic: Operational excellence
 keywords: throughput accounting example, throughput accounting formula, bottleneck product mix, throughput per minute
+searchAliases: how to calculate throughput
 ---
 
 Product A leaves €60 after direct materials. Product B leaves €40. If that were all we knew, A would look like the product to make first.
@@ -16,6 +18,8 @@ Both need the same constrained test bench. A takes thirty minutes there; B takes
 **Throughput accounting examines how sales generate money after truly variable costs, with attention to the resource limiting the whole operation.** In the short-run convention used by [ACCA](https://www.accaglobal.com/gb/en/student/exam-support-resources/fundamentals-exams-study-resources/f5/technical-articles/throughput-constraints2.html), throughput per unit is selling price less direct materials. Other operating costs are treated as fixed over the decision period.
 
 Here, throughput is money. In [Little's Law](/notes/busy-machines-slower-orders/), throughput is an output rate such as orders per day. Keep those units separate.
+
+For physical throughput, divide completed units by elapsed time and state the process boundary. Throughput accounting uses money instead: subtract totally variable costs from sales, then divide throughput per unit by constraint minutes per unit when choosing what to make. Keep pieces per hour separate from euros per bench minute.
 
 ## Calculate throughput per bottleneck minute
 

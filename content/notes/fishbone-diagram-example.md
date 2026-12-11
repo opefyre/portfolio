@@ -72,3 +72,5 @@ If the warm-up explanation holds, change the instruction, train the affected rol
 - [ASQ: Fishbone diagram](https://asq.org/quality-resources/fishbone). Purpose, categories and construction procedure.
 
 All product, inspection and investigation details are fictional. The example stops short of claiming a confirmed cause or measured improvement. Actual test and containment requirements depend on the product and process.
+
+Further reading: [Root cause analysis example: investigating six packaging jams](https://vrolen.com/blog/root-cause-analysis/) on Vrolen.

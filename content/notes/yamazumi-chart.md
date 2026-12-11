@@ -77,6 +77,8 @@ Trial the new sequence with the operators and check safety, quality and repeat t
 
 Keep the original chart, proposed split and observed trial results together. If the transfer introduces five seconds of walking, put those five seconds into the comparison. Update the work instructions only after the team has checked the whole sequence.
 
+Further reading: [How to Balance a Production Line Without Just Moving the Bottleneck](https://vrolen.com/blog/line-balancing-manufacturing/) on Vrolen.
+
 ## Sources and calculations
 
 - [Lean Enterprise Institute operator balance chart](https://www.lean.org/lexicon-terms/operator-balance-chart/). Definition and work-element representation.

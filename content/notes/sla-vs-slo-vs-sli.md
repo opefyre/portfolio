@@ -7,6 +7,7 @@ seoDescription: Understand SLA, SLO and SLI through a warehouse outage. Compare 
 status: published
 topic: Digital transformation
 keywords: SLA vs SLO vs SLI, 99.99 SLA meaning, service level objective, service level indicator, four hour SLA, response vs resolution
+searchAliases: what is sli and slo
 ---
 
 An SLI is a service level indicator: the measure of service users receive. An SLO is a service level objective: the target for that measure.

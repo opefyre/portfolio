@@ -8,7 +8,7 @@ seoDescription: Calculate signed forecast bias over four weeks. Check which sign
 status: published
 topic: Supply chain
 keywords: forecast bias calculation, forecast bias formula, forecast bias vs accuracy, positive negative forecast bias, demand planning
-searchAliases: forecast bias|bias forecasting|forecast bias formula|forecasting bias|forecast bias detection
+searchAliases: forecast bias|bias forecasting|forecast bias formula|forecasting bias|forecast bias detection|how to calculate forecast bias|how to calculate bias in forecasting|what is forecast bias in demand planning
 ---
 
 Forecast bias measures whether forecasts tend to run high or low. Using forecast minus actual, **percentage bias = (total forecast − total actual) ÷ total actual × 100**. A positive result means overforecasting under this convention. If total actual demand is zero, report the signed difference in units.
@@ -75,6 +75,8 @@ If purchasing orders eight weeks ahead, evaluate that version of the forecast. A
 A persistent directional error may affect the stock you need, but the remedy depends on its cause and the cost of being wrong. Check lead-time variation and service targets before changing buffers. The [safety stock example](/notes/safety-stock-reorder-point/) takes that next step; the [AI planning note](/notes/ai-supply-chain-planning/) shows why a forecast still needs a decision about capacity and cost.
 
 Keep the signed errors and absolute errors for each week beside the monthly bias. In this example, that check exposes A's alternating misses before the team accepts the zero as evidence of a good forecast.
+
+Further reading: [Check whether each forecast review improves the forecast](https://vrolen.com/blog/forecast-value-added-analysis/) on Vrolen.
 
 ## Sources
 

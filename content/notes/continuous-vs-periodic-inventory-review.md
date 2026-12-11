@@ -70,6 +70,8 @@ The [safety-stock note](/notes/safety-stock-reorder-point/) covers uncertainty a
 
 Before changing a parameter, confirm when the system can release an order, when the supplier can act on it and when the receipt becomes usable. If the team orders only on Friday, put Friday into the policy.
 
+Further reading: [Safety Stock and Reorder Point: Size the Buffer You Actually Need](https://vrolen.com/blog/safety-stock-reorder-point/) on Vrolen.
+
 ## Sources and example notes
 
 - MIT, Chris Caplice. [Inventory Management: Probabilistic Demand](https://ocw.mit.edu/courses/esd-260j-logistics-systems-fall-2006/8b53c45fd26ffff706d815131e8d177e_lect11.pdf), slides 5 to 7: review timing, inventory position and policy notation.

@@ -8,7 +8,7 @@ updated: 2026-12-11
 status: published
 topic: Project management
 keywords: stakeholder mapping example, power interest matrix, stakeholder analysis, stakeholder engagement plan
-searchAliases: power interest matrix|power interest grid example|stakeholder power interest matrix|power interest grid|power influence grid|power influence matrix|power and interest grid|stakeholder power interest grid|power interest matrix stakeholders|power vs interest grid
+searchAliases: power interest matrix|power interest grid example|stakeholder power interest matrix|power interest grid|power influence grid|power influence matrix|power and interest grid|stakeholder power interest grid|power interest matrix stakeholders|power vs interest grid|what is a power interest grid|what is a stakeholder matrix
 ---
 
 **Stakeholder mapping identifies the people and groups who can affect a project or are affected by it, then helps decide how to involve them.** A power-interest matrix is one way to organise that conversation. Include people whose work changes even when they have little formal authority.

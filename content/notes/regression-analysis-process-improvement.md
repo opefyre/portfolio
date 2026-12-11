@@ -57,6 +57,8 @@ Use the [design-of-experiments example](/notes/design-of-experiments-example/) w
 
 For a model review, keep the equation, residuals, observed range and intended decision together. State the requirement first, then decide whether the remaining prediction error is acceptable for that use.
 
+Further reading: [Design of Experiments: See When Two Settings Interact](https://vrolen.com/blog/design-of-experiments-manufacturing/) on Vrolen.
+
 ## Sources
 
 - [NIST least squares regression](https://www.itl.nist.gov/div898/handbook/pmd/section1/pmd141.htm).

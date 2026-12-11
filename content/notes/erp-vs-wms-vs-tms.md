@@ -8,7 +8,7 @@ status: published
 topic: Digital transformation
 keywords: ERP vs WMS vs TMS, warehouse management system, transportation management system, order fulfilment systems
 updated: 2026-12-11
-searchAliases: erp wms tms|wms vs tms|wms tms erp|tms wms|tms wms erp
+searchAliases: erp wms tms|wms vs tms|wms tms erp|tms wms|tms wms erp|what is tms and wms in logistics?|what is wms and tms
 ---
 
 ERP (enterprise resource planning) records the customer order. A WMS (warehouse management system) directs the pick and records what leaves storage. A TMS (transportation management system) plans the shipment and tracks its progress.
@@ -66,6 +66,8 @@ The warehouse lead needs to know where to correct a wrong lot. The transport tea
 Write those rules into the [data-governance record](/notes/data-governance-explained/) and test them with actual exception cases. An interface specification that lists fields without naming the decision owner leaves important work undefined.
 
 For a factory view, the [ERP, MES and SCADA note](/notes/erp-mes-scada/) follows the production layers. ERP/WMS/TMS follows fulfilment beyond the factory. The two maps should meet at agreed events rather than compete to own the same status.
+
+Further reading: [Understand where ERP, MES, MOM, QMS, CMMS, and improvement platforms fit.](https://vrolen.com/blog/manufacturing-software-guide/) on Vrolen.
 
 ## Sources and example notes
 

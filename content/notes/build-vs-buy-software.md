@@ -4,10 +4,11 @@ date: 2026-10-15
 summary: A warehouse needs an approval workflow. Before choosing a new app or a custom build, compare what each route solves and what the team will have to maintain.
 seoTitle: Build vs buy software: cost and configuration
 seoDescription: Compare building, buying and configuring software through one warehouse workflow. Check requirements, support, integrations and costs over three to eight years.
-updated: 2026-10-24
+updated: 2026-12-11
 status: published
 topic: Digital transformation
 keywords: build vs buy software, configure vs customize, software build buy decision, software total cost of ownership
+searchAliases: what is the cost of building custom courier software in-house versus buying a system?
 ---
 
 **Build vs buy is a decision about how to obtain and maintain software for a particular need.** Building creates a tailored solution. Buying uses an existing product. Configuration changes supported settings; customisation changes or extends behaviour through code.
@@ -65,6 +66,10 @@ That makes the existing workflow the lowest cash-cost route in this example. Qua
 
 The [procurement savings example](/notes/when-procurement-savings-increase-total-cost/) follows the same principle with suppliers: include the cost that moves elsewhere when the quoted price falls.
 
+## What would custom courier software cost?
+
+For a courier operation, price the same dispatch, driver tracking and proof-of-delivery requirements on both sides. For a build, count engineering time, integrations, hosting and ongoing support. For a bought system, count setup, integrations, training, subscription and any per-delivery fees at your expected volume. Compare both over the same number of years. The warehouse figures above price an approval workflow. A courier budget needs its own delivery volumes, rates and supplier quotes.
+
 ## Add the commitments that the price leaves out
 
 Keep internal staff capacity separate from the cash table. Who must configure the rules, support users and retest an upgrade? An existing employee's time still matters even when it creates no additional payroll payment.
@@ -80,6 +85,8 @@ For this warehouse, test the existing workflow first because it is assumed to me
 Record the chosen scope, evidence, cost horizon and operating owner. State what would trigger another review, such as a major volume change or a supplier ending support.
 
 Leave the next team a record of what was chosen, which work remains theirs and why the decision made sense.
+
+Further reading: [How to Evaluate Manufacturing Analytics Software in 2026](https://vrolen.com/blog/manufacturing-analytics-software-buyers-guide/) on Vrolen.
 
 ## Sources and example notes
 

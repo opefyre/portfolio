@@ -1,12 +1,14 @@
 ---
 title: Supply chain network design: one warehouse or two?
 date: 2026-10-21
+updated: 2026-12-11
 summary: A regional warehouse shortens deliveries, adds fixed cost and splits stock. Compare the same demand under two feasible networks before calling either one cheaper.
 seoTitle: Supply chain network design: one warehouse or two?
 seoDescription: Compare one central warehouse with two regional sites using fixed costs, transport, stockholding and customer service. Work out the volume break-even point.
 status: published
 topic: Supply chain
 keywords: supply chain network design, warehouse network design, facility location, distribution network example
+searchAliases: what is a fulfillment network vs a single warehouse?|what is the difference between building through an organised platform versus a traditional local supplier network?
 ---
 
 **Supply chain network design decides where facilities should be, what they should do and which demand they should serve.** It concerns the shape of the network before a planner works out next week's replenishment through it.
@@ -14,6 +16,8 @@ keywords: supply chain network design, warehouse network design, facility locati
 A sales team wants another warehouse closer to customers. Finance sees another lease. Both are looking at a real consequence, but neither view settles the decision.
 
 The comparison needs the same customer demand, a clear service requirement and the costs that actually change.
+
+A single warehouse is one facility. A fulfilment network includes the sites, routes and decisions that move each order to its customer. If you source through a platform, check who chooses the supplier, confirms stock and handles a late delivery. With direct local suppliers, your team may coordinate those decisions itself. Either arrangement can use one warehouse or several.
 
 ## Define the delivery promise before comparing locations
 
@@ -77,3 +81,5 @@ Once the footprint and customer assignments are chosen, [distribution requiremen
 - [MIT Center for Transportation and Logistics: Supply Chain Design Lab](https://ctl.mit.edu/research/supply-chain-design-lab). Network design, cost/service trade-offs, inventory and uncertainty.
 
 All demand, costs, capacities and service times are fictional. The model compares two defined networks and excludes taxes, setup cash flows and transition disruption. An investment decision needs those cash flows as well as recurring operating cost.
+
+Further reading: [Discrete event simulation explained with a three-job queue](https://vrolen.com/blog/discrete-event-simulation-explained/) on Vrolen.

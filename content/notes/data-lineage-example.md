@@ -88,3 +88,5 @@ Storage and reporting have different jobs in that trace. The [data lake vs data 
 - [IBM: Data lineage](https://www.ibm.com/think/topics/data-lineage), origin, transformations, destinations and impact analysis.
 
 All records, times, rule versions and consumers are fictional. Times use one local warehouse clock. Held and allocated quantities are disjoint. The map establishes a stated derivation, not that the source records are accurate or that every possible downstream use has been discovered.
+
+Further reading: [Agree what a factory event means before another team uses it](https://vrolen.com/blog/factory-data-contracts/) on Vrolen.

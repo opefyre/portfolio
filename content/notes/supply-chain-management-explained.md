@@ -71,6 +71,8 @@ Those are management principles from a named article, not seven steps an order p
 
 For a first review, take one order and follow its promise, stock, supply, delivery, invoice and any return. Ask where the records disagree and who can settle the difference. That is a manageable way to see the supply chain as a connected operation.
 
+Further reading: [S&OP vs S&OE: how planning differs from execution](https://vrolen.com/blog/sales-operations-planning-execution/) on Vrolen.
+
 ## Sources and example notes
 
 - [CSCMP: SCM definitions](https://cscmp.org/CSCMP/Educate/SCM_Definitions_and_Glossary_of_Terms.aspx), scope of supply chain management and logistics.
