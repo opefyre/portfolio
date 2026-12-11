@@ -1,13 +1,14 @@
 ---
 title: Earned value management: follow a €200k project
 date: 2026-09-29
-updated: 2026-11-04
+updated: 2026-12-11
 summary: Follow a €200k warehouse-system project through planned value, earned value and actual cost. Calculate CPI, SPI, EAC and TCPI, then check the assumptions behind the forecasts.
 status: published
 topic: Project management
 keywords: earned value management, EVM, CPI, SPI, estimate at completion, EAC, TCPI, earned schedule, cost performance index, project controls, PMP
 seoTitle: Earned value management: CPI, SPI and EAC formulas
 seoDescription: Calculate CPI, SPI and EAC with a €200k project example. Learn PV, EV, AC and TCPI, compare forecast formulas and understand where SPI misleads.
+searchAliases: what is cpi and spi
 ---
 
 "We've spent 40% of the budget and we're about 40% done." Before accepting that update, check which work the team completed and how it measured progress.
@@ -18,7 +19,7 @@ seoDescription: Calculate CPI, SPI and EAC with a €200k project example. Learn
 - **PV** (planned value): what the plan said should be done by now, in budget terms.
 - **EV** (earned value): what is actually done, valued at its budget.
 - **AC** (actual cost): cost incurred for work performed, including work still in progress.
-- **CPI = EV ÷ AC** tells you cost efficiency. **SPI = EV ÷ PV** tells you schedule efficiency. Below 1.0 calls for investigation.
+- **CPI = EV ÷ AC** tells you cost efficiency. **SPI = EV ÷ PV** compares the budget value of completed work with the work planned by today. CPI below 1 means the work cost more than its earned value. SPI below 1 means less planned value has been earned than scheduled. Check the critical path before translating that gap into a finish date.
 - The most common forecast is **EAC = BAC ÷ CPI**: the final cost if the current efficiency continues.
 :::
 

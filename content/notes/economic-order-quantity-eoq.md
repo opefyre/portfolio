@@ -8,7 +8,7 @@ updated: 2026-12-11
 status: published
 topic: Supply chain
 keywords: EOQ formula, economic order quantity example, EOQ calculator, EOQ vs reorder point, ordering cost holding cost
-searchAliases: how to calculate eoq|eoq formula|economic order quantity formula|ordering cost formula|eoq calculation
+searchAliases: how to calculate eoq|eoq formula|economic order quantity formula|ordering cost formula|eoq calculation|how to find eoq|how to calculate the eoq|how to calculate economic order quantity|what is eoq|how to calculate ordering cost|how to compute eoq|how to calculate optimal order quantity|what is e o q
 ---
 
 The economic order quantity formula is **EOQ = √(2 × annual demand × cost per order ÷ annual holding cost per unit)**. It gives the batch size with the lowest combined ordering and holding cost under the steady-demand assumptions below.

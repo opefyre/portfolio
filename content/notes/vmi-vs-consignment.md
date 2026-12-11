@@ -71,6 +71,8 @@ The [procurement total-cost example](/notes/when-procurement-savings-increase-to
 
 For the next supplier discussion, write down two separate answers: who decides the next replenishment, and what event changes ownership. Then check that the warehouse, purchasing and settlement records all follow those answers.
 
+Further reading: [The Bullwhip Effect: When Steady Sales Become Uneven Orders](https://vrolen.com/blog/bullwhip-effect-supply-chain/) on Vrolen.
+
 ## Sources and example notes
 
 - Oracle PeopleSoft. [Understanding Vendor Managed Inventory](https://docs.oracle.com/cd/G24469_01/fscm92pbr53/eng/fscm/sinv/UnderstandingVendorManagedInventory-9f2467.html). Consigned and non-consigned VMI, consumption reporting and replenishment.

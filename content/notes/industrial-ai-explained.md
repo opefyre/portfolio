@@ -1,12 +1,14 @@
 ---
 title: What is industrial AI? Examples and limits
 date: 2026-10-25
-summary: Learn what industrial AI does, how it differs from generative AI, and how to connect a model output to an operating decision.
+updated: 2026-12-11
+summary: A camera flags 293 parts for inspection. Only 95 are defective. Follow that factory example to see what the model decides and what the operator still needs to check.
 seoTitle: What is industrial AI? Examples and limits
-seoDescription: Learn what industrial AI does, how it differs from generative AI, and how to connect a model output to an operating decision.
+seoDescription: See industrial AI at work in a factory inspection example. Follow a flagged part from the model’s score to the operator’s decision.
 status: published
 topic: Industrial AI
 keywords: industrial AI, what is industrial AI, industrial AI vs generative AI, AI in manufacturing examples
+searchAliases: what is industrial ai|what is industrial artificial intelligence|what is industrial ai in manufacturing in plain english
 ---
 
 Industrial AI means applying artificial intelligence to industrial work, such as inspecting parts, estimating equipment condition or helping a planner evaluate a schedule. The term describes where people use AI. It does not identify one kind of model.
@@ -49,6 +51,8 @@ For inspection, retain independent checks on passed parts as well as flagged one
 Use the [inspection business case](/notes/ai-visual-inspection-roi/) when the error counts are available. Use the [multi-site rollout guide](/notes/scaling-ai-manufacturing/) when a working pilot needs to move to another plant.
 
 Before approving the next demonstration, ask the supplier to follow one output through to the action, owner and recorded result. That makes the proposed application specific enough to evaluate.
+
+Further reading: [Deploy industrial AI around a decision that people can verify.](https://vrolen.com/blog/industrial-ai-manufacturing/) on Vrolen.
 
 ## Sources
 

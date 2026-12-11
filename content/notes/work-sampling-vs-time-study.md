@@ -70,6 +70,8 @@ Neither result by itself estimates cash savings or a safe reduction in staffing.
 
 Before the next measurement session, write down the required result and its unit. If you need minutes per job, define and time the job. If you need the distribution of activity across an operating window, design the snapshots for that window.
 
+Further reading: [Standardized-Work Combination Table: A Two-Machine Example](https://vrolen.com/blog/standardized-work-combination-table/) on Vrolen.
+
 ## Sources and example notes
 
 - [NPTEL: work sampling, lecture 10](https://archive.nptel.ac.in/content/storage2/courses/112107142/part1/lecture10.htm), random instantaneous observations, activity proportions and the published 365-of-500 illustration.

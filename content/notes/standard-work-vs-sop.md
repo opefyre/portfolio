@@ -97,6 +97,8 @@ For the wider connection to flow and pull, see [Vrolen's Lean manufacturing guid
 
 ::video 8_VDXl2bk90 | An electric kettle cell with a 60-second takt, a different station from the packing example above.
 
+Further reading: [Standardized-Work Combination Table: A Two-Machine Example](https://vrolen.com/blog/standardized-work-combination-table/) on Vrolen.
+
 ## Sources and example notes
 
 - [Lean Enterprise Institute: Standardized Work](https://www.lean.org/lexicon-terms/standardized-work/). The three elements, combination chart and related training forms.

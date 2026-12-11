@@ -51,6 +51,8 @@ Record the monitoring period, comparison baseline, product or operating groups a
 
 For the next monitoring alert, first establish whether the change concerns the data record, the operating conditions or the prediction relationship. Then decide what needs correction, evaluation or an approved model release.
 
+Further reading: [Industrial AI Drift Monitoring: Did the Data Change or the Results Get Worse?](https://vrolen.com/blog/industrial-ai-drift-monitoring/) on Vrolen.
+
 ## Sources
 
 - [Google concept drift definition](https://developers.google.com/machine-learning/glossary#concept-drift).

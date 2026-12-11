@@ -47,6 +47,8 @@ The [SMED example](/notes/smed-changeover-smaller-batches/) applies related ques
 
 After a supported trial, update the method and its instructions. Retain the before-and-after sequence so the next person can see which work changed and whether the claimed time was actually removed from the cycle.
 
+Further reading: [The 8 Wastes of Lean Manufacturing, with Examples](https://vrolen.com/blog/eight-wastes-lean-manufacturing/) on Vrolen.
+
 ## Sources
 
 - [LEI ECRS lesson by Art Smalley](https://www.lean.org/the-lean-post/articles/the-art-of-lean-use-these-tools-to-help-you-improve-a-process-part-1/).

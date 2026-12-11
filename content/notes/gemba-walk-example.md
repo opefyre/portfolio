@@ -78,6 +78,8 @@ If the records support a release-delay explanation, agree a small trial with the
 
 Return to the team with what the records showed and what will happen next. Otherwise, they have spent time explaining a problem and still have to work around it tomorrow.
 
+Further reading: [Gemba Walks: Observe the Work, Then Choose a Useful Next Step](https://vrolen.com/blog/gemba-walk-process-observation/) on Vrolen.
+
 ## Sources and example notes
 
 - Lean Enterprise Institute. [Gemba](https://www.lean.org/lexicon-terms/gemba/). Direct observation, inquiry and following work across functions.

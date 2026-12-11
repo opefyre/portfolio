@@ -8,7 +8,7 @@ status: published
 topic: Supply chain
 keywords: reverse logistics meaning, reverse logistics process example, returns management, product disposition, reverse supply chain
 updated: 2026-12-11
-searchAliases: reverse logistics|what is reverse logistics|reverse logistics process|reverse logistics examples|reverse logistics tracking
+searchAliases: reverse logistics|what is reverse logistics|reverse logistics process|reverse logistics examples|reverse logistics tracking|what is meant by reverse logistics|what is a reverse logistics|what is reverse logistics?
 ---
 
 Reverse logistics covers what happens when goods come back: receiving them, inspecting their condition and deciding whether to reuse, repair or dispose of them. Tracking a return takes more than a delivery scan. A pump can be back in the warehouse while the customer is still waiting for credit and the stock is still on hold.

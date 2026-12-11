@@ -8,7 +8,7 @@ updated: 2026-12-11
 status: published
 topic: Supply chain
 keywords: OTIF vs on time delivery, OTIF calculation example, on time in full formula, delivery performance, original promise date, OTIF vs fill rate
-searchAliases: otif|otif meaning|what is otif|otif score|otif performance
+searchAliases: otif|otif meaning|what is otif|otif score|otif performance|what is otif in manufacturing|what is otif performance|how to measure otif
 ---
 
 OTIF stands for **on time in full**. For an order-based OTIF score, divide the number of orders received both on time and in full by the total number due, then multiply by 100. An order that arrives on time but two cases short fails the check.

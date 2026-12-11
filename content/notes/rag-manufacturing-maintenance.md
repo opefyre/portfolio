@@ -51,6 +51,8 @@ The [SOP comparison](/notes/standard-work-vs-sop/) explains why making an instru
 
 Before using the assistant for maintenance decisions, ask a qualified reviewer to verify the passage, revision and action conditions for each acceptance-test answer. Record retrieval failures separately from generation errors so the team can fix the part that failed.
 
+Further reading: [Predictive maintenance: check the warning and plan the response](https://vrolen.com/blog/predictive-maintenance-in-manufacturing/) on Vrolen.
+
 ## Sources
 
 - [Microsoft retrieval augmented generation](https://learn.microsoft.com/azure/ai-studio/concepts/retrieval-augmented-generation).

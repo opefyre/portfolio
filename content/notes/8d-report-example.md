@@ -8,7 +8,7 @@ updated: 2026-12-11
 status: published
 topic: Operational excellence
 keywords: 8D report example, 8D problem solving, eight disciplines, containment vs corrective action, occurrence cause escape cause
-searchAliases: 8d report|8d reports|8d report example|document interim containment actions in 8d|8d report englisch
+searchAliases: 8d report|8d reports|8d report example|document interim containment actions in 8d|8d report englisch|what is 8d report|what is an 8d report|what is 8d report in quality
 ---
 
 An 8D report records how a team protected the customer, found the cause of a problem and checked that its fix held. The eight disciplines run from forming the team (D1) through closure (D8). Some organisations use D0 to record the initial response.
@@ -109,3 +109,5 @@ Close this report after the team reviews the agreed evidence and the operating o
 All products, causes, counts, trial results and timing are fictional. The three-lot check was chosen for this example, not as a required sample size for every correction.
 
 The action comparison explains general terms and does not claim regulated CAPA compliance.
+
+Further reading: [How to write a supplier 8D report: a corrective action example](https://vrolen.com/blog/8d-report-manufacturing/) on Vrolen.

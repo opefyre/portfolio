@@ -8,6 +8,7 @@ seoDescription: Learn sales and operations planning through a 12,000-unit demand
 status: published
 topic: Supply chain
 keywords: what is S&OP, sales and operations planning example, S&OP process, S&OP vs S&OE, demand supply planning
+searchAliases: what is s&op|what is s&op in supply chain|what is s and op|what is s&op mean|what is s & op|what is s&op planning
 ---
 
 Sales brings a demand plan for 12,000 units next month. Operations can produce 10,000 in normal time. Finance's budget assumes the sales plan will happen without extra cost.
@@ -93,6 +94,8 @@ If a component slips, the execution team should use the agreed priorities and es
 The [AI supply chain planning example](/notes/ai-supply-chain-planning/) follows the same transition from a forecast to a decision about stock, capacity and delivery. More accurate numbers help, but the company still needs to choose an option and own its consequences.
 
 Leave the review with one dated plan, its unresolved conditions and the people responsible for them. Then compare what happened with what the approval assumed. That gives the next review something firmer than three departments repeating their original numbers.
+
+Further reading: [S&OP vs S&OE: how planning differs from execution](https://vrolen.com/blog/sales-operations-planning-execution/) on Vrolen.
 
 ## Sources
 

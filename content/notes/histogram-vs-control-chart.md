@@ -51,6 +51,8 @@ The [chart chooser](/notes/which-control-chart-to-use/) explains why measurement
 
 For the next report, keep the distribution view beside the ordered record when both questions matter. Sorting a spreadsheet for a histogram should not destroy the source order needed for the process investigation.
 
+Further reading: [Control Charts: When Should You Adjust the Process?](https://vrolen.com/blog/control-charts-manufacturing/) on Vrolen.
+
 ## Sources
 
 - [NIST histogram guidance](https://www.itl.nist.gov/div898/handbook/eda/section3/histogra.htm).

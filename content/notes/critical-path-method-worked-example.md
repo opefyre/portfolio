@@ -143,6 +143,8 @@ For integration, optimistic 9 days, most likely 12 and pessimistic 21 gives (9 +
 Once the schedule exists, earned value tells you whether the project is ahead or behind on cost and time, with three numbers.
 :::
 
+Further reading: [Critical Path and Critical Chain When Projects Share People](https://vrolen.com/blog/critical-path-critical-chain/) on Vrolen.
+
 ## Sources
 
 - Kelley, J. E. & Walker, M. R. (1959). [Critical-path planning and scheduling](https://doi.org/10.1145/1460299.1460318). *Proceedings of the Eastern Joint IRE-AIEE-ACM Computer Conference*.

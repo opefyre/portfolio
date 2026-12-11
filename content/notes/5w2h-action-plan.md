@@ -47,6 +47,8 @@ Use the seven fields where they expose missing delivery detail. Link to supporti
 
 When a date, method or owner changes, update the action and tell the people affected. Close it with the agreed evidence of completion, such as the recorded connection test here, rather than a general statement that communication improved.
 
+Further reading: [A3 Problem Solving: A Worked Example and Seven-Section Worksheet](https://vrolen.com/blog/a3-problem-solving-manufacturing/) on Vrolen.
+
 ## Sources
 
 - [ASQ action planning questions](https://asq.org/quality-resources/problem-solving).

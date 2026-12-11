@@ -53,6 +53,8 @@ Keep training evidence tied to the task and current method. A changed fixture or
 
 For the packing task, obtain the current seal and label criteria, then use them in the demonstration and observed practice. Record what the learner can perform before signing off the training.
 
+Further reading: [Manufacturing Skills Matrix: Find the Coverage Gap Before the Shift](https://vrolen.com/blog/manufacturing-skills-matrix/) on Vrolen.
+
 ## Sources
 
 - [LEI Training Within Industry](https://www.lean.org/lexicon-terms/training-within-industry-twi/).

@@ -28,3 +28,5 @@ In software, run tests and reviews close to the change. [Cargo & Consequence](/w
 At BAT, launch time came down from about five months to two through better planning: readiness checks, named owners and regular decisions across sourcing, planning, manufacturing and quality. Problems showed up while there was still time to fix them.
 
 Before releasing a software change, check the affected workflow, its tests and the people responsible for support. Resolve any missing prerequisite before committing the release date.
+
+Further reading: [Understand where ERP, MES, MOM, QMS, CMMS, and improvement platforms fit.](https://vrolen.com/blog/manufacturing-software-guide/) on Vrolen.

@@ -118,6 +118,8 @@ Use the automation scoring model and business case for selection. Return to the 
 
 The next benefits report should make the result easy to check. State what improved, what expense changed, what it cost, and who will act on the gap.
 
+Further reading: [Workflow Automation, RPA or AI: Fix the Handoff First](https://vrolen.com/blog/workflow-automation-rpa-ai/) on Vrolen.
+
 ## Sources
 
 - HM Treasury and Government Finance Function. [Government guidance on measuring efficiency](https://www.gov.uk/government/publications/the-government-efficiency-framework/the-government-efficiency-framework--2). Baselines, cash and non-cash benefits, costs and double counting.

@@ -79,6 +79,8 @@ The causes of delay differ. In this case, the immediate recovery depends on inte
 
 End the recovery review with an approved option, confirmed people and a next check. Report the forecast finish against the original commitment so the effect of the decision stays visible.
 
+Further reading: [Project Bottlenecks: Find the Queue Holding Up the Work](https://vrolen.com/blog/project-bottlenecks-workflow/) on Vrolen.
+
 ## Sources and example notes
 
 - [GAO: Schedule Assessment Guide](https://www.gao.gov/products/gao-16-89g), 2015, dependency logic, resource realism and maintaining schedules against an approved plan.

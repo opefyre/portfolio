@@ -102,6 +102,8 @@ A [data catalog or dictionary](/notes/data-catalog-vs-data-dictionary/) can stor
 
 For this warehouse, start with the three screens already using “available”. Confirm each decision, agree the fields it needs and check one shared snapshot through all three. Expand the ownership arrangement when the next cross-team definition needs it.
 
+Further reading: [Agree what a factory event means before another team uses it](https://vrolen.com/blog/factory-data-contracts/) on Vrolen.
+
 ## Sources and example notes
 
 - [IBM: System of record vs source of truth](https://www.ibm.com/think/topics/system-of-record-vs-source-of-truth). Source authority and reconciled views.

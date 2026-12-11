@@ -50,6 +50,8 @@ The [automation scoring Note](/notes/what-to-automate-first/) assesses process s
 
 Bring the next few bounded proposals with their evidence and requirements. Choose a next check the team can actually resource, record why it was selected and revisit the estimate after the result.
 
+Further reading: [Fund the improvement portfolio your operation can actually finish.](https://vrolen.com/blog/continuous-improvement-project-portfolio/) on Vrolen.
+
 ## Sources
 
 - [ASQ impact effort matrix](https://asq.org/quality-resources/impact-effort-matrix).

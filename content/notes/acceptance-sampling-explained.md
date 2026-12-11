@@ -86,6 +86,8 @@ Sampling answers a question about this lot. The [control-chart note](/notes/cont
 
 Record “accepted under n = 50, c = 1; one nonconforming unit found”, so the next person can understand how the lot decision was made.
 
+Further reading: [C=0 acceptance sampling: when do you accept or reject a lot?](https://vrolen.com/blog/acceptance-sampling-manufacturing/) on Vrolen.
+
 ## Sources and example notes
 
 - [NIST: What is acceptance sampling?](https://www.itl.nist.gov/div898/handbook/pmc/section2/pmc21.htm). Purpose and random selection.

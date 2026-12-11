@@ -71,3 +71,5 @@ A separate packing-station example shows how tool locations, labels and refill r
 The task, distances and proposed arrangement are fictional. The figure uses the stated route geometry; it is not a workstation specification. No walking speed, labour saving or output increase is assumed.
 
 Try [Move Less](/tools/move-less/). Move supplies beside a packing bench and compare the walking distance per order.
+
+Further reading: [Move from a static VSM to a testable future state.](https://vrolen.com/blog/value-stream-mapping/) on Vrolen.

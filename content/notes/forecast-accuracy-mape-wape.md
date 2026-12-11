@@ -8,7 +8,7 @@ topic: Supply chain
 keywords: MAPE vs WAPE, WAPE vs MAE, WMAPE, forecast accuracy calculator, forecast bias, demand planning
 seoTitle: MAPE vs WAPE: formulas, example and calculator
 seoDescription: Compare MAPE, WAPE and MAE formulas with the same forecasts. Try the calculator, check zero-demand limits and see why the metrics can pick different winners.
-searchAliases: mape and wape|wape vs mape
+searchAliases: mape and wape|wape vs mape|what is mape in forecasting|what is mape
 ---
 
 MAPE (mean absolute percentage error) averages the absolute percentage errors, giving each observation equal weight. WAPE (weighted absolute percentage error) adds the absolute errors first, then divides by the sum of absolute actuals. Multiply by 100 to express either score as a percentage.
@@ -129,6 +129,8 @@ Prefer Excel? Use the original worked example and blank input sheet, with MAPE, 
 A better forecast may change the inventory you need. It does not justify cutting every buffer by the same percentage. Check lead-time variability and the service requirement in the [safety stock and reorder point example](/notes/safety-stock-reorder-point/).
 
 At the next review, name the product group, forecast date, horizon and measure. Inspect the largest unit misses as well as the average before changing the orders.
+
+Further reading: [Check whether each forecast review improves the forecast](https://vrolen.com/blog/forecast-value-added-analysis/) on Vrolen.
 
 ## Sources
 

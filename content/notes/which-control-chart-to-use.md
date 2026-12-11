@@ -60,6 +60,8 @@ Record what one observation represents, when it is collected, the subgroup or de
 
 Then choose the chart and its baseline. Preserve the source observations so a later analyst can reconstruct what each plotted point means.
 
+Further reading: [Control Charts: When Should You Adjust the Process?](https://vrolen.com/blog/control-charts-manufacturing/) on Vrolen.
+
 ## Sources
 
 - [Minitab chart selection by measurement type](https://support.minitab.com/en-us/real-time-spc/quality-analyses/available-analyses-by-measurement-type/).

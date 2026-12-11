@@ -121,6 +121,8 @@ In a small business, the same person may make all three decisions. The distincti
 
 For the next review, bring one view of requested work, available capacity and consequences of deferral. Then update each affected plan to match the decision. Separate project approvals are much easier to trust when they agree with the company's total commitments.
 
+Further reading: [Fund the improvement portfolio your operation can actually finish.](https://vrolen.com/blog/continuous-improvement-project-portfolio/) on Vrolen.
+
 ## Sources and example notes
 
 - [ASQ: Pareto charts](https://asq.org/quality-resources/pareto), measured categories rather than a guaranteed 80/20 split.

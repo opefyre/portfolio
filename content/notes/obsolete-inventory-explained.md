@@ -8,7 +8,7 @@ status: published
 topic: Supply chain
 keywords: obsolete inventory meaning, inventory obsolescence, slow moving vs obsolete inventory, obsolete stock management
 updated: 2026-12-11
-searchAliases: obsolete assets|obsolete inventory|obsolete inventory management|inventory obsolescence|stock obsolescence|excess and obsolete inventory|excess and obsolescence|obsolete inventory texas|obsolete stock|obsolete items meaning
+searchAliases: obsolete assets|obsolete inventory|obsolete inventory management|inventory obsolescence|stock obsolescence|excess and obsolete inventory|excess and obsolescence|obsolete inventory texas|obsolete stock|obsolete items meaning|what is obsolete inventory|what is obsolete disposition|what is obsolete items|what is obsolete equipment|what is obsolete utilization
 ---
 
 A stock-ageing report flags everything that has not moved for a year. The list includes a repair spare, current packaging and a component for a discontinued product.
@@ -46,6 +46,8 @@ For the packaging, check the version-change date and the orders still needing th
 For the controller, ask whether an alternative application is technically approved. Similar dimensions or a compatible-looking connector are not approval to substitute it.
 
 Keep these decisions with the item, revision, location, quantity, evidence date and owner. A report that groups revisions under one item number can hide the stock the operation can actually use.
+
+If the item is a spare for obsolete equipment, check whether any machines still in service can use it. Recent usage tells you how often the spare moved. The installed equipment list tells you whether a future use remains. Record that check before approving resale, return or disposal.
 
 ## Give the stock an approved disposition
 

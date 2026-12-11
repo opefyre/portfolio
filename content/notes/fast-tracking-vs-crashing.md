@@ -8,6 +8,7 @@ seoDescription: Compare fast-tracking and crashing on one project schedule. Expl
 status: published
 topic: Project management
 keywords: fast tracking vs crashing, schedule compression example, project crashing cost, fast tracking project management
+searchAliases: what is fast tracking and crashing in project management|what is fast tracking
 ---
 
 **Fast-tracking overlaps activities that were planned in sequence. Crashing shortens activity durations, often through extra resources or overtime.** Both are schedule-compression methods: ways to finish the agreed work earlier.
@@ -90,6 +91,8 @@ For crashing, get a credible shortened duration and price, with the people, acce
 Keep test coverage and release criteria visible in both options. Deleting a test or quietly reducing the deliverable changes scope. It is not equivalent to completing the same work sooner. Use [change control](/notes/scope-creep-change-control/) if the requested date requires a different scope or acceptance decision.
 
 For this project, day sixteen has two defined routes. Bring both to the decision with their assumptions, extra costs and response to rework. Once a route is agreed, update the full schedule and its owners rather than leaving the compressed date as a note beside the original plan.
+
+Further reading: [Critical Path and Critical Chain When Projects Share People](https://vrolen.com/blog/critical-path-critical-chain/) on Vrolen.
 
 ## Sources and example notes
 

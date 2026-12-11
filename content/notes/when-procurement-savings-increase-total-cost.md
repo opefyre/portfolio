@@ -128,6 +128,8 @@ Work out the buffer and its carrying cost before using inventory to cover unreli
 
 The next time someone reports €200 saved, ask which order it belongs to and what happened after it was placed. Purchasing should get credit for savings that survive delivery. The company should be able to see when they don't.
 
+Further reading: [A Supplier Scorecard That Explains a Missed Delivery](https://vrolen.com/blog/supplier-performance-scorecard/) on Vrolen.
+
 ## Sources
 
 - CIPS. [Total cost of ownership](https://www.cips.org/intelligence-hub/finance/total-cost-of-ownership). Cost categories and the effects of inventory, lead times and supplier performance.

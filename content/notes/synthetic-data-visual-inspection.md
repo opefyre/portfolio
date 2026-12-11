@@ -51,6 +51,8 @@ Retain which data were generated, which were captured and how each entered train
 
 Approve the inspection on representative real evidence for the intended task. Treat synthetic data as one development input, with its assumptions visible, rather than as a replacement for that acceptance evidence.
 
+Further reading: [AI Visual Inspection: Balance Missed Defects and False Rejects](https://vrolen.com/blog/ai-visual-inspection-threshold/) on Vrolen.
+
 ## Sources
 
 - [NVIDIA synthetic inspection data tutorial](https://developer.nvidia.com/blog/how-to-train-an-object-detection-model-for-visual-inspection-with-synthetic-data/).

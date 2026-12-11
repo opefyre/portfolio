@@ -49,6 +49,8 @@ A new head, product or collection interval may change what the subgroup represen
 
 For the filling protocol, keep head identity and collection order with the five readings. Have the process owner explain what variation belongs within a group before the analyst calculates its limits.
 
+Further reading: [Control Charts: When Should You Adjust the Process?](https://vrolen.com/blog/control-charts-manufacturing/) on Vrolen.
+
 ## Sources
 
 - [Minitab rational subgroups](https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/control-charts/supporting-topics/data/working-with-subgroups-in-variables-control-charts/).

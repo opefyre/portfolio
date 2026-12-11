@@ -54,6 +54,8 @@ Preserve the annotation instructions, reference examples, review decisions and v
 
 For the next annotation task, ask a second qualified reviewer to apply the instructions to the same source records independently. Use the disagreements to improve the definition before multiplying the number of labels.
 
+Further reading: [Attribute Agreement Analysis: Do Inspectors Agree on Pass or Fail?](https://vrolen.com/blog/attribute-agreement-analysis/) on Vrolen.
+
 ## Sources
 
 - [Google data labelling guidance](https://cloud.google.com/use-cases/data-labeling).

@@ -50,6 +50,8 @@ If the team runs a process trial, preserve the intervention, conditions, outcome
 
 For the next AI cause report, ask for the observation behind the claim, its place in the process sequence and the test that could change the conclusion. Use those answers to choose the investigation before issuing a corrective action.
 
+Further reading: [AI Root Cause Analysis: Check the Evidence Behind the Ranking](https://vrolen.com/blog/ai-root-cause-analysis-manufacturing/) on Vrolen.
+
 ## Sources
 
 - [Databricks causal manufacturing example](https://www.databricks.com/blog/manufacturing-root-cause-analysis-causal-ai).

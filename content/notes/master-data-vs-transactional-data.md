@@ -8,6 +8,7 @@ updated: 2026-10-24
 status: published
 topic: Digital transformation
 keywords: master data vs transactional data, master data examples, reference data examples, ERP master data, unit of measure conversion
+searchAliases: what is transactional data|what is transaction data
 ---
 
 **Master data describes business entities such as products, customers and suppliers. Transactional data records events such as orders, receipts and invoices. Reference data provides shared codes and categories used by those records.** [IBM's master-data guide](https://www.ibm.com/think/topics/master-data-management) distinguishes these types.
@@ -92,6 +93,8 @@ The [SIT vs UAT example](/notes/sit-vs-uat/) shows why transferring the correct 
 Vrolen's [manufacturing data analytics guide](https://vrolen.com/blog/manufacturing-data-analytics/) extends that record check across production and quality data. A product ID, unit and timestamp need to retain their meaning when records are combined.
 
 Start with one movement someone can trace back to the goods. If today's product update changes its reported history without a correcting transaction, check how the report is applying the master data before changing the stock balance.
+
+Further reading: [MRP and MPS: A Material Plan Still Needs a Feasible Schedule](https://vrolen.com/blog/mrp-mps-production-planning/) on Vrolen.
 
 ## Sources and example notes
 

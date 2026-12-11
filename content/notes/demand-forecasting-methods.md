@@ -8,6 +8,7 @@ seoDescription: Compare demand forecasting methods on the same held-out data. In
 status: published
 topic: Supply chain
 keywords: demand forecasting methods, demand forecasting definition, forecasting models, seasonal naive, forecast validation
+searchAliases: what is demand forecasting and its methods
 ---
 
 The purchasing team needs a forecast for the next four quarters. A new model fits the old sales curve beautifully. The current method repeats last year's quarters.
@@ -92,6 +93,8 @@ For a new product, structured judgement and comparable items may be more useful 
 The 2015 paper [Golden rule of forecasting: Be conservative](https://faculty.wharton.upenn.edu/wp-content/uploads/2016/10/Golden-Rule-of-Forcasting_Be-Conservative_2.pdf) uses conservative to mean respecting accumulated knowledge about the situation and methods. It does not mean always predicting a low number or always assuming no change.
 
 Choose the operational decision, establish a credible simple baseline and test alternatives on later data. Keep the original issue dates, inputs and forecasts. That gives the next planning review evidence to work with, including when the simple method remains hard to beat.
+
+Further reading: [Check whether each forecast review improves the forecast](https://vrolen.com/blog/forecast-value-added-analysis/) on Vrolen.
 
 ## Sources and example notes
 

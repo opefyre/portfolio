@@ -81,3 +81,5 @@ Record the agreed model version, evidence, risks and decision. Revisit them when
 - [GAO: Schedule Assessment Guide, GAO-16-89G](https://www.gao.gov/assets/gao-16-89g.pdf). Best Practice 8 covers simulation, paths, risk drivers and dependence.
 
 All durations, distributions and event probabilities are fictional. The model retains the existing teaching network and varies C, D and the specified extra events only. It omits other duration uncertainty, resource restrictions and calendar effects. Its percentages are conditional on that model.
+
+Further reading: [Critical Path and Critical Chain When Projects Share People](https://vrolen.com/blog/critical-path-critical-chain/) on Vrolen.

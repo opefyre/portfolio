@@ -30,3 +30,5 @@ In the [fictional DMAIC filling-line example](/notes/dmaic-step-by-step/#control
 I’m building [Vrolen](/work/vrolen/) to keep the observation, evidence, decision and follow-up together. The team compares the follow-up readings with the expected result and decides whether to update the standard or investigate further.
 
 If a proposed change needs testing on a model first, use simulation with recorded assumptions. Set a separate follow-up for the change in use; the model result cannot replace it.
+
+Further reading: [Manufacturing control plan: how to write and audit one](https://vrolen.com/blog/manufacturing-control-plan/) on Vrolen.

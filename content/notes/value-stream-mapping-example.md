@@ -142,6 +142,8 @@ Before ordering faster equipment, trace the queue at its planned location. Confi
 
 ::video uXEOuxC1tus | A separate office example: a purchase request needs 20 minutes of active work but takes three workdays to reach a confirmed order.
 
+Further reading: [Move from a static VSM to a testable future state.](https://vrolen.com/blog/value-stream-mapping/) on Vrolen.
+
 ## Sources
 
 - Lean Enterprise Institute. [Value stream mapping](https://www.lean.org/lexicon-terms/value-stream-mapping/). Material and information flow, current and future states, process and lead time.

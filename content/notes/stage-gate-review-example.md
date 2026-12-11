@@ -8,6 +8,7 @@ updated: 2026-10-24
 status: published
 topic: Project management
 keywords: stage gate review example, project phase gate, stage gate vs milestone, go no go criteria, project gate decisions
+searchAliases: what is gate review|what is stage gate review process|what is a gate review in project management
 ---
 
 **A stage gate is a decision point where an authorised person or group decides whether and how a project should proceed.** A review brings together the evidence for that decision: outcomes, costs, risks, readiness and the work being proposed next.
@@ -96,6 +97,8 @@ A Go decision should reach the people booking time, placing orders, providing su
 After release, keep the operating owner and outcome review in place. The [benefits realisation note](/notes/benefits-realisation-automation/) explains why delivery completion and later benefits need separate ownership.
 
 For this pilot, arrange the overnight support test and bring the result back to the sponsor. Record the decision so the people ordering equipment and preparing the next shift know what has been authorised.
+
+Further reading: [Keep quality planning connected to the evidence the customer approves](https://vrolen.com/blog/apqp-vs-ppap/) on Vrolen.
 
 ## Sources and example notes
 

@@ -8,7 +8,7 @@ topic: Supply chain
 keywords: safety stock formula, reorder point, safety stock calculation, service level, fill rate, lead time variability, inventory management, supply chain planning, z-score
 seoTitle: Safety stock formula and reorder point calculation
 seoDescription: Calculate safety stock for fixed and variable supplier lead times. Follow one spare part from a 422-unit buffer to a reorder point of 1,502 units.
-searchAliases: safety stock formula|stockout prevention,reorder & safety stock,,"en,seed"|service level and safety stock|safety stock and reorder point|prevent stockouts,reorder & safety stock,, en,seed|safety stock formula ecommerce|how to calculate safety stock and reorder point|reorder point and safety stock formula|cases 1 and 2 formula reorder point|service level safety stock
+searchAliases: safety stock formula|stockout prevention,reorder & safety stock,,"en,seed"|service level and safety stock|safety stock and reorder point|prevent stockouts,reorder & safety stock,, en,seed|safety stock formula ecommerce|how to calculate safety stock and reorder point|reorder point and safety stock formula|cases 1 and 2 formula reorder point|service level safety stock|what is meant by calculate the cost of alternative safety stock policieis|how to set reorder points and safety stock levels|safety stock formula how to calculate reorder point|what is the 50% rule for safety stock?|how to find safety stock|how to calculate reorder point with safety stock
 ---
 
 **Safety stock is extra inventory held to cover uncertainty in demand and replenishment.** The reorder point is expected demand during lead time plus that buffer. One tells you how much protection to hold; the other tells you when to order.
@@ -86,6 +86,10 @@ Place the next order when inventory position reaches 1,502. Calculate that posit
 
 ::figure ss-sawtooth | The classic sawtooth. Stock falls by about 120 units a day. The order goes out at 1,502 and arrives nine days later, on an average cycle just as stock reaches the safety stock. On a bad cycle, the buffer absorbs the difference.
 
+## What is the 50% rule for safety stock?
+
+One [common shortcut](https://business.amazon.com/en/blog/safety-stock) takes half the average demand during lead time. For this part, 120 units a day × 9 days × 0.5 gives a 540-unit buffer. Two parts with the same average get the same buffer under that rule, even if one supplier delivers like clockwork and the other regularly runs late. The shortcut gives no particular service guarantee. Compare its holding cost and observed shortages with the 422-unit policy before choosing.
+
 ## What service level really costs
 
 The service level decides z, and z doesn't grow in a straight line. The higher you go, the more each extra point costs.
@@ -152,6 +156,8 @@ For this part, check the supplier's actual delivery spread before changing the b
 :::link /notes/busy-machines-slower-orders/ | Why busy machines make customers wait
 Inventory and lead time are two sides of the same flow problem. Little's Law explains the other side.
 :::
+
+Further reading: [Safety Stock and Reorder Point: Size the Buffer You Actually Need](https://vrolen.com/blog/safety-stock-reorder-point/) on Vrolen.
 
 ## Sources
 

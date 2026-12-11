@@ -56,6 +56,8 @@ Ask the people doing the work to record a short run of actual observations. Comp
 
 Use the check sheet to answer how often the defined events occur. Use a checklist to confirm the required work. Keep both records when the process needs both answers.
 
+Further reading: [Downtime Pareto Analysis: Compare Minutes and Event Counts](https://vrolen.com/blog/downtime-pareto-analysis/) on Vrolen.
+
 ## Sources
 
 - [ASQ check sheet](https://asq.org/quality-resources/check-sheet).

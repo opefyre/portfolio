@@ -94,6 +94,8 @@ Before releasing an order, check the BOM revision, usable stock, existing commit
 A forecast is one input. The next decision still needs stock, capacity, delivery dates and a person who can approve the trade-off.
 :::
 
+Further reading: [MRP and MPS: A Material Plan Still Needs a Feasible Schedule](https://vrolen.com/blog/mrp-mps-production-planning/) on Vrolen.
+
 ## Sources and calculation notes
 
 - [Oracle: Overview of Material Requirements Planning](https://docs.oracle.com/cd/A60725_05/html/comnls/us/mrp/mrpover.htm). Inputs, proposed orders and the separate capacity check.

@@ -151,6 +151,8 @@ Follow the changed process over time, with a measurement and chart suited to the
 
 ::video GAGUYZaLAcU | A bakery line making 500 g loaves adds one point every 15 minutes. A separate example from the pick durations above.
 
+Further reading: [Control Charts: When Should You Adjust the Process?](https://vrolen.com/blog/control-charts-manufacturing/) on Vrolen.
+
 ## Sources
 
 - NIST/SEMATECH. [How did statistical quality control begin?](https://www.itl.nist.gov/div898/handbook/pmc/section1/pmc11.htm) *e-Handbook of Statistical Methods*.

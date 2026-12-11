@@ -87,3 +87,5 @@ For our planner, the next action is to confirm when the existing 50 pieces becom
 - Evan L. Porteus, Stanford Graduate School of Business. [Stochastic Inventory Theory](https://www.gsb.stanford.edu/faculty-research/working-papers/stochastic-inventory-theory), 1988, public overview. On-hand stock, outstanding orders, backorders and inventory position.
 
 All quantities and movements are fictional. The date comparison covers the stated old backlog, new requirements and one 50-piece order.
+
+Further reading: [Safety Stock and Reorder Point: Size the Buffer You Actually Need](https://vrolen.com/blog/safety-stock-reorder-point/) on Vrolen.

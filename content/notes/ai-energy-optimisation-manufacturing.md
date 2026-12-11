@@ -52,6 +52,8 @@ Agree the baseline, relevant operating variables and acceptable production outco
 
 At the review, show consumption, the declared output, operating conditions and energy cost separately. Ask the energy and production owners to verify those records before attributing a saving to the AI application.
 
+Further reading: [How to calculate manufacturing energy per unit and set a baseline by SKU](https://vrolen.com/blog/manufacturing-energy-per-unit/) on Vrolen.
+
 ## Sources
 
 - [IEA AI use in energy and industry](https://www.iea.org/reports/energy-and-ai/ai-for-energy-optimisation-and-innovation).

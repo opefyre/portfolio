@@ -84,6 +84,8 @@ Keep forecasts and customer orders from counting the same demand twice too. DRP 
 
 Start with the depot's quantity and need date. Work back to the supplying location and dispatch date, then confirm whether that supply can be provided.
 
+Further reading: [MRP and MPS: A Material Plan Still Needs a Feasible Schedule](https://vrolen.com/blog/mrp-mps-production-planning/) on Vrolen.
+
 ## Sources and example notes
 
 - Oracle JD Edwards. [Distribution Requirements Planning](https://docs.oracle.com/en/applications/jd-edwards/supply-chain-manufacturing/9.2/eoafm/distribution-requirements-planning.html). Finished-goods distribution planning.

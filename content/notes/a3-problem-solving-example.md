@@ -8,6 +8,7 @@ seoDescription: See an A3 problem-solving example for late customer quotes. Conn
 status: published
 topic: Continuous improvement
 keywords: A3 problem solving example, A3 report, A3 thinking, A3 vs PDCA, completed A3 example, continuous improvement
+searchAliases: what is an a3 in project management
 ---
 
 The improvement team has introduced the quotation checklist, trained staff and closed the action list.

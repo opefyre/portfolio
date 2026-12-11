@@ -52,6 +52,8 @@ For a paired-measurement review, verify the join and units first. Then inspect w
 
 Keep the point identities with the chart. They let someone return to the original record when the visual reveals a question worth investigating.
 
+Further reading: [Design of Experiments: See When Two Settings Interact](https://vrolen.com/blog/design-of-experiments-manufacturing/) on Vrolen.
+
 ## Sources
 
 - [NIST scatter plot guidance](https://www.itl.nist.gov/div898/handbook/eda/section3/scatterp.htm).

@@ -1,13 +1,14 @@
 ---
 title: Cost of quality: what belongs in the calculation?
 date: 2026-10-14
-updated: 2026-10-23
+updated: 2026-12-11
 summary: Inspection costs €200. Rework and customer failures cost another €1,500. Follow one monthly ledger to calculate cost of quality and test a prevention proposal.
 seoTitle: Cost of quality: formula and worked example
 seoDescription: Understand the four cost of quality categories, calculate COQ and COPQ, and test how much failure cost a prevention proposal must remove to break even.
 status: published
 topic: Operational excellence
 keywords: cost of quality, cost of poor quality, COQ formula, COPQ calculation, prevention appraisal internal external failure costs
+searchAliases: what is cost of quality|how to calculate cost of poor quality|how to implement copq in my quality strategy
 ---
 
 The quality review shows €200 spent on inspection. The rework hours sit in production's report. Return freight sits in logistics. Customer service has been handling complaints between its other jobs.
@@ -48,7 +49,7 @@ Here is a fictional month's quality-related resource cost for one product family
 | Complaint-handling labour | External failure | €250 |
 | Total | Cost of quality | €2,000 |
 
-The internal failure total is €600. External failure adds €900. COPQ is therefore €1,500, or 75% of this example's €2,000 COQ.
+The internal failure total is €600. External failure adds €900. COPQ is therefore €1,500, or 75% of this example's €2,000 COQ. Use that ledger to choose a failure worth investigating. After the change, compare the same failure costs over a comparable volume and period, including any extra inspection or prevention work.
 
 :::formula Monthly totals from the same ledger
 COQ = prevention + appraisal + internal failure + external failure
@@ -97,3 +98,5 @@ For the next review, reconcile one recurring loss with Production, Logistics and
 - ASQ. [Cost of Quality](https://asq.org/quality-resources/cost-of-quality). The four categories and the internal/external failure definition of COPQ used here.
 
 All activities, amounts and proposal outcomes are fictional. The example is a monthly resource-cost comparison, not an observed return on prevention spending. No unmeasured reputation cost, lost sale or cash saving is included.
+
+Further reading: [Cost of Poor Quality: Calculate Scrap, Rework and Returns](https://vrolen.com/blog/cost-of-poor-quality-manufacturing/) on Vrolen.

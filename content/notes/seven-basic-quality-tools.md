@@ -8,7 +8,7 @@ status: published
 topic: Continuous improvement
 keywords: 7 basic quality tools, seven QC tools, quality tools examples, which quality tool to use
 updated: 2026-12-11
-searchAliases: quality management tools|seven basic tools of quality|7 basic quality tools|basic quality tools|seven basic quality tools
+searchAliases: quality management tools|seven basic tools of quality|7 basic quality tools|basic quality tools|seven basic quality tools|what is quality tools
 ---
 
 If the team keeps finding defects, start with a check sheet to record what went wrong. A Pareto chart can then show which defect accounts for the most cases. If the question is whether the process changed after a repair, keep the observations in time order for a control chart. Each tool needs different evidence.
@@ -52,6 +52,8 @@ A fishbone diagram collects possible causes. A scatter plot can examine a relati
 Use the [root-cause guide](/notes/root-cause-analysis-explained/) to connect the observations with checks that distinguish among explanations. If the next decision concerns a change, the [PDCA example](/notes/pdca-cycle-example/) shows how to write a prediction and review a bounded trial.
 
 At the next improvement meeting, state the question first. Then select one view that the current records can support, and identify the missing record needed for the following decision.
+
+Further reading: [Root cause analysis example: investigating six packaging jams](https://vrolen.com/blog/root-cause-analysis/) on Vrolen.
 
 ## Sources
 

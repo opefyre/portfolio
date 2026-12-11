@@ -70,6 +70,8 @@ Those six headings organise this example; another RCA method may group the same 
 
 At the next review, inspect orders that faced the same release conditions, including busy shifts and absent approvers. A week without a recurrence is useful only beside the number of opportunities and the conditions tested. Keep the original finding open if the changed process has not yet faced the situation it was meant to handle.
 
+Further reading: [Root cause analysis example: investigating six packaging jams](https://vrolen.com/blog/root-cause-analysis/) on Vrolen.
+
 ## Sources and example notes
 
 - [ASQ: Root cause analysis](https://asq.org/quality-resources/root-cause-analysis), approaches, evidence and participation.

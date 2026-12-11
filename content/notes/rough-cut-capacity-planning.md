@@ -83,6 +83,8 @@ Review the resource hours using the actual product route, expected yield and pla
 
 For this week, show the 200 A, 100 B and eight-hour gap together. Then record the agreed way to cover the requirement. “We made 300 last week” is not enough information to approve this week's mix.
 
+Further reading: [Production capacity planning: calculate weekly load and capacity](https://vrolen.com/blog/production-capacity-planning/) on Vrolen.
+
 ## Sources and calculation notes
 
 - [Oracle: Overview of Capacity Planning](https://docs.oracle.com/cd/A60725_05/html/comnls/us/crp/ovwcp.htm), master-schedule and detailed MRP capacity checks, resource hours and production rates.

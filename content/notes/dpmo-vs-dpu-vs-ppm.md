@@ -1,12 +1,14 @@
 ---
 title: DPMO vs DPU vs PPM: formulas and examples
 date: 2026-10-25
+updated: 2026-12-11
 summary: Calculate DPU, DPO, DPMO and defective-unit PPM from one published example. Use the calculator to keep defects and denominators separate.
 seoTitle: DPMO vs DPU vs PPM: formulas and examples
 seoDescription: Calculate DPU, DPO, DPMO and defective-unit PPM from one published example. Use the calculator to keep defects and denominators separate.
 status: published
 topic: Continuous improvement
 keywords: DPMO vs DPU, DPMO calculation, DPU vs DPO, defective PPM vs DPMO
+searchAliases: what is dpmo|how to calculate dppm|what is dpu in quality|what is dppm in manufacturing|how to calculate dpu
 ---
 
 Defects per unit (DPU) divides the defect count by the inspected unit count. Defects per million opportunities (DPMO) scales defects against defined opportunities. Defective-unit PPM reports failed units per million units inspected; PPM means per million.
@@ -36,6 +38,8 @@ Increasing the number of declared opportunities while retaining the same observe
 
 The [check-sheet guide](/notes/check-sheet-vs-checklist/) shows how one order can enter several defect categories. Preserve order identity if the report also needs the count of unique defective orders.
 
+When a customer asks for defective parts per million (DPPM), count each failed part once. Divide failed parts by all parts inspected and multiply by 1,000,000. Applied to the printing example’s orders, six failed orders out of fifty gives 120,000 defective orders per million. The seventh defect changes DPU and DPMO, but it does not add another failed order.
+
 ## Say which PPM you mean
 
 PPM is a scaling convention: per million. The label alone does not identify the numerator. A supplier might report defective units, defects or another specified event.
@@ -49,6 +53,8 @@ These counts do not describe the consequence of each defect. A category with few
 The 50-order example demonstrates arithmetic. It does not establish a precise long-run rate. Do not convert its DPMO automatically into a sigma level using an unstated distribution or shift assumption.
 
 For the next quality report, put inspected units, defective units, defects and the opportunity definition beside the final number. That makes the denominator reviewable before anyone compares performance.
+
+Further reading: [First-Pass Yield with Rework: Why 97% Can Hide a 90% Process](https://vrolen.com/blog/first-pass-yield-rework/) on Vrolen.
 
 ## Sources
 

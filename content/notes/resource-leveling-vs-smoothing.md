@@ -91,6 +91,8 @@ When the forecast conflicts with an approved commitment, use the [change-control
 
 Bring the task bars and daily resource load to the same review. Our engineer's availability changes the answer from four days to six. The calendar should show that before the team is asked to deliver it.
 
+Further reading: [Critical Path and Critical Chain When Projects Share People](https://vrolen.com/blog/critical-path-critical-chain/) on Vrolen.
+
 ## Sources
 
 - Project Management Institute. [PMI Lexicon of Project Management Terms, version 5.0](https://www.pmi.org/-/media/pmi/documents/registered/pdf/pmbok-standards/pmi-lexicon-pm-terms.pdf?rev=447328d841c249af985d14177ddd5f95), printed page 24. Resource levelling and smoothing definitions.

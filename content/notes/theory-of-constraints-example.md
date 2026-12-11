@@ -83,3 +83,5 @@ Improving cutting may still have a valid safety, quality or resilience benefit. 
 - [Lean Enterprise Institute: Theory of Constraints and Lean thinking](https://www.lean.org/the-lean-post/articles/what-is-the-theory-of-constraints-and-how-does-it-compare-to-lean-thinking/). Constraints and the five focusing steps.
 
 All capacities, demand and intervention results are fictional. The minimum-rate comparison assumes one serial product flow and steady-state operation. Real lines need checks for variation, setups, buffers, availability and shared resources.
+
+Further reading: [Improve the system by managing its current constraint.](https://vrolen.com/blog/theory-of-constraints/) on Vrolen.

@@ -145,6 +145,8 @@ For a first AI planning pilot, choose one recurring decision and follow it throu
 
 At the next planning review, keep the changed forecast beside the action it prompted. After delivery, compare the recorded demand, cost and service result with that original decision.
 
+Further reading: [S&OP vs S&OE: how planning differs from execution](https://vrolen.com/blog/sales-operations-planning-execution/) on Vrolen.
+
 ## Sources
 
 - Amazon Science. [The history of Amazon's forecasting algorithm](https://www.amazon.science/latest-news/the-history-of-amazons-forecasting-algorithm), 9 August 2021. Company-reported development and use of forecasting systems; no independent comparative outcome is inferred.

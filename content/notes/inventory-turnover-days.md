@@ -8,7 +8,7 @@ updated: 2026-12-11
 status: published
 topic: Supply chain
 keywords: inventory turnover formula, inventory days calculation, days inventory outstanding, inventory turnover example, average inventory, inventory to sales ratio
-searchAliases: inventory days|inventory turnover days|average stock days|inventory days formula|days in inventory formula|inventory turnover vs inventory days|stock days formula|inventory days on hand|inventory turnover ratio in days|inventory days ratio
+searchAliases: inventory days|inventory turnover days|average stock days|inventory days formula|days in inventory formula|inventory turnover vs inventory days|stock days formula|inventory days on hand|inventory turnover ratio in days|inventory days ratio|how to calculate inventory days|how to calculate inventory turnover days|how to calculate average days in inventory|how to calculate stock days|how to compute days in inventory|how to calculate inventory days on hand|what is inventory day?|how to calculate days in inventory|what is average inventory|how to calculate days of inventory on hand
 ---
 
 **Inventory turnover = cost of goods sold ÷ average inventory. Inventory days = days in the period ÷ inventory turnover.** Use the same period and cost basis for both.

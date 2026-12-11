@@ -47,6 +47,8 @@ Changes to the policy need versioned evidence and an approved release process. T
 
 Before a plant trial, document the available actions, independent limits, fallback controller and conditions that stop the trial. Test those protections separately from the reward score. The control team needs evidence that the policy can be contained when its assumptions fail.
 
+Further reading: [Check production schedules against material, capacity and changeovers](https://vrolen.com/blog/production-scheduling-optimization/) on Vrolen.
+
 ## Sources
 
 - [MathWorks reinforcement learning process control](https://www.mathworks.com/videos/process-control-with-reinforcement-learning-1610006017506.html).

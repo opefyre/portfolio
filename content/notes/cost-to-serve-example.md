@@ -1,12 +1,14 @@
 ---
 title: Cost to serve: calculation and a customer example
 date: 2026-10-20
+updated: 2026-12-11
 summary: Two customers buy the same quantity at the same price. Small orders, extra handling and returns leave very different results. Follow the costs before changing the service.
 seoTitle: Cost to serve: calculation and customer example
 seoDescription: Calculate cost to serve with two fictional customers. Compare order frequency, handling and returns, then separate allocated costs from avoidable spending.
 status: published
 topic: Supply chain
 keywords: cost to serve calculation, cost to serve example, customer profitability, cost to serve vs landed cost
+searchAliases: how to calculate cost to serve
 ---
 
 Two customers each buy €10,000 of the same product in a month. Both get the same price. Sales sees two equally valuable accounts.
@@ -26,6 +28,8 @@ One customer orders once. The other sends twenty small orders, needs special pac
 | Customer result after these costs | What remains of revenue after both? |
 
 Some businesses include product cost inside their cost-to-serve model. Either structure can work. Count it once and keep the same boundary when comparing customers.
+
+To calculate cost to serve, multiply the volume of each service activity by its cost per activity, then add the results for one customer and period. In this example, one order plus one dispatch costs €12 + €35 = €47. A customer buying the same value across twenty smaller orders consumes more handling and delivery work.
 
 ## Calculate the activities behind each account
 

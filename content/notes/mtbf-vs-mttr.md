@@ -7,6 +7,7 @@ seoDescription: Calculate MTBF and MTTR for two machines with the same downtime.
 status: published
 topic: Operational excellence
 keywords: MTBF vs MTTR, MTBF formula, MTTR calculation, mean time between failures, mean time to repair, manufacturing reliability
+searchAliases: how to calculate mtbf and mttr
 ---
 
 **MTBF means mean time between failures: operating time divided by the number of failures. MTTR commonly means mean time to repair: the time counted for repairs or restoration divided by the completed events.** Agree where the second clock starts and stops: teams count repair and recovery time differently.

@@ -119,6 +119,8 @@ If people lose time finding records, improve the records. If they retype the sam
 
 A project can combine all three kinds of change. Describe each one clearly enough that the team knows what to build and what to check afterwards. For the supplier, the test is whether the agreed payment happens reliably, with a clear answer when something goes wrong.
 
+Further reading: [Digital Transformation in Operations: A Worked Example](https://vrolen.com/blog/digital-transformation-in-operations/) on Vrolen.
+
 ## Sources
 
 - [AWS: What is OCR?](https://aws.amazon.com/what-is/ocr/), text recognition.

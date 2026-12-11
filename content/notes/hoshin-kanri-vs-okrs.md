@@ -1,13 +1,14 @@
 ---
 title: Hoshin Kanri vs OKRs: turning strategy into what teams do on Monday
 date: 2026-09-29
-updated: 2026-10-23
+updated: 2026-12-11
 summary: Two proven ways to connect strategy to daily work. How Hoshin Kanri cascades a breakthrough objective with catchball and monthly reviews, how OKRs set quarterly stretch goals, one worked example in both, and when to combine them.
 status: published
 topic: Operational excellence
 keywords: Hoshin Kanri, OKRs, objectives and key results, strategy deployment, policy deployment, X-matrix, catchball, strategy execution, bowling chart, operational excellence
 seoTitle: Hoshin Kanri vs OKRs: a worked comparison
 seoDescription: Compare Hoshin Kanri and OKRs with one worked example. Connect strategy to daily work, understand catchball and decide when to combine the methods.
+searchAliases: our leadership team already runs quarterly okrs and someone has proposed hoshin kanri for manufacturing strategy deployment. what is hoshin kanri, and how does it genuinely differ from okrs in the way objectives cascade down to plant level?
 ---
 
 A manufacturer wants to halve order-to-delivery lead time. Plant teams need annual targets and resources; their managers also need a way to review shorter trials and adjust the work. The example below follows that same ambition through Hoshin Kanri and OKRs.
@@ -17,7 +18,7 @@ A manufacturer wants to halve order-to-delivery lead time. Plant teams need annu
 :::card The short version
 - **Hoshin Kanri** picks one or a few breakthrough objectives for 3 to 5 years, breaks them into annual objectives and priorities, and agrees targets at every level through **catchball**, a back-and-forth negotiation. Progress is reviewed monthly.
 - **OKRs** set a few qualitative objectives each quarter, each with 3 to 5 measurable key results, with the success threshold stated separately for committed and aspirational goals.
-- Hoshin is stronger at **focus and alignment over years**. OKRs are stronger at **quarterly pace and ambition**.
+- At plant level, catchball gives teams a chance to challenge the target and negotiate capacity before committing. A quarterly key result can then measure progress on one agreed change.
 - A common combination: Hoshin for the multi-year direction and annual priorities, OKRs for how teams deliver them each quarter.
 :::
 
@@ -111,6 +112,8 @@ For Plant A, check whether the lead-time target has an owner, the required resou
 :::link /notes/change-management-adkar-kotter/ | Strategy needs people to change how they work
 Kotter and ADKAR cover the human side of a transformation, from urgency to reinforcement.
 :::
+
+Further reading: [Build a Manufacturing KPI Tree and Check Its Links](https://vrolen.com/blog/manufacturing-kpi-tree/) on Vrolen.
 
 ## Sources
 

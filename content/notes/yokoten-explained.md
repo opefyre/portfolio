@@ -48,6 +48,8 @@ Preserve the local changes in the receiving team's standard. If they discover a 
 
 For the washer example, take the hold rule, responder and restart check into the receiving-station review. Check those three operating details before purchasing a matching light.
 
+Further reading: [Build continuous improvement into the way your factory operates.](https://vrolen.com/blog/continuous-improvement-manufacturing/) on Vrolen.
+
 ## Sources
 
 - [LEI sharing improvement practice](https://www.lean.org/the-lean-post/articles/yokoten-capturing-and-sharing-best-practices/).

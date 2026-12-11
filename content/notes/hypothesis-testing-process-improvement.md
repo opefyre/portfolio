@@ -72,6 +72,8 @@ Before another trial, define the eligible requests, outcome, comparison, practic
 
 For this pilot, inspect the four remaining late requests and the approval route before extending the change. Keep the twenty-point observed reduction, missed target and statistical uncertainty together in that review.
 
+Further reading: [Design of Experiments: See When Two Settings Interact](https://vrolen.com/blog/design-of-experiments-manufacturing/) on Vrolen.
+
 ## Sources and calculation notes
 
 - [NIST: critical values and p-values](https://www.itl.nist.gov/div898/handbook/prc/section1/prc131.htm), conditional interpretation and advance choice of the decision level.

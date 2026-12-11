@@ -1,12 +1,14 @@
 ---
 title: Inventory shrinkage: formula, causes and a worked example
 date: 2026-10-20
+updated: 2026-12-11
 summary: The stock record says 500 units. The count finds 480. Reconcile the difference before calling it a loss, then choose a rate with a denominator you can explain.
 seoTitle: Inventory shrinkage: formula, causes and example
 seoDescription: Work through an inventory shrinkage calculation. Reconcile count differences, distinguish two rate denominators and investigate loss without assuming theft.
 status: published
 topic: Supply chain
 keywords: inventory shrinkage formula, inventory shrinkage example, shrinkage causes, inventory loss calculation
+searchAliases: what is inventory shrinkage|what is shrinkage in inventory|how to calculate inventory shrinkage|how to record inventory shrinkage
 ---
 
 The system shows 500 units. The count finds 480. Someone records twenty stolen units in the monthly loss report.
@@ -33,6 +35,8 @@ Twelve units remain missing: €240 at the stated cost. Their cause still needs 
 ::figure paa3-shrink-reconciliation | Fictional count at one cutoff and a constant €20 unit cost. An eight-unit duplicate receipt explains part of the twenty-unit difference. Twelve units remain a loss requiring investigation; the count does not establish their cause.
 
 [Cycle counting](/notes/cycle-counting-inventory-accuracy/) explains the reconciliation process, including movements between bins. Two offsetting location errors should not become two physical losses.
+
+To record the result, link the count sheet to two movements: the reversal of the duplicate eight-unit receipt and the approved twelve-unit loss adjustment. Record the item, location, count cutoff, quantity, unit cost and approver. Leave the cause open until someone can substantiate it. The stock record should fall by twenty units overall, while the shrinkage report shows twelve.
 
 ## Inventory shrinkage formulas need a named denominator
 

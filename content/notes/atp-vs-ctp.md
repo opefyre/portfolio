@@ -90,3 +90,5 @@ Keep the customer request, protected allocations, receipt assumptions and produc
 - Microsoft Learn. [Order promising](https://learn.microsoft.com/en-us/dynamics365/supply-chain/sales-marketing/delivery-dates-available-promise-calculations). ATP, CTP, commitments and dated availability.
 
 The quantities, resources and dates are fictional. The model covers one item, its existing allocations, one independent receipt and one optional batch. Capacity remains available from its stated start; materials remain usable once released.
+
+Further reading: [Production capacity planning: calculate weekly load and capacity](https://vrolen.com/blog/production-capacity-planning/) on Vrolen.

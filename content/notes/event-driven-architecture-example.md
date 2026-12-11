@@ -71,6 +71,8 @@ For a simple workflow that needs one immediate answer, a direct request may be e
 
 For order 1042, a useful operating view shows the accepted order, reservation, account clearance and release decision together. “Event sent” alone cannot tell the team whether it may ship.
 
+Further reading: [Factory Event Timestamps: Why the Records Arrive in the Wrong Order](https://vrolen.com/blog/manufacturing-event-timestamps/) on Vrolen.
+
 ## Sources and example notes
 
 - [Microsoft: Event-driven architecture](https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/event-driven). Producers, consumers, consistency, ordering, retries and suitability.

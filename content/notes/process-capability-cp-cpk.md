@@ -8,6 +8,7 @@ topic: Operational excellence
 keywords: process capability, Cp Cpk formula, Cpk vs Ppk, Pp Ppk, Cpk 1.33 meaning, process capability example
 seoTitle: Process capability: Cp, Cpk, Pp and Ppk explained
 seoDescription: Calculate Cp, Cpk, Pp and Ppk with a shaft example. Understand sigma distance, normal-model defect estimates and the limits of common capability targets.
+searchAliases: what is ppk in statistics|what is cp and cpk
 ---
 
 The sampled shafts all passed inspection. The production team still wants to know how close the process runs to the diameter limit, and whether today's result represents normal operation.
@@ -106,6 +107,8 @@ Before accepting any capability number, check the [control chart](/notes/control
 For our shaft process, the next step is to verify the location difference and the measurement, then test an authorised setting change. Recalculate with data that represents the changed process. Keep the underlying measurements with the index so another reviewer can follow the result.
 
 ::video TcrhgnnC-vw | The video uses a shaft with the same 25.00 ± 0.05 mm tolerance but its own measurements, so check its figures separately from this example.
+
+Try the [Cp and Cpk calculator](https://vrolen.com/tools/cp-cpk-calculator/) on Vrolen.
 
 ## Sources and calculation notes
 

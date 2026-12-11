@@ -72,6 +72,8 @@ Lists of five principles or three Cs vary by author. Lean's five principles, for
 
 For an operating review, keep a short record of the problem, evidence, change, result and next check. Choose fewer changes if that is what the team can test and maintain. A target for the number of initiatives tells you little about whether Monday's errors have stopped.
 
+Further reading: [Build continuous improvement into the way your factory operates.](https://vrolen.com/blog/continuous-improvement-manufacturing/) on Vrolen.
+
 ## Sources and example notes
 
 - [ASQ: Continuous improvement](https://asq.org/quality-resources/continuous-improvement), ongoing improvement and the use of repeating trials.

@@ -8,7 +8,7 @@ updated: 2026-12-11
 status: published
 topic: Operational excellence
 keywords: gage R&R explained, measurement system analysis example, repeatability vs reproducibility, gauge R&R, gage repeatability
-searchAliases: gage repeatability and reproducibility|gage r&r|gage r and r|gauge r&r|gauge repeatability and reproducibility|what is gage r&r|gauge rr|gage r r|repeatability & reproducibility (r&r)|gage r&r examples
+searchAliases: gage repeatability and reproducibility|gage r&r|gage r and r|gauge r&r|gauge repeatability and reproducibility|what is gage r&r|gauge rr|gage r r|repeatability & reproducibility (r&r)|gage r&r examples|what is gage r and r|what is a gage r&r|what is gauge r&r
 ---
 
 Gage repeatability and reproducibility (Gage R&R, also written gauge R&R) measures how much the measurement process varies. Have one operator measure the same part several times to check repeatability. Have other operators measure that part under the same procedure to check reproducibility across operators.
@@ -109,6 +109,8 @@ The [Cp and Cpk note](/notes/process-capability-cp-cpk/) is the next step when t
 For the shaft that started this example, remeasure the same identified parts under a planned comparison before changing the machining setting. Otherwise, a measurement disagreement can become an unnecessary production adjustment.
 
 ::video 4NkI8UdQ7hg | Three inspectors measure brake discs with one micrometer. A separate study from the example above.
+
+Try the [Gage R&R calculator](https://vrolen.com/tools/gage-rr-calculator/) on Vrolen.
 
 ## Sources and example notes
 

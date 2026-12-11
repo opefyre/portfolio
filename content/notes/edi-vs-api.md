@@ -8,6 +8,7 @@ updated: 2026-10-23
 status: published
 topic: Digital transformation
 keywords: EDI vs API, EDI explained, API integration supply chain, electronic data interchange, purchase order integration
+searchAliases: what is edi vs api
 ---
 
 **Electronic data interchange (EDI) exchanges business documents between computer systems using agreed standards. An application programming interface (API) defines how software can request data or ask another system to do something.** An order can use either, and one route can include both.

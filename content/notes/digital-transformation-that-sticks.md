@@ -110,6 +110,8 @@ Choose a recurring problem, measure the current work and agree who owns the resu
 
 My note on [what to automate first](/notes/what-to-automate-first/) helps choose between an integration, a workflow and AI. Once that choice is made, keep the outcome, operating owner and review date in the plan. They still matter after the project team moves on.
 
+Further reading: [Digital Transformation in Operations: A Worked Example](https://vrolen.com/blog/digital-transformation-in-operations/) on Vrolen.
+
 ## Sources
 
 - McKinsey, 2017. [McKinsey on the 4D approach](https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/from-disrupted-to-disruptor-reinventing-your-business-by-transforming-the-core), the named 4D approach.

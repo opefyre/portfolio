@@ -73,3 +73,5 @@ Neither method removes uncertainty. The eight-day sequence and day-10 commitment
 - [PMI: Taming uncertainty](https://www.pmi.org/learning/library/critical-chain-buffer-management-risk-4828), 2003 practitioner article. Resource conflicts, project and feeding buffers, and buffer monitoring.
 
 Tasks, calendars and buffer size are fictional. Both methods use the same durations here. No automatic schedule reduction, probability of on-time completion or optimal buffer size is claimed.
+
+Further reading: [Critical Path and Critical Chain When Projects Share People](https://vrolen.com/blog/critical-path-critical-chain/) on Vrolen.

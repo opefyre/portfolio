@@ -72,3 +72,5 @@ If the decision depends on saving at least one minute per job, keep that thresho
 - [NIST Engineering Statistics Handbook: Confidence limits for the mean](https://www.itl.nist.gov/div898/handbook/eda/section3/eda352.htm). The one-sample t formula and its interpretation.
 
 All job times are fictional teaching data. The calculator uses sample standard deviation with n − 1 in its denominator and the two-sided 95% t multiplier for n − 1 degrees of freedom. It estimates one population mean under the stated assumptions; it does not estimate causal improvement or an individual job's prediction range.
+
+Further reading: [C=0 acceptance sampling: when do you accept or reject a lot?](https://vrolen.com/blog/acceptance-sampling-manufacturing/) on Vrolen.

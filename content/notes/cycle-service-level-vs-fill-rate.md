@@ -87,6 +87,8 @@ The [safety stock and reorder point note](/notes/safety-stock-reorder-point/) ta
 
 For the next service review, show the demand units, immediate fills, shortage cycles and the declared measurement rule together. The disagreement between 80% and 90% then becomes easy to explain, and the team can decide which consequence it needs to improve.
 
+Further reading: [Safety Stock and Reorder Point: Size the Buffer You Actually Need](https://vrolen.com/blog/safety-stock-reorder-point/) on Vrolen.
+
 ## Sources and example notes
 
 - [MIT Center for Transportation & Logistics: Continuous Review Inventory Policies](https://courses.edx.org/assets/courseware/v1/1aed951435b4231202cb4ff2c9b2d5b2/asset-v1%3AMITx%2BCTL.SC1x_1%2B3T2023%2Btype%40asset%2Bblock/W08_L1_ContinuousReviewPolicies_CLEAN.pdf), slides 19 and 30. Cycle service level and item fill rate.

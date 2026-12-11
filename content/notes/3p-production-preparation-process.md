@@ -7,6 +7,7 @@ seoDescription: Learn the Production Preparation Process through a kit-packing e
 status: published
 topic: Operational excellence
 keywords: 3P Lean, Production Preparation Process, 3P vs Kaizen, process design
+searchAliases: what is 3p
 ---
 
 The team has permission to design a new kit-packing area. Its first proposal copies the existing line and adds a conveyor.
@@ -72,6 +73,8 @@ Compare the tested alternatives against the agreed requirements and whole-proces
 If the compact cell meets the requirements, it can proceed into detailed design and an implementation plan. If it misses the pace or creates unsafe handling, revise or reject it. A cheaper layout is no bargain if the team cannot run it correctly.
 
 The [NPV and payback guide](/notes/npv-vs-payback/) becomes useful once the alternatives have supportable costs, timing and benefits. The prototype results provide the cycle times, staffing assumptions and equipment requirements that estimate needs.
+
+Further reading: [How to Balance a Production Line Without Just Moving the Bottleneck](https://vrolen.com/blog/line-balancing-manufacturing/) on Vrolen.
 
 ## Sources and example notes
 

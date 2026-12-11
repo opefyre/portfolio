@@ -138,6 +138,8 @@ For the wider context, the [industrial AI guide](/notes/industrial-ai-explained/
 
 Try [AI Inspection Lab](/tools/ai-inspection-lab/). Adjust the camera and count missed cracks and good parts held for review.
 
+Further reading: [AI Visual Inspection: Balance Missed Defects and False Rejects](https://vrolen.com/blog/ai-visual-inspection-threshold/) on Vrolen.
+
 ## Sources
 
 - Google. [Classification: accuracy, recall, precision, and related metrics](https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall). Definitions, denominators and threshold trade-offs.

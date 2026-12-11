@@ -75,6 +75,8 @@ If fewer calls simply mean suppliers cannot find the contact route, the headline
 
 Before the project team leaves, the lead checks that Finance and IT have accepted their support responsibilities, including the unresolved cases and their next review dates.
 
+Further reading: [Digital Transformation in Operations: A Worked Example](https://vrolen.com/blog/digital-transformation-in-operations/) on Vrolen.
+
 ## Sources and example notes
 
 - [APM: Project management](https://www.apm.org.uk/resources/what-is-project-management/), delivery responsibilities and acceptance.

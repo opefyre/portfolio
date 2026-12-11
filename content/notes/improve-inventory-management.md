@@ -68,6 +68,8 @@ If service improves while stock also rises, show both. If the balance becomes ac
 
 For part A, correct the issue record and confirm the next usable receipt first. Then review whether the five-day ordering cycle leaves the item exposed for too long.
 
+Further reading: [Safety Stock and Reorder Point: Size the Buffer You Actually Need](https://vrolen.com/blog/safety-stock-reorder-point/) on Vrolen.
+
 ## Sources and example notes
 
 - [ASCM Supply Chain Dictionary, eighteenth edition](https://learn.ascm.org/sfc/servlet.shepherd/document/download/069R3000006PlDHIA0?operationContext=S1#page=97), 2024, inventory management, control and accuracy.

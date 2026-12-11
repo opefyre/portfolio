@@ -8,7 +8,7 @@ updated: 2026-12-11
 status: published
 topic: Operational excellence
 keywords: takt time vs cycle time, takt time formula, cycle time example, takt time calculation, line balancing, takt vs lead time
-searchAliases: takt time vs cycle time|takt time and cycle time|cycle time vs takt time|what is takt time|takt time cycle time|takt meaning|takt time calculation|time takt|takt time|cycle time and takt time
+searchAliases: takt time vs cycle time|takt time and cycle time|cycle time vs takt time|what is takt time|takt time cycle time|takt meaning|takt time calculation|time takt|takt time|cycle time and takt time|what is takt time?|what is takt time and cycle time|what is tact time|how to find takt time
 ---
 
 Takt time tells you how often a finished piece must leave the line to meet demand. Cycle time tells you how long a station takes per piece. Compare them in the same units.
@@ -121,6 +121,8 @@ For a written companion, [Vrolen's three-clocks guide](https://vrolen.com/blog/t
 Start the next capacity review with demand for the period, planned production time and the repeat time at each relevant station. In our line, the first investigation belongs at B. An average of 60 seconds doesn't make its 75-second cycle disappear.
 
 To test whether work can move between operators, use the [Yamazumi chart example](/notes/yamazumi-chart/). It breaks the 55, 75 and 50-second station totals into work elements and checks whether a transfer actually brings the line below takt.
+
+Try the [Takt time calculator](https://vrolen.com/tools/takt-time-calculator/) on Vrolen.
 
 ## Sources
 
