@@ -1,20 +1,19 @@
 ---
-title: Project cost estimation: analogous, parametric and bottom-up
+title: Project cost estimation: how to use a comparable project, a cost model or a work breakdown
 date: 2026-10-15
-updated: 2026-11-04
+updated: 2026-12-11
 summary: Eight scanning stations need a budget. Compare a previous rollout, a cost model and a detailed build-up, then see what changes when the scope grows.
-seoTitle: Project cost estimation: 3 methods compared
+seoTitle: Project cost estimation: 3 methods and an example
 seoDescription: Compare three project cost estimation techniques: analogous, parametric and bottom-up. Work through one rollout and see how scope changes each estimate.
 status: published
 topic: Project management
 keywords: project cost estimation techniques, analogous estimating, parametric estimating, bottom-up estimating, project cost estimate example
+searchAliases: distribution project cost estimation tool|project estimation cost|analogous cost estimating|analogous cost estimation|cost estimation of a project
 ---
 
-**Analogous estimating adjusts a comparable project's cost. Parametric estimating uses a relationship between cost and quantities or other drivers. Bottom-up estimating adds the cost of the detailed work.** The choice depends on what you know about the scope and the data behind the numbers. The estimates below cover cost. Activity durations need a separate estimate.
+Analogous cost estimating starts with the actual cost of a comparable project and adjusts it for differences in scope. A warehouse is budgeting for eight scanning stations. Its previous eight-station rollout cost €18,000. The new one also needs a €1,200 security review, bringing the analogous estimate to €19,200 if the other costs still hold.
 
-A warehouse needs eight new scanning stations. The sponsor asks for a cost estimate before the team has finished the design.
-
-Someone points to the last rollout. Someone else has a cost per station. The delivery team starts listing equipment, installation and testing. All three can help, but they answer the budget question from different evidence.
+A cost per station gives the team a second way to estimate the rollout. Pricing hardware, installation and testing separately gives it a third. In the worked comparison you can change the station count from eight to twelve and see which costs move.
 
 ## Analogous vs parametric vs bottom-up cost estimation
 

@@ -1,19 +1,19 @@
 ---
-title: Distribution requirements planning (DRP): a worked example
+title: Distribution requirements planning example: when should each depot reorder?
 date: 2026-10-15
 summary: Two depots need the same product in different weeks. Work back through their stock and transfer dates to see what the central warehouse actually needs.
-seoTitle: Distribution requirements planning (DRP): example
-seoDescription: Learn distribution requirements planning with two depots and a central warehouse. Follow net needs, transfer dates and the effect of one late delivery.
+seoTitle: Distribution requirements planning: a depot example
+seoDescription: Two depots need stock in different weeks. Subtract stock and incoming receipts, then work back from the delivery date to find when each transfer must leave.
 status: published
 topic: Supply chain
 keywords: distribution requirements planning example, DRP vs MRP, warehouse replenishment planning, DRP explained
+updated: 2026-12-11
+searchAliases: distribution requirement planning|distribution requirements planning|distribution requirements planning example|distribution resource planning|drp distribution requirements planning
 ---
 
-**Distribution requirements planning (DRP) works out replenishment quantities and dates across a distribution network.** It subtracts available stock and scheduled receipts from each location's demand, then works back through transfer times to the source.
+Distribution requirements planning (DRP) works out how much stock each location needs and when its supplier must send it. Start at the receiving depot, subtract stock and scheduled receipts from demand, then count back from the required arrival date by the transfer lead time.
 
-North depot has enough stock for this week. South needs a delivery next week. The central warehouse has 100 pieces, which looks healthy until both depots' requests reach it.
-
-Adding everyone's customer demand and ordering that total would miss the stock already in the network. Looking only at the central balance would miss where and when the pieces are needed.
+North depot needs 40 pieces in week 3 and expects to have ten left. With a one-week transfer, Central needs to send 30 in week 2. South needs its shipment a week earlier. Both dates matter even though Central starts with 100 pieces.
 
 [Oracle's planning documentation](https://docs.oracle.com/cd/E26401_01/doc.122/e48795/T478564T478953.htm) describes that link: a receiving location's planned orders create requirements at its source, with transit lead times included.
 
@@ -27,7 +27,9 @@ The [MRP example](/notes/material-requirements-planning-example/) starts with di
 | What is offset in time? | Purchasing or production lead time | Replenishment and transfer lead time |
 | What does a plan propose? | Dated component supply | Dated supply at each location and the corresponding source requirement |
 
-They can connect. A distribution plan may tell a factory when finished goods are needed; the material plan then works out what production requires. Neither establishes that every truck, supplier or production slot is available.
+Distribution resource planning (DRP II) takes the proposed shipments and checks the resources needed to carry them, including trucks, people and warehouse space. [ASCM distinguishes the two terms in its supply chain dictionary](https://learn.ascm.org/sfc/servlet.shepherd/document/download/069R3000006PlDHIA0?operationContext=S1#page=61).
+
+DRP and MRP can connect. A distribution plan may tell a factory when finished goods are needed; the material plan then works out what production requires. Neither establishes that every truck, supplier or production slot is available.
 
 ## DRP calculation example: net each depot's demand
 

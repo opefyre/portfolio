@@ -1,20 +1,19 @@
 ---
-title: MAPE vs WAPE vs MAE: formulas and a worked example
+title: MAPE vs WAPE: why the same forecasts can produce different winners
 date: 2026-10-03
-updated: 2026-12-02
+updated: 2026-12-11
 summary: MAPE and WAPE can pick different winners from the same forecasts. Compare their formulas, try the calculator and see what each score hides.
 status: published
 topic: Supply chain
 keywords: MAPE vs WAPE, WAPE vs MAE, WMAPE, forecast accuracy calculator, forecast bias, demand planning
-seoTitle: MAPE vs WAPE vs MAE: formulas and calculator
+seoTitle: MAPE vs WAPE: formulas, example and calculator
 seoDescription: Compare MAPE, WAPE and MAE formulas with the same forecasts. Try the calculator, check zero-demand limits and see why the metrics can pick different winners.
+searchAliases: mape and wape|wape vs mape
 ---
 
-**MAPE averages percentage errors, WAPE expresses total absolute error as a percentage of actual demand, and MAE reports the average absolute error in the original units.** They answer different questions, even when they use the same forecasts.
+MAPE (mean absolute percentage error) averages the absolute percentage errors, giving each observation equal weight. WAPE (weighted absolute percentage error) adds the absolute errors first, then divides by the sum of absolute actuals. Multiply by 100 to express either score as a percentage.
 
-The planning team brings two forecasts to the review. Forecast A has the lower average percentage error. Forecast B misses far fewer units. Before purchasing chooses a forecast, the team needs to agree whether the decision depends on relative error, units missed or the cost of the resulting shortage.
-
-A small product can dominate MAPE; a large product has more influence on WAPE. MAE keeps the size of the miss in units. None tells you how costly that miss will be.
+That distinction changes the decision in the example below. Forecast A does better on the average percentage error. Forecast B misses fewer parts overall. If purchasing wants the average miss in parts per product-month, MAE (mean absolute error) gives that number directly.
 
 For the direct comparison, jump to [WAPE vs MAE](#wape-vs-mae-the-same-errors-in-different-units). MAE stays usable when all actuals are zero; WAPE does not.
 

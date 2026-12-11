@@ -1,15 +1,17 @@
 ---
-title: Continuous vs periodic inventory review: differences and example
+title: Continuous vs periodic inventory review: what triggers the order?
 date: 2026-10-15
 summary: Ordering when stock reaches a trigger is different from ordering every Friday. Follow the same demand through both rules and see why the coverage period changes.
-seoTitle: Continuous vs periodic inventory review
-seoDescription: Compare continuous and periodic inventory review with a worked example. Change the review interval and follow stock, orders and receipts on the same timeline.
+seoTitle: Continuous vs periodic review: when to reorder stock
+seoDescription: A part hits its reorder point on Thursday, but the buyer orders on Friday. Compare a continuous review system with a periodic review policy on one timeline.
 status: published
 topic: Supply chain
 keywords: continuous vs periodic review inventory, periodic review inventory example, order up to policy, inventory review systems
+updated: 2026-12-11
+searchAliases: periodic review system|periodic vs continuous|periodic review inventory|periodic review policy|continuous review system
 ---
 
-**Continuous review checks inventory position as it changes and orders when a trigger is reached. Periodic review makes the ordering decision at scheduled intervals.** A system can record every stock movement while still using a periodic ordering policy.
+A continuous review system checks inventory position as stock changes and triggers an order when it reaches the reorder point. In a periodic review system, the buyer checks on scheduled dates and orders then if needed. A warehouse can record every movement in real time and still order only on Fridays.
 
 A part reaches its reorder point on Thursday. The supplier needs two working days to replenish it. The buyer places orders on Friday.
 

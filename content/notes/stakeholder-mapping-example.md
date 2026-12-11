@@ -1,13 +1,14 @@
 ---
-title: Stakeholder mapping: a power-interest matrix example
+title: Power interest matrix: who decides and who needs a say?
 date: 2026-10-15
 summary: A warehouse rollout has a sponsor and task owners. The night shift still hasn't been involved. Build a stakeholder map that changes who helps shape the work.
-seoTitle: Stakeholder mapping: power-interest matrix example
-seoDescription: Build a stakeholder map using a warehouse rollout. Compare power and interest, include affected teams and turn their concerns into practical engagement actions.
-updated: 2026-10-20
+seoTitle: Power interest matrix: a stakeholder grid example
+seoDescription: See where a sponsor, shift team and IT lead fit on a power-interest grid, and why the night shift needs a say in a warehouse rollout.
+updated: 2026-12-11
 status: published
 topic: Project management
 keywords: stakeholder mapping example, power interest matrix, stakeholder analysis, stakeholder engagement plan
+searchAliases: power interest matrix|power interest grid example|stakeholder power interest matrix|power interest grid|power influence grid|power influence matrix|power and interest grid|stakeholder power interest grid|power interest matrix stakeholders|power vs interest grid
 ---
 
 **Stakeholder mapping identifies the people and groups who can affect a project or are affected by it, then helps decide how to involve them.** A power-interest matrix is one way to organise that conversation. Include people whose work changes even when they have little formal authority.
@@ -31,6 +32,8 @@ Start with the route of the work. Ask who performs it, who provides support, who
 The [RACI matrix](/notes/raci-matrix-guide/) answers a related question: who does and owns each task? A stakeholder map can reveal people who need a voice without giving every one of them a delivery task or an approval right.
 
 ## Power-interest matrix: a stakeholder mapping example
+
+Read the grid one person at a time. Power means the authority to change the decision. Interest means how closely the outcome concerns that person. A power influence grid asks a different second question: who can shape what other people decide? Someone on the night shift may care deeply about the scanner change without having much influence over its approval.
 
 Power means the ability to affect this decision, including formal authority or control of a needed resource. Interest means how closely someone is likely to engage with this particular change. Neither is a permanent personality trait.
 

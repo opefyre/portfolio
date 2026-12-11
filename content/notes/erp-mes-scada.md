@@ -1,21 +1,19 @@
 ---
-title: ERP vs MES vs SCADA: follow one production order
+title: MES vs SCADA: why the machine counted 1,000 parts and the order still needs 40
 date: 2026-10-14
 summary: The machine counts 1,000 parts. The production record accepts 960. The order still needs 40. Follow the same job through three systems to see what each number means.
-seoTitle: ERP vs MES vs SCADA: a manufacturing example
-seoDescription: Understand ERP, MES and SCADA through one production order. Compare their roles, reconcile gross and good output, and see what breaks at the handoffs.
+seoTitle: MES vs SCADA: roles and production traceability
+seoDescription: Compare MES vs SCADA using one order for 1,000 brackets. Trace the machine count to the accepted quantity in MES and the 40 parts still due in ERP.
 status: published
 topic: Digital transformation
 keywords: ERP vs MES vs SCADA, MES vs ERP, manufacturing systems explained, manufacturing execution system, SCADA meaning
+updated: 2026-12-11
+searchAliases: mes vs scada|scada vs mes|mes scada|scada mes|comparing mes vs erp vs scada for production traceability
 ---
 
-The machine screen says 1,000 parts have been produced. Sales asks whether the order is ready. Production says 40 more are needed.
+SCADA (supervisory control and data acquisition) shows operators what the equipment is doing. MES (manufacturing execution system) connects the run to a production order and records what it produced, including accepted and rejected parts. ERP (enterprise resource planning) uses the reported result to track the business order.
 
-Before anyone chooses which screen to trust, check what each one counts.
-
-**ERP** means enterprise resource planning. It supports business processes such as orders, materials, purchasing and finance. **MES**, a manufacturing execution system, manages and records production work. **SCADA**, supervisory control and data acquisition, gathers process data and gives operators a view and supervisory control of equipment or processes.
-
-Their responsibilities connect. For our order, a machine count, an accepted production quantity and a business completion record each answer a different question.
+In this run, SCADA shows 1,000 parts. MES records 960 accepted and 40 rejected against the same order. Sales needs the accepted quantity before it can tell the customer how many parts are ready.
 
 ## What each system helps you decide
 
@@ -92,7 +90,7 @@ Before adding another screen, follow one order from release to recorded result. 
 
 ## Sources and example notes
 
-- [SAP: What is a manufacturing execution system?](https://www.sap.com/australia/resources/what-is-mes). Execution functions and ERP integration. Vendor performance claims are not used here.
+- [SAP: What is a manufacturing execution system?](https://www.sap.com/australia/resources/what-is-mes). Execution functions and ERP integration.
 - [NIST: Supervisory control and data acquisition](https://csrc.nist.gov/glossary/term/supervisory_control_and_data_acquisition). SCADA terminology and scope.
 - [ISA: ISA-95 Series of Standards](https://www.isa.org/standards-and-publications/isa-standards/isa-95-standard). Public descriptions of activities and integration.
 - [OPC Foundation: ISA-95 explanation](https://reference.opcfoundation.org/specs/OPC-10030/4.2.3), section 4.2.3. Activity responsibilities and information exchange.

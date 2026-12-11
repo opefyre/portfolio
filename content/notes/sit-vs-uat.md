@@ -1,21 +1,21 @@
 ---
-title: SIT vs UAT: the order arrived, but can the team use it?
+title: SIT vs UAT: testing the connection and the job people do
 date: 2026-10-14
 summary: An order passes between two systems correctly. The warehouse ships part of it, but customer service can't see what remains. Follow one example through integration and user acceptance testing.
-seoTitle: SIT vs UAT: differences and a worked example
-seoDescription: Understand system integration testing and user acceptance testing with an order example. Compare objectives, evidence, responsibilities and acceptance criteria.
+seoTitle: SIT vs UAT: two tests for the same order
+seoDescription: An order reaches the warehouse correctly. Can customer service find the unshipped balance? See what integration testing and user acceptance testing each prove.
 status: published
 topic: Digital transformation
 keywords: SIT vs UAT, system integration testing, user acceptance testing example, SIT and UAT difference, acceptance criteria ERP
+updated: 2026-12-11
+searchAliases: sit vs uat|sit testing|what is sit in testing|uat and sit|uat vs sit|sit and uat|sit uat|system vs uat testing|sit uat meaning|uat vs system testing
 ---
+
+In system integration testing (SIT), the team checks whether connected systems pass the order correctly. In user acceptance testing (UAT), the people handling that order check whether they can finish the job.
 
 The project team says the order interface works. The warehouse receives the right quantity, with the right order number, exactly once.
 
 During a trial, the warehouse ships 40 of the 100 requested units. Customer service opens the order and can't find the remaining 60. The packing record describes the order as complete.
-
-Passing the interface checks hasn't answered whether the business can use the result.
-
-**System integration testing, or SIT, checks interactions between systems. User acceptance testing, or UAT, checks whether intended users can meet their business needs with the solution.** The same order can appear in both. The purpose and evidence differ.
 
 The [ISTQB Foundation Level syllabus](https://istqb.org/?download_id=3345&sdm_process_download=1#page=29) distinguishes these test levels. It also separates system testing, which checks an entire system's behaviour, from integration with other systems and services. “SIT” is sometimes used more broadly in projects, so agree the scope rather than relying on the abbreviation.
 

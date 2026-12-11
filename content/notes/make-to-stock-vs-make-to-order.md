@@ -1,22 +1,19 @@
 ---
-title: Make-to-stock vs make-to-order: what happens before the order?
+title: Make to stock vs make to order: when does production start?
 date: 2026-10-14
 summary: A customer wants 20 lights dispatched in three days. Compare finished stock, common components and production from raw material to see which promise each can support.
-seoTitle: Make-to-stock vs make-to-order: MTS, MTO and ATO
-seoDescription: Compare make-to-stock, make-to-order and assemble-to-order using one product. Explore customer waiting time, stock choices and the effect of a production queue.
-updated: 2026-10-20
+seoTitle: Make to stock vs make to order: when work starts
+seoDescription: Compare a three-day dispatch promise for 20 bench lights under make to stock, make to order and assemble to order. See which work the customer waits for.
+updated: 2026-12-11
 status: published
 topic: Supply chain
 keywords: make to stock vs make to order, MTS vs MTO, assemble to order example, ATO vs MTO, order decoupling point, manufacturing strategy
+searchAliases: make to order|make to stock vs make to order|make to order vs make to stock|make to stock|build to stock
 ---
 
-A customer asks for 20 industrial bench lights, dispatched within three days. Sales knows how long assembly takes: two days. The order sounds achievable.
+With make to stock (also called build to stock), the manufacturer finishes goods before the customer orders. With make to order, the customer’s order triggers production. Assemble to order sits between them: the manufacturer holds components and waits for the order to assemble the requested version. [ASCM supply chain dictionary](https://learn.ascm.org/sfc/servlet.shepherd/document/download/069R3000006PlDHIA0?operationContext=S1).
 
-That answer depends on what is ready now. Twenty finished lights, twenty sets of common parts and enough raw material for twenty lights are three different starting points.
-
-**Make-to-stock (MTS) finishes products before a customer order arrives. Make-to-order (MTO) makes the product after the order. Assemble-to-order (ATO) stocks common components and completes assembly after the order.** These are the distinctions described in [ASCM's supply chain dictionary](https://learn.ascm.org/sfc/servlet.shepherd/document/download/069R3000006PlDHIA0?operationContext=S1).
-
-The choice changes which work the customer waits for. It also changes what the business has already committed to making.
+A customer wants 20 bench lights dispatched within three days. Sales knows assembly takes two. Whether it can promise dispatch within three days depends on what is ready today: finished lights, common housings, or raw material still waiting for the first operation.
 
 ## One product, three starting points
 

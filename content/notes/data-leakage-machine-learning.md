@@ -1,19 +1,21 @@
 ---
-title: Data leakage in machine learning: factory checks
+title: Data leakage in machine learning: when a test uses information from the future
 date: 2026-10-25
 summary: Find data leakage before trusting a machine-learning score. Check feature timing, preprocessing and train/test boundaries in industrial data.
-seoTitle: Data leakage in machine learning: factory checks
-seoDescription: Find data leakage before trusting a machine-learning score. Check feature timing, preprocessing and train/test boundaries in industrial data.
+seoTitle: Data leakage in machine learning: causes and checks
+seoDescription: A factory model scores well using an inspection result that arrives too late to make the prediction. Check input timing, preprocessing and the train/test split.
 status: published
 topic: Industrial AI
 keywords: data leakage in machine learning, time series data leakage, train test split manufacturing, data leakage examples
+updated: 2026-12-11
+searchAliases: data leakage machine learning|data leakage in machine learning|machine learning data leakage|what is data leakage in machine learning|information leakage machine learning
 ---
 
-Data leakage occurs when model development uses information that would not be available for a genuinely new prediction. The evaluation can then look better than later performance.
+Data leakage in machine learning means information enters training or evaluation that the model would not have for a new prediction. A factory model can look accurate if its inputs include the inspection result it is supposed to predict. By the time that result exists, the prediction is too late to help.
 
-This use of leakage concerns the validity of an ML test. It is different from disclosing confidential information.
+Leakage can also happen before training. If you use the test records to choose features, the test has already influenced what the model gets to see.
 
-[scikit-learn's documentation](https://scikit-learn.org/stable/common_pitfalls.html#data-leakage) demonstrates the problem with 200 samples, 10,000 randomly generated features and random target labels. Selecting features before separating the test data produces an accuracy of 0.76 in its example. The features contain no genuine predictive relationship; the test information has influenced their selection.
+[scikit-learn's documentation](https://scikit-learn.org/stable/common_pitfalls.html#data-leakage) demonstrates the problem with 200 samples, 10,000 randomly generated features and random target labels. Selecting features before separating the test data produces an accuracy of 0.76 in its example. Because the labels were random, the score reflects what feature selection picked up from the test set.
 
 ## Follow when each input becomes known
 

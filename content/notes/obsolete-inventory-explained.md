@@ -1,12 +1,14 @@
 ---
-title: Obsolete inventory: meaning, examples and what to do
+title: Obsolete inventory is stock that has lost its use or market
 date: 2026-10-20
 summary: Three old stock lines need three different decisions. Separate obsolete inventory from slow-moving and excess stock, then check use, recovery options and value.
-seoTitle: Obsolete inventory: meaning and what to do
-seoDescription: Understand obsolete inventory through three stock examples. Separate slow-moving and excess stock, choose a disposition and distinguish write-downs from cash.
+seoTitle: Obsolete inventory: meaning, examples and what to do
+seoDescription: Compare a repair spare, surplus packaging and a discontinued component. Decide which stock to keep, reuse, sell or write down.
 status: published
 topic: Supply chain
 keywords: obsolete inventory meaning, inventory obsolescence, slow moving vs obsolete inventory, obsolete stock management
+updated: 2026-12-11
+searchAliases: obsolete assets|obsolete inventory|obsolete inventory management|inventory obsolescence|stock obsolescence|excess and obsolete inventory|excess and obsolescence|obsolete inventory texas|obsolete stock|obsolete items meaning
 ---
 
 A stock-ageing report flags everything that has not moved for a year. The list includes a repair spare, current packaging and a component for a discontinued product.
@@ -18,6 +20,8 @@ Clearing those shelves based on the ageing flag could leave maintenance without 
 ## Slow-moving, excess and obsolete inventory are different
 
 Slow-moving describes little recorded movement over a stated period. Excess means more stock than a defined requirement justifies. Obsolescence concerns whether the item still has a useful application or market. Expired stock has passed an applicable use-by or shelf-life limit; it is not simply stock that has moved slowly. The [FIFO vs FEFO example](/notes/fifo-vs-fefo/) follows that date-based control.
+
+Obsolete assets can also include equipment the business no longer uses. This review covers inventory: parts, packaging and goods held for use or sale.
 
 Our fictional review contains these three lines:
 

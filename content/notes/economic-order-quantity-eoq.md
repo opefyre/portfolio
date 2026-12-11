@@ -1,20 +1,19 @@
 ---
-title: Economic order quantity (EOQ) vs MOQ: a worked example
+title: How to calculate EOQ: the economic order quantity formula
 date: 2026-10-14
 summary: Bigger orders mean fewer purchase orders and more stock. Calculate economic order quantity, compare practical batch sizes and see what changes when ordering gets cheaper.
-seoTitle: EOQ vs MOQ: formula and order quantity example
-seoDescription: Calculate EOQ, then compare it with a supplier minimum order quantity. Follow the cost curve, case packs and an Excel formula using the same worked example.
-updated: 2026-10-24
+seoTitle: How to calculate EOQ: formula and worked example
+seoDescription: Calculate economic order quantity from annual demand, cost per order and holding cost. See why a 693-unit EOQ can still lead to an 800-unit purchase.
+updated: 2026-12-11
 status: published
 topic: Supply chain
 keywords: EOQ formula, economic order quantity example, EOQ calculator, EOQ vs reorder point, ordering cost holding cost
+searchAliases: how to calculate eoq|eoq formula|economic order quantity formula|ordering cost formula|eoq calculation
 ---
 
-Purchasing wants fewer orders. The warehouse wants smaller deliveries. Both have a cost worth understanding.
+The economic order quantity formula is **EOQ = √(2 × annual demand × cost per order ÷ annual holding cost per unit)**. It gives the batch size with the lowest combined ordering and holding cost under the steady-demand assumptions below.
 
-**Economic order quantity**, usually shortened to EOQ, is the replenishment quantity that balances ordering cost against inventory holding cost in a simple, steady-demand model.
-
-It answers how much to order. A reorder point answers when to order. Neither question settles the other.
+For a part selling 12,000 units a year, with €60 per order and €3 per unit per year to hold it, EOQ comes to about 693 units. The supplier’s minimum is 800. The calculation gives the buyer a cost benchmark before the supplier’s terms enter the decision.
 
 ## Put a cost on each side of the argument
 

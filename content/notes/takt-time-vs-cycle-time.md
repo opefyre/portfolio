@@ -1,20 +1,21 @@
 ---
-title: Takt time vs cycle time: which station needs attention?
+title: Takt time vs cycle time: the pace you need and the time it takes
 date: 2026-10-14
 summary: Three stations average 60 seconds. The middle one takes 75. Compare each station with takt to see why the average can hide a capacity gap.
-seoTitle: Takt time vs cycle time: formula and example
-seoDescription: Calculate takt time and compare it with each station's cycle time. An interactive example shows why an average can hide the station limiting output.
-updated: 2026-12-02
+seoTitle: Takt time vs cycle time: formula and station example
+seoDescription: Demand allows 60 seconds per piece. One station takes 75. Calculate takt for the shift and compare each station’s cycle time in the interactive example.
+updated: 2026-12-11
 status: published
 topic: Operational excellence
 keywords: takt time vs cycle time, takt time formula, cycle time example, takt time calculation, line balancing, takt vs lead time
+searchAliases: takt time vs cycle time|takt time and cycle time|cycle time vs takt time|what is takt time|takt time cycle time|takt meaning|takt time calculation|time takt|takt time|cycle time and takt time
 ---
+
+Takt time tells you how often a finished piece must leave the line to meet demand. Cycle time tells you how long a station takes per piece. Compare them in the same units.
 
 Three assembly stations take 55, 75 and 50 seconds per piece. Their average is 60 seconds. Customer demand also calls for one finished piece every 60 seconds.
 
 That average makes the line look balanced. The middle station still takes 75 seconds to finish its next piece.
-
-**Takt time is the available production time divided by customer demand for the same period. Cycle time is the time the work actually takes at a defined step.** Takt describes the required pace; the measured cycle tells us whether a station can sustain it.
 
 The Lean Enterprise Institute defines [takt time](https://www.lean.org/lexicon-terms/takt-time/) this way and distinguishes several kinds of [cycle time](https://www.lean.org/lexicon-terms/cycle-time/). State which cycle you mean before comparing it with demand.
 

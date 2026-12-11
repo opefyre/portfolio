@@ -50,6 +50,7 @@ export type Note = {
   readingMinutes: number;
   words: number;
   keywords: string[];
+  searchAliases?: string[];
   topic: string;
   toc: { id: string; text: string }[];
   /** YouTube ids embedded with ::video, in page order. */
@@ -152,6 +153,7 @@ function parse(file: string): Note {
     readingMinutes: Math.max(1, Math.ceil(words / 230)),
     words,
     keywords: (meta.keywords ?? "").split(",").map((k) => k.trim()).filter(Boolean),
+    searchAliases: (meta.searchAliases ?? "").split("|").map(term => term.trim()).filter(Boolean),
     topic: meta.topic ?? "",
     toc: contents.length >= 2 ? contents : [],
     videos: [...body.matchAll(/^::video\s+([\w-]{11})/gm)].map((m) => m[1]),

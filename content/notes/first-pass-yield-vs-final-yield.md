@@ -1,20 +1,19 @@
 ---
-title: First-pass yield vs final yield: the work behind 100% accepted
+title: First pass yield formula: count the units that passed the first time
 date: 2026-10-14
-updated: 2026-10-23
+updated: 2026-12-11
 summary: All 100 units pass eventually. Some need repeated correction. Follow their first attempts to see what first-pass yield measures and why station averages miss the story.
-seoTitle: First-pass yield vs final yield: a worked example
-seoDescription: Calculate first-pass and final yield from the same units. Explore repeated rework, station yields and why multiplying rates may not match the unit history.
+seoTitle: First pass yield formula: FPY vs final yield
+seoDescription: Calculate first pass yield from the original units entering a line. See how two lines can both accept 100 units and still have different rework rates.
 status: published
 topic: Operational excellence
 keywords: first pass yield formula, first pass yield vs final yield, FPY calculation, rolled throughput yield, rework yield
+searchAliases: first pass yield smt|first pass yield|first pass yield formula|first pass yield definition asq|how to calculate first pass yield
 ---
 
-The line accepts all 100 units. The shipment report shows 100% final yield. Meanwhile, operators have been correcting parts and putting them through tests again.
+First pass yield (%) = units that pass on the first attempt without rework ÷ units entering the process × 100. Count each unit once. Final yield also counts units that pass after repair.
 
-The accepted count is right. It leaves out how the units got there.
-
-**First-pass yield (FPY) is the share of incoming units that meet the requirements without another attempt or correction. Final yield is the share eventually accepted, including successfully repaired units.** Both need a defined process boundary and the same group of units.
+On a surface-mount technology (SMT) line, decide whether you are measuring one inspection step or the whole board assembly process. A board that passes inspection after touch-up counts toward final yield. It has already missed its first pass.
 
 [ASQ's glossary](https://asq.org/quality-resources/quality-glossary/f) excludes scrap, repeat runs, retests and offline repair from first-pass good output. A later pass can recover a unit for the customer. It can't change the unit's first attempt.
 

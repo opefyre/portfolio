@@ -1,16 +1,17 @@
 ---
-title: Gage R&R explained: repeatability, reproducibility and a study example
+title: Gage R&R: how much variation comes from the measurement?
 date: 2026-10-15
 summary: One operator repeats a reading closely. Another gets a different result on the same part. Inspect the individual measurements before changing the production process.
-seoTitle: Gage R&R explained: measurement study example
-seoDescription: Learn Gage R&R with 27 readings. Compare repeated scatter, operator differences and bias, then plan a measurement study with clear limits.
-updated: 2026-11-11
+seoTitle: Gage R&R: repeatability and reproducibility example
+seoDescription: Follow 27 shaft measurements to separate variation within one operator’s readings from differences between operators measuring the same part.
+updated: 2026-12-11
 status: published
 topic: Operational excellence
 keywords: gage R&R explained, measurement system analysis example, repeatability vs reproducibility, gauge R&R, gage repeatability
+searchAliases: gage repeatability and reproducibility|gage r&r|gage r and r|gauge r&r|gauge repeatability and reproducibility|what is gage r&r|gauge rr|gage r r|repeatability & reproducibility (r&r)|gage r&r examples
 ---
 
-**Gage R&R means gage repeatability and reproducibility. It examines variation from repeated measurement under the same conditions and from changes such as the operator.** It is part of measurement system analysis, often shortened to MSA. Gage is also written gauge. The worked example shows how to read these patterns before planning a full study.
+Gage repeatability and reproducibility (Gage R&R, also written gauge R&R) measures how much the measurement process varies. Have one operator measure the same part several times to check repeatability. Have other operators measure that part under the same procedure to check reproducibility across operators.
 
 A shaft measures 9.980 mm at one inspection station and 10.020 mm when another operator checks it. The part hasn't been machined again between readings.
 

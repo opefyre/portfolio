@@ -1,19 +1,19 @@
 ---
-title: ERP vs WMS vs TMS: follow one customer order
+title: ERP vs WMS vs TMS: who owns the order, the pick and the shipment?
 date: 2026-10-21
 summary: The order exists, the warehouse has picked it and transport still shows no departure. See what each system does and why one green status cannot describe the whole delivery.
-seoTitle: ERP vs WMS vs TMS: roles and a delivery example
-seoDescription: Follow one order through ERP, warehouse management and transport management. Compare responsibilities, stock states and the events that connect the systems.
+seoTitle: ERP vs WMS vs TMS: order, picking and transport
+seoDescription: Follow one 40-unit order from the sales record to picking and transport. See why a completed warehouse pick still leaves the departure time unconfirmed.
 status: published
 topic: Digital transformation
 keywords: ERP vs WMS vs TMS, warehouse management system, transportation management system, order fulfilment systems
+updated: 2026-12-11
+searchAliases: erp wms tms|wms vs tms|wms tms erp|tms wms|tms wms erp
 ---
 
-**ERP means enterprise resource planning, WMS means warehouse management system, and TMS means transportation management system.** In a common fulfilment setup, ERP supports business orders and records, WMS directs warehouse execution, and TMS plans and manages transport.
+ERP (enterprise resource planning) records the customer order. A WMS (warehouse management system) directs the pick and records what leaves storage. A TMS (transportation management system) plans the shipment and tracks its progress.
 
-Products overlap. These can be separate applications or modules in a suite, and the actual division of responsibility needs to be agreed.
-
-An order marked “picked” is a good way to see why those boundaries matter. The goods may still be sitting at the loading bay.
+Those jobs can sit in separate applications or in the same software suite. In this example, the warehouse team has finished picking 40 units. The goods can still be at the loading bay when someone asks whether the truck has left.
 
 ## What does each system do?
 

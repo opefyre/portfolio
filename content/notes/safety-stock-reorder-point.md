@@ -1,18 +1,21 @@
 ---
-title: Safety stock formula and reorder point: worked example
+title: Safety stock formula: how much to hold and when to reorder
 date: 2026-09-29
-updated: 2026-11-23
+updated: 2026-12-11
 summary: Calculate safety stock and the reorder point for one spare part. Compare demand and supplier delays, distinguish cycle service from fill rate, and price a higher service target.
 status: published
 topic: Supply chain
 keywords: safety stock formula, reorder point, safety stock calculation, service level, fill rate, lead time variability, inventory management, supply chain planning, z-score
-seoTitle: Safety stock formula and reorder point: example
-seoDescription: Choose a safety stock formula for demand and lead-time variation. Calculate the reorder point step by step and compare cycle service level with fill rate.
+seoTitle: Safety stock formula and reorder point calculation
+seoDescription: Calculate safety stock for fixed and variable supplier lead times. Follow one spare part from a 422-unit buffer to a reorder point of 1,502 units.
+searchAliases: safety stock formula|stockout prevention,reorder & safety stock,,"en,seed"|service level and safety stock|safety stock and reorder point|prevent stockouts,reorder & safety stock,, en,seed|safety stock formula ecommerce|how to calculate safety stock and reorder point|reorder point and safety stock formula|cases 1 and 2 formula reorder point|service level safety stock
 ---
 
 **Safety stock is extra inventory held to cover uncertainty in demand and replenishment.** The reorder point is expected demand during lead time plus that buffer. One tells you how much protection to hold; the other tells you when to order.
 
 The calculation below follows one spare part. Allowing for variable supplier lead time raises its safety stock from 148 to 422 units and sets its reorder point at 1,502 units.
+
+For an ecommerce item, use demand for the stock that actually fulfils those orders. If two channels draw from one shelf, include both when calculating its reorder point. Count the days until a replenishment is available to pick. A promised dispatch date alone leaves out the rest of the wait.
 
 ## Safety stock formula: which one to use?
 

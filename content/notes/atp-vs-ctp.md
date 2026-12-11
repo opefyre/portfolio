@@ -1,19 +1,19 @@
 ---
-title: ATP vs CTP: differences and an order promising example
+title: ATP vs CTP: what can we promise from supply, and what can we make?
 date: 2026-10-15
 summary: There are 80 units in stock, but only 30 are free. Follow a 50-unit order through existing supply and an extra production option to see what changes the promise.
-seoTitle: ATP vs CTP: differences and order promising
+seoTitle: ATP vs CTP: promising stock or new production
 seoDescription: Learn available-to-promise and capable-to-promise with a worked order example. Compare stock, commitments, incoming supply and production capacity.
 status: published
 topic: Supply chain
 keywords: ATP vs CTP, available to promise, capable to promise, order promising example, ATP calculation
+updated: 2026-12-11
+searchAliases: atp vs qtp|atp vs ctp|atp and ctp in supply chain|ctp vs atp|atp supply chain
 ---
 
-**Available-to-promise (ATP) checks what uncommitted supply can cover an order, and when. Capable-to-promise (CTP) adds a check on the materials and capacity needed to provide supply.** ATP can include future receipts, not just stock on the shelf.
+Available to promise (ATP) checks when uncommitted stock and expected receipts can cover an order. Capable to promise (CTP) also checks whether materials, people and equipment will be available to make the shortfall.
 
-A customer asks for 50 units. The stock screen shows 80. Sending a confirmation looks straightforward until someone checks the 50 units already promised to other customers.
-
-That leaves 30. The new order needs another 20 before it can leave in full.
+A customer wants 50 units. Of the 80 on the shelf, 50 already belong to other orders. The buyer can wait for a delivery on day 4, or ask production to make the missing 20. If the workshop can finish them by day 3, sales can offer the customer an earlier date.
 
 [Microsoft's order-promising documentation](https://learn.microsoft.com/en-us/dynamics365/supply-chain/sales-marketing/delivery-dates-available-promise-calculations) makes that distinction. The rules vary by system. Here is how they affect this order.
 

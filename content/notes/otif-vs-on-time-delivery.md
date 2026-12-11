@@ -1,20 +1,19 @@
 ---
-title: OTIF vs on-time delivery: which promise did we measure?
+title: OTIF means on time and in full: how to calculate the score
 date: 2026-10-14
 summary: Ten orders show why 80% on-time delivery can mean 60% OTIF, and how revised promise dates can improve the report while every delivery stays the same.
-seoTitle: OTIF vs on-time delivery: a worked example
+seoTitle: OTIF meaning and formula: on time and in full
 seoDescription: Calculate OTIF and on-time delivery from ten orders. Compare original and revised promises, inspect partial deliveries and see why the counting rules matter.
-updated: 2026-10-20
+updated: 2026-12-11
 status: published
 topic: Supply chain
 keywords: OTIF vs on time delivery, OTIF calculation example, on time in full formula, delivery performance, original promise date, OTIF vs fill rate
+searchAliases: otif|otif meaning|what is otif|otif score|otif performance
 ---
 
-Eight of ten orders arrived on time. Eight arrived in full. How many did both?
+OTIF stands for **on time in full**. For an order-based OTIF score, divide the number of orders received both on time and in full by the total number due, then multiply by 100. An order that arrives on time but two cases short fails the check.
 
-You can't tell from those two totals. You need to check the same order identities against both conditions.
-
-**On-time delivery measures whether deliveries meet the agreed timing rule. OTIF means on time, in full: the delivery must also meet the quantity requirement.** For the order-based score in this article, an order passes only when its full accepted quantity arrives within its delivery window.
+In the ten-order example below, eight arrive on time and eight arrive in full. Only six meet both conditions, so OTIF is 60%. You need the individual order records to find those six.
 
 [ASCM's dictionary](https://learn.ascm.org/sfc/servlet.shepherd/document/download/069R3000006PlDHIA0?operationContext=S1) defines the concepts. The practical rules still need agreement: which date, which receipt event, which quantity and which orders belong in the report.
 

@@ -1,12 +1,14 @@
 ---
-title: Requirements traceability matrix: a worked project example
+title: Requirements traceability matrix example: find the missing test
 date: 2026-10-15
 summary: Every executed test passes, but nobody checked that held stock cannot ship. A worked traceability matrix makes the missing requirement and an unexplained test visible.
-seoTitle: Requirements traceability matrix: example and use
-seoDescription: Build a requirements traceability matrix that connects business needs, implementation and tests. Spot an untested requirement and an unmapped test.
+seoTitle: Requirements traceability matrix: a worked example
+seoDescription: Follow three warehouse requirements from approval to test results. The completed tests all pass, yet one dispatch rule still has no evidence.
 status: published
 topic: Project management
 keywords: requirements traceability matrix example, RTM explained, requirements to test cases, bidirectional traceability
+updated: 2026-12-11
+searchAliases: requirements traceability matrix|traceability matrix|requirements traceability|requirement traceability matrix|requirements traceability matrix example|requirement traceability|example of requirements traceability matrix|requirements verification traceability matrix|requirement verification matrix|example requirements traceability matrix
 ---
 
 **Requirements traceability connects each requirement to its source, the work that implements it and the evidence used to check it.** A requirements traceability matrix, often shortened to RTM, puts those links beside each other so the team can see missing work and assess changes.
@@ -29,7 +31,7 @@ Our fictional warehouse is adding a dispatch screen connected to its existing st
 
 A stable ID keeps the link clear when the wording changes. A source tells the team where the requirement came from and who should help resolve a question about it.
 
-[NASA's verification-matrix guidance](https://www.nasa.gov/reference/appendix-d-requirements-verification-matrix/) calls for unique requirement identifiers and identifiable sources. The same identifying fields help the warehouse team follow its requirements.
+[NASA's verification-matrix guidance](https://www.nasa.gov/reference/appendix-d-requirements-verification-matrix/) calls for unique requirement identifiers and identifiable sources. A requirements verification matrix records how the team will check each requirement and where the result lives. This traceability matrix goes one step further: it also links back to who requested the change and forward to what the team built.
 
 The agreed wording matters too. “Handle held stock correctly” would leave the team guessing whether to block dispatch, show a warning or just record the event.
 
