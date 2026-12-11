@@ -1,20 +1,19 @@
 ---
-title: Inventory risk pooling: formula, example and demand correlation
+title: Inventory risk pooling: how much safety stock can two regions share?
 date: 2026-10-15
-updated: 2026-11-04
+updated: 2026-12-11
 summary: Sharing stock can reduce the buffer when demand peaks do not arrive together. Change the correlation between two regions and see when that benefit disappears.
-seoTitle: Inventory risk pooling: formula and example
-seoDescription: Explore inventory risk pooling with two regions. See how demand correlation changes a shared buffer, and what the calculation leaves out of delivery.
+seoTitle: Inventory risk pooling formula: shared safety stock
+seoDescription: Compare 66 units of separate safety stock with 47 in one shared pool. Change the demand correlation to see when pooling saves stock and when the saving ends.
 status: published
 topic: Supply chain
 keywords: risk pooling inventory example, demand correlation risk pooling, inventory centralization, shared safety stock
+searchAliases: pooled inventory|inventory pooling|risk pooling formula|risk pooling supply chain|what is risk pooling in supply chain
 ---
 
-**Inventory risk pooling combines demand so that one stock pool can cover several sources of uncertainty.** The potential reduction comes from how the demands move together, not simply from putting the same boxes in one building.
+Inventory pooling lets several locations draw on the same stock. When North has a busy day and South has a quiet one, stock held for South can cover North’s orders if it can arrive in time. When both peak together, that spare stock is already spoken for.
 
-North keeps extra stock for a busy day. South does too. Some days North needs its buffer while South has stock to spare.
-
-One shared pool could cover both, provided the stock can reach the customer in time. But if both regions get busy together, there is much less spare stock to share.
+In the two-region example, the same safety factor gives **66 pieces held separately or 47 in one pool** when regional demand is uncorrelated. The calculation below shows where those 19 pieces come from and what changes when demand moves together.
 
 [MIT's supply-chain lecture](https://ocw.mit.edu/courses/esd-273j-logistics-and-supply-chain-management-fall-2009/34e5cfa83eac1bf9711374828c260a22_MITESD_273JF09_lec05.pdf#page=78) explains that mechanism and the wider trade-offs in centralising inventory. Here, we'll isolate the demand effect before considering the delivery route.
 

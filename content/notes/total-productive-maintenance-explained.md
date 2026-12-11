@@ -1,19 +1,19 @@
 ---
-title: Total productive maintenance (TPM): eight pillars and a practical example
+title: Total productive maintenance: eight pillars, one recurring conveyor fault
 date: 2026-10-15
 summary: A conveyor keeps stopping and the same repair keeps returning. Follow operator care, planned maintenance and engineering work through one week.
-seoTitle: Total productive maintenance: pillars and example
-seoDescription: Understand total productive maintenance (TPM), its eight pillars and team roles. Follow a recurring conveyor fault from operator care to engineering review.
+seoTitle: Total productive maintenance: pillars and checklist
+seoDescription: Follow a recurring conveyor fault through operator checks, scheduled repair and engineering review. Use the checklist to track who acts when the stop returns.
 status: published
 topic: Continuous improvement
 keywords: total productive maintenance explained, TPM example, autonomous vs planned maintenance, operator equipment care
+updated: 2026-12-11
+searchAliases: total productive maintenance|productive maintenance|total preventive maintenance|total productive maintenance examples|total productive maintenance checklist
 ---
 
-**Total productive maintenance, or TPM, is an approach to preventing equipment losses through shared work across operations, maintenance, engineering and other functions.** It connects daily care, technical maintenance and improvement over the equipment's life.
+In total productive maintenance (TPM), operators, technicians and engineers share responsibility for keeping equipment running reliably. Preventive maintenance covers part of that work. TPM also asks why the same faults, slow running and defects keep returning.
 
 The conveyor stops again. Production calls maintenance, someone gets it running, and the shift catches up as best it can. The ticket closes. Two days later, the same fault returns.
-
-The repeated callouts leave little time to deal with what keeps bringing the fault back.
 
 The [Lean Enterprise Institute's definition](https://www.lean.org/lexicon-terms/total-productive-maintenance/) stresses participation beyond the maintenance team and attention to losses such as stops, slow running and defects. Fixing breakdowns is part of the work. TPM extends into the conditions that make them recur.
 
@@ -79,6 +79,13 @@ The [jidoka and andon example](/notes/jidoka-andon-explained/) follows how a cal
 
 Vrolen's [operational excellence guide](https://vrolen.com/blog/operational-excellence-manufacturing/) covers that wider link between a reporting routine, time and decision authority. A fault report needs to reach someone with time and authority to act.
 
+## Total productive maintenance checklist for the conveyor
+
+- Operator: record the stop code, location and conditions while the details are fresh.
+- Shift lead: assign the report to someone who can arrange access and a repair.
+- Technician: record what you found, what you changed and how you checked the conveyor before restart.
+- At the next review, check whether the same stop returned. Use the equipment history to decide if engineering needs to change the mounting or the care routine.
+
 ## TPM measures: recurrence, MTBF, MTTR and OEE
 
 For the conveyor, keep the original stop records and the restoration evidence. Engineering can then compare the recurrence pattern before and after an approved change under comparable operating conditions.
@@ -95,7 +102,7 @@ A TPM programme is broader than one conveyor. Starting with one recurring loss m
 
 ## Sources and example notes
 
-- JIPM. [TPM Excellence self-checklist](https://jipmglobal.com/wp-content/uploads/2023/07/%E3%82%BB%E3%83%AB%E3%83%95%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%88_E.pdf), section2-1. The eight-pillar structure.
+- JIPM. [TPM Excellence self-checklist](https://jipmglobal.com/wp-content/uploads/2023/07/%E3%82%BB%E3%83%AB%E3%83%95%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%88_E.pdf), section 2-1. The eight-pillar structure.
 - Lean Enterprise Institute. [Total productive maintenance](https://www.lean.org/lexicon-terms/total-productive-maintenance/). Participation, equipment losses and lifecycle care.
 - Japan Institute of Plant Maintenance. [Basics of TPM](https://www.jipm.or.jp/business/jishuhozenshi/monodzukuri/images/160630_02.pdf#page=12), printed page 57. Distinct skills and equipment improvement over its life.
 

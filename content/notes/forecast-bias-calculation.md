@@ -1,24 +1,21 @@
 ---
-title: Forecast bias calculation: why zero bias can hide a bad forecast
+title: Forecast bias formula: how to tell if a forecast runs high or low
 date: 2026-10-12
-updated: 2026-11-04
+updated: 2026-12-11
 summary: A forecast can get the total right and miss every week. Calculate signed bias, compare it with WAPE and see what a balanced result hides from a planning team.
-seoTitle: Forecast bias calculation: what zero bias hides
-seoDescription: Calculate forecast bias with a four-week example. See why zero bias can hide errors, how sign conventions differ and what to check before adjusting demand.
+seoTitle: Forecast bias formula: positive and negative bias
+seoDescription: Calculate signed forecast bias over four weeks. Check which sign means overforecasting and why zero monthly bias can still hide 80 units of absolute error.
 status: published
 topic: Supply chain
 keywords: forecast bias calculation, forecast bias formula, forecast bias vs accuracy, positive negative forecast bias, demand planning
+searchAliases: forecast bias|bias forecasting|forecast bias formula|forecasting bias|forecast bias detection
 ---
 
-The monthly forecast was 400 units. Actual demand was 400. The report shows zero bias, so the team moves on.
+Forecast bias measures whether forecasts tend to run high or low. Using forecast minus actual, **percentage bias = (total forecast − total actual) ÷ total actual × 100**. A positive result means overforecasting under this convention. If total actual demand is zero, report the signed difference in units.
 
-Yet every weekly forecast was wrong.
-
-Overforecasting and underforecasting can cancel in the total, even when the timing is poor. That is why a zero-bias result needs an absolute-error measure beside it.
+The monthly forecast was 400 units and demand was 400. Bias was zero. Yet the weekly misses added up to 80 units in absolute terms. Before adjusting the forecast, check whether you repeatedly miss in one direction or whether errors cancel across weeks.
 
 ## The forecast bias formula, with the sign stated
-
-For this note, signed error is **forecast minus actual**. Percentage bias is the sum of those errors divided by total actual demand.
 
 :::formula Our bias convention
 Bias (%) = sum of (forecast − actual) ÷ sum of actual × 100

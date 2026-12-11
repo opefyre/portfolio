@@ -1,13 +1,14 @@
 ---
-title: Trend vs seasonality: demand patterns explained with examples
+title: Trend vs seasonality: did demand grow or was August just busy?
 date: 2026-10-15
-updated: 2026-10-23
+updated: 2026-12-11
 summary: A busy August can look like growth. Separate the underlying movement, the repeating pattern and the unusual month before changing the forecast.
-seoTitle: Trend vs seasonality: demand forecasting examples
-seoDescription: Learn how trend, seasonality and noise differ in demand forecasting. Explore a worked chart and see why a busy month can mislead your next plan.
+seoTitle: Trend vs seasonality: how to tell why demand rose
+seoDescription: August demand rose to 186 units. Use the chart to separate the underlying trend, the usual summer peak and the 28 units that still need explaining.
 status: published
 topic: Supply chain
 keywords: trend vs seasonality, demand patterns examples, time series components, seasonal demand forecasting
+searchAliases: trend vs seasonality|how do seasonal trends affect course demand patterns?|how to evaluate year-round demand versus seasonal peaks in a market?|difference between trend and seasonality|how can i spot material demand shifts between from year to year?|product demand pattern and trend analysis|what does seasonality mean in demand planning? 2026|how can you separate promotional uplift from seasonality and trend?|trend and seasonality|seasonal pattern
 ---
 
 **A trend is the longer-term direction of demand. Seasonality is a pattern tied to a recurring calendar period. Noise is irregular variation.** A history can contain all of them at once. Separating them helps you decide which part might belong in the next forecast.
@@ -48,6 +49,8 @@ Move over the chart or select a month to inspect it. The original demand stays v
 The base rises by two pieces each month, including months when total demand falls. The seasonal contribution repeats each year. The extra 28 pieces in the second August sit outside those two components.
 
 In a real history, we would have to estimate those components. We would also need evidence to explain the extra 28: a promotion record, a customer order or another event. A decomposition chart cannot supply that explanation by itself.
+
+To check for a lasting shift, compare the same months across years, including the quieter months on either side of the peak. For course enrolments, line up equivalent registration weeks if the term dates moved. To estimate promotional uplift, mark the promotion dates and compare demand with similar weeks without an offer. If every promotion ran during the seasonal peak, the sales history alone cannot tell you how much each contributed.
 
 ## Calendar effects vs demand growth
 

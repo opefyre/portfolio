@@ -1,19 +1,19 @@
 ---
-title: Supplier scorecard: an example with delivery and quality
+title: Supplier scorecard example: how a supplier scored 94 and missed its quality target
 date: 2026-10-20
 summary: A supplier scores 94 out of 100 while missing a required quality level. Build a scorecard that keeps the evidence and the decision visible beside the total.
-seoTitle: Supplier scorecard: measures and a worked example
+seoTitle: Supplier scorecard example: how to weight metrics
 seoDescription: Build a supplier scorecard with delivery, quality, response and cost measures. See why a high weighted score can still hide a failed quality requirement.
 status: published
 topic: Supply chain
 keywords: supplier scorecard example, supplier performance scorecard, supplier evaluation criteria, supplier performance metrics
+updated: 2026-12-11
+searchAliases: supplier scorecard|vendor scorecard|supplier performance scorecard|supplier scorecards examples|supplier performance management scorecard
 ---
 
-The quarterly supplier score is 94 out of 100. It passes the team's overall target of 90. Quality still has 120 rejected pieces to deal with.
+A supplier scorecard, also called a vendor scorecard, records how a supplier performed against agreed measures over a set period. In this quarterly review, the supplier scored 94.34 out of 100 against a target of 90. Yet 120 of 10,000 pieces failed inspection.
 
-Both statements can be correct. The score averages several things, and some excellent results can compensate for a result the company cannot accept.
-
-A **supplier scorecard brings agreed performance measures together for a review and a decision**. It should show the evidence behind each measure, the requirements that apply and what happens when they are missed. The overall number is only one part of it.
+The buyer has two decisions to make. The weighted score sums up the quarter. The separate quality requirement determines whether the supplier needs to contain the defect.
 
 [CIPS's supplier-performance guidance](https://www.cips.org/intelligence-hub/supplier-relationship-management/performance) stresses agreed targets, objective information and involvement from both sides. Start there before choosing weights.
 

@@ -1,18 +1,19 @@
 ---
-title: 8D report example: steps, containment and corrective action
+title: 8D report example: how to document containment and corrective action
 date: 2026-10-15
 summary: A returned batch needs immediate protection and a verified permanent correction. Follow a filled-in 8D example, including the evidence needed before containment ends.
-seoTitle: 8D report example: steps and corrective action
+seoTitle: 8D report example: steps, containment and closure
 seoDescription: Follow an 8D report example from customer complaint to closure. Separate containment, occurrence and escape causes, corrective action and effectiveness checks.
-updated: 2026-11-11
+updated: 2026-12-11
 status: published
 topic: Operational excellence
 keywords: 8D report example, 8D problem solving, eight disciplines, containment vs corrective action, occurrence cause escape cause
+searchAliases: 8d report|8d reports|8d report example|document interim containment actions in 8d|8d report englisch
 ---
 
-**An 8D report records an eight-discipline problem-solving response: define the problem, contain its effects, verify causes, implement a lasting correction and check that it works.** Some organisations add D0 for preparation before D1 to D8.
+An 8D report records how a team protected the customer, found the cause of a problem and checked that its fix held. The eight disciplines run from forming the team (D1) through closure (D8). Some organisations use D0 to record the initial response.
 
-A customer finds twelve mounting plates with holes in the wrong position. The supplier offers to inspect the next delivery. That may protect the customer for now, but the process can still make the same fault.
+A customer finds twelve mounting plates with holes in the wrong position. Inspecting the next delivery may catch another bad plate. The team still needs to explain why the fixture produced the fault and why inspection missed it.
 
 [ASQ's 8D explanation](https://asq.org/quality-resources/eight-disciplines-8d) separates interim containment from permanent correction and later effectiveness checks. The report should let someone follow that evidence, rather than simply see that eight boxes were filled in.
 
@@ -37,6 +38,8 @@ The team inspects all 1,600 under a defined hole-position check. It finds twenty
 Keep the report entries short and link to the supporting records: inspection results, trace lists, trial evidence, approvals and revised instructions. Each action also needs an owner, due date and current status.
 
 Set response deadlines through the customer agreement and the applicable quality process.
+
+For the D3 entry, record which lots were held, who controlled their release, how the plates were inspected and where the results are recorded. Keep the failed units on hold until someone authorised to decide their disposition signs off.
 
 ## Containment vs corrective action: different jobs
 

@@ -1,17 +1,19 @@
 ---
-title: IT vs OT: differences, factory examples and change planning
+title: IT vs OT: the difference between reporting on a machine and controlling it
 date: 2026-10-15
 summary: Updating a report and updating a machine controller can affect the same factory in very different ways. Follow the connection before planning the change.
-seoTitle: IT vs OT: differences and factory examples
+seoTitle: IT vs OT: meaning, differences and factory examples
 seoDescription: Learn the difference between IT and operational technology. Follow a factory reporting path and control loop to compare changes, outages and recovery.
 status: published
 topic: Digital transformation
 keywords: IT vs OT, operational technology explained, IT OT convergence, IT OT differences, factory systems
+updated: 2026-12-11
+searchAliases: it/ot meaning|it vs ot|ot vs it|it vs ot examples|difference between it and ot
 ---
 
-**Information technology (IT) handles information and business services. Operational technology (OT) monitors or controls physical equipment and processes.** A payroll application is IT. A controller regulating a packaging machine is OT.
+Information technology (IT) stores, processes and shares information. Operational technology (OT) monitors or controls equipment and physical processes. In a packaging plant, the hourly reporting app is IT. The controller reading sensors and directing machine movements is OT.
 
-The distinction becomes practical when someone proposes an update. Restarting a reporting app may delay a dashboard. Restarting a controller during a packaging run may interrupt the physical process.
+Both can use production data. Restart the reporting app and the supervisor may miss an update. Restart the controller during a run and the packaging machine itself may stop.
 
 [NIST's OT security guide](https://csrc.nist.gov/pubs/sp/800/82/r3/final) defines OT through its interaction with the physical environment and discusses the operating constraints that follow. OT also includes building controls and other systems beyond factories.
 

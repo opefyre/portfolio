@@ -1,21 +1,19 @@
 ---
-title: Reverse logistics: follow a return back into the business
+title: Reverse logistics: how a return moves from receipt to recovery
 date: 2026-10-20
 summary: Twenty returned units reach the warehouse. Seventeen eventually return to stock, but the customer credit is a separate decision. Follow inspection, repair, release and cost.
-seoTitle: Reverse logistics: meaning, process and example
+seoTitle: Reverse logistics: meaning, process and tracking
 seoDescription: Follow 20 returned units through a reverse-logistics process. See how inspection, repair, stock release, customer credits and return costs fit together.
 status: published
 topic: Supply chain
 keywords: reverse logistics meaning, reverse logistics process example, returns management, product disposition, reverse supply chain
+updated: 2026-12-11
+searchAliases: reverse logistics|what is reverse logistics|reverse logistics process|reverse logistics examples|reverse logistics tracking
 ---
 
-A customer sends twenty pumps back. Receiving books the carton into the warehouse. Customer service says the return is complete.
+Reverse logistics covers what happens when goods come back: receiving them, inspecting their condition and deciding whether to reuse, repair or dispose of them. Tracking a return takes more than a delivery scan. A pump can be back in the warehouse while the customer is still waiting for credit and the stock is still on hold.
 
-The pumps are still uninspected, and nobody has agreed whether they can go back into saleable stock. The carton has arrived; several decisions remain.
-
-**Reverse logistics manages goods moving back through the supply chain for recovery, reuse or disposal**, together with the records and decisions that movement requires. [DHL's explanation](https://www.dhl.com/global-en/delivered/global-trade/what-is-reverse-logistics.html) includes the administrative work as well as transport.
-
-The [supply-chain overview](/notes/supply-chain-management-explained/) shows that return arrow. Here we will follow what happens inside it.
+[DHL’s reverse logistics guide](https://www.dhl.com/global-en/delivered/global-trade/what-is-reverse-logistics.html) covers both the return journey and the work of recovering value. The [supply chain overview](/notes/supply-chain-management-explained/) shows where that journey fits alongside outbound deliveries.
 
 ## Reverse logistics example: start with a controlled receipt
 

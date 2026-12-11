@@ -1,26 +1,21 @@
 ---
-title: Forecast accuracy when demand is zero: what to use instead of MAPE
+title: WAPE vs MAE: percentage error or units missed?
 date: 2026-10-12
-updated: 2026-12-02
+updated: 2026-12-11
 summary: Zero demand makes MAPE undefined. A spare-part example shows what WAPE, absolute error and a historical baseline can tell you without deleting the awkward weeks.
-seoTitle: Zero-demand forecast accuracy: MAPE, WAPE and MAE
-seoDescription: Compare MAE, WAPE and MAPE when demand is zero. See which scores remain defined, keep zero-demand weeks and work through the spare-part example.
+seoTitle: WAPE vs MAE: formulas, examples and zero demand
+seoDescription: Compare MAE in units with WAPE as a percentage using two forecasts for the same spare part. See which measure still works when every week has zero demand.
 status: published
 topic: Supply chain
 keywords: MAPE zero actual, forecast accuracy zero demand, intermittent demand, WAPE, MASE, RMSSE
+searchAliases: wape vs mae|mae wape|wmape|mape forecast accuracy|wape statistics|mape forecast|mape forecasting|weighted mape|wmape formula|wape metric
 ---
 
-MAPE (mean absolute percentage error) averages absolute percentage errors across products or periods. WAPE (weighted absolute percentage error) divides total absolute error by total actual demand. The [MAPE/WAPE guide](/notes/forecast-accuracy-mape-wape/) explains the difference with a worked example and calculator.
-
-A spare part sells nothing for two weeks. In the third week, a customer buys 12. The forecast review now has a problem: dividing an error by zero does not produce a usable percentage.
-
-**MAPE is undefined when actual demand is zero.** WAPE can still work if the evaluation period has some demand. Absolute error stays readable even when the whole period is quiet. The useful choice depends on what you need to compare.
-
-The temptation is to delete the zero weeks. That makes the calculation easier and removes part of the planning problem.
+MAE tells you how many units a forecast misses per period, on average. WAPE measures the same absolute errors as a percentage of total demand. If every week has zero demand, you can still report MAE. There is no percentage to report for WAPE.
 
 ## MAE vs WAPE when demand is zero
 
-MAE reports the average absolute miss in units. WAPE reports total absolute error as a percentage of total actual demand. Both keep zero-demand weeks in the comparison, but WAPE needs a positive denominator.
+For mean absolute error (MAE), divide the sum of absolute errors by the number of observations. For weighted absolute percentage error (WAPE), divide that same sum by total actual demand and multiply by 100. If your report calls the measure weighted MAPE or WMAPE, check which denominator it uses. Ordinary MAPE divides each error by its own actual, so even one zero makes that calculation undefined.
 
 | Actual demand in the evaluation period | MAE | WAPE | MAPE |
 | --- | --- | --- | --- |
@@ -43,7 +38,7 @@ Keep only week 3 and both have a 16.67% percentage error. But B also predicted f
 
 ::figure zero-demand-errors | Fictional three-week example. A misses two units; B misses six. Deleting the zero-demand weeks makes the forecasts appear equal.
 
-Across all three weeks, A's absolute error is 2 units. B's is 2 + 2 + 2 = 6. Divide by 12 actual units and WAPE is **16.67% for A and 50% for B**. MAPE remains undefined for both.
+Across all three weeks, A's absolute error is 2 units. B's is 2 + 2 + 2 = 6. Divide by 12 actual units and WAPE is **16.67% for A and 50% for B**. Over the same three weeks, MAE is **0.67 units for A and 2 units for B**. Deleting the quiet weeks would hide the difference.
 
 You can change these inputs using the “Zero demand” example in the [MAPE/WAPE calculator](/notes/forecast-accuracy-mape-wape/#two-forecasts-different-winners).
 

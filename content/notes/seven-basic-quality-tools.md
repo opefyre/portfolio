@@ -1,19 +1,19 @@
 ---
-title: Seven basic quality tools: which one to use
+title: The seven basic quality tools: which one answers your question?
 date: 2026-10-25
 summary: Choose among the seven basic quality tools using the question and data you have. Follow a short route to worked examples and explanations.
-seoTitle: Seven basic quality tools: which one to use
+seoTitle: Seven basic quality tools: when to use each one
 seoDescription: Choose among the seven basic quality tools using the question and data you have. Follow a short route to worked examples and explanations.
 status: published
 topic: Continuous improvement
 keywords: 7 basic quality tools, seven QC tools, quality tools examples, which quality tool to use
+updated: 2026-12-11
+searchAliases: quality management tools|seven basic tools of quality|7 basic quality tools|basic quality tools|seven basic quality tools
 ---
 
-The seven basic quality tools help teams collect, display and investigate process information. They serve different questions, so using all seven is not a measure of a good investigation.
+If the team keeps finding defects, start with a check sheet to record what went wrong. A Pareto chart can then show which defect accounts for the most cases. If the question is whether the process changed after a repair, keep the observations in time order for a control chart. Each tool needs different evidence.
 
 [ASQ's reference](https://asq.org/quality-resources/seven-basic-quality-tools) lists cause-and-effect diagrams, check sheets, control charts, histograms, Pareto charts and scatter diagrams. The seventh item varies across lists: stratification, a flowchart or a run chart may appear.
-
-Choose the view the investigation needs, then collect the records that can support it.
 
 ## Match the question to the tool
 
