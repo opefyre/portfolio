@@ -1,6 +1,7 @@
 ---
 title: How to improve inventory management: diagnose the shortage first
 date: 2026-10-19
+updated: 2026-12-17
 summary: Use one stock review to separate inaccurate records, replenishment problems and excess inventory. Choose useful KPIs and check the result of a policy change.
 seoTitle: Improve inventory management: a worked example
 seoDescription: Use one stock review to separate inaccurate records, replenishment problems and excess inventory. Choose useful KPIs and check the result of a policy change.
@@ -18,6 +19,8 @@ Increasing safety stock might help a genuine replenishment gap. It will not expl
 [ASCM's dictionary](https://learn.ascm.org/sfc/servlet.shepherd/document/download/069R3000006PlDHIA0?operationContext=S1#page=97) defines inventory management around planning and controlling stock. Its accuracy definition compares on-hand quantity with the recorded balance. Let's use one fictional distributor to make those checks concrete.
 
 ## Establish what is actually usable
+
+Vrolen’s [inventory primer](https://www.youtube.com/watch?v=cXGKODuy25o) explains where raw materials, work in process and finished goods sit in the flow of work.
 
 For part A, a count confirms 18 usable units, no stock in quarantine and no other storage location. Records show 30 because a 12-unit issue was not posted. Correct that transaction through the normal approval route, then investigate why it was missed.
 

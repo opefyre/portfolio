@@ -1,6 +1,7 @@
 ---
 title: How to recover a delayed project without hiding the delay
 date: 2026-10-19
+updated: 2026-12-17
 summary: Rebuild a delayed project from verified remaining work. Compare extra resources, reduced scope and a revised date without erasing the original baseline.
 seoTitle: How to recover a delayed project: a worked plan
 seoDescription: Rebuild a delayed project from verified remaining work. Compare extra resources, reduced scope and a revised date without erasing the original baseline.
@@ -54,6 +55,8 @@ That gives **2 + 4 + 3 + 1 = 10 days**. The deferred feature still needs a later
 | Defer the optional feature | Day 10 | 2 working days | Approve reduced scope and the later feature plan |
 
 These are separate alternatives. Their estimates cannot simply be combined without reviewing dependencies, workload and test coverage again.
+
+Use the [Project Delay Lab](/tools/project-delay-lab/) to test where a two-day reduction brings the finish date forward.
 
 ## Do not cut the evidence to improve the date
 

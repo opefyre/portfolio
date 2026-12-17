@@ -1,6 +1,7 @@
 ---
 title: Jidoka vs andon: meanings, differences and an example
 date: 2026-10-15
+updated: 2026-12-17
 summary: A missing washer raises a signal. The next cycle is still possible. Follow the difference between noticing a problem and having a defined stop, help and restart response.
 seoTitle: Jidoka vs andon: meaning, differences and example
 seoDescription: Understand jidoka and andon through a missing-component example. Follow detection, signalling, a controlled stop, help and the evidence needed before restart.
@@ -45,6 +46,8 @@ In the first arrangement, the light may be perfectly visible while the next acti
 In the second, the operator knows how to request help and keep the unit at the control point. The team lead knows the call is theirs to answer. The process owner has defined what evidence is required before work resumes.
 
 The [poka-yoke example](/notes/poka-yoke-mistake-proofing/) looks at what a particular device can prevent or detect. Jidoka adds the wider operating question: how do detection, stopping, support and learning work together?
+
+Vrolen’s [jidoka and andon video](https://www.youtube.com/watch?v=pbiXy83wgd0) walks through a line stop and what the team does before restarting.
 
 ## Andon calls, stop rules and restart checks
 

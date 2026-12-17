@@ -1,7 +1,7 @@
 ---
 title: 5S methodology: make the packing station easier to use
 date: 2026-10-14
-updated: 2026-11-11
+updated: 2026-12-17
 summary: The bench is clean, but the scanner is missing and two label versions sit together. Follow the five steps of 5S and test whether the proposed station helps.
 seoTitle: 5S methodology: steps and a workplace example
 seoDescription: Learn Sort, Set in order, Shine, Standardize and Sustain through a packing station. Compare layouts and inspect missing tools, label mix-ups and refill rules.
@@ -71,6 +71,8 @@ After the trial, use the same definitions and observation method. Check with ope
 Minutes spent searching could become time available for other work. That doesn't automatically reduce payroll or increase shipments. Follow the effect into the work cycle before calling it a financial benefit.
 
 A small [PDCA trial](/notes/pdca-cycle-example/) is enough to structure that comparison. There is no need to invent a percentage improvement for the launch slide.
+
+Try the layout change in [Move Less](/tools/move-less/). Move supplies around the bench and compare walking distance for the same picks.
 
 ## Sustain: make the shift check worth doing
 

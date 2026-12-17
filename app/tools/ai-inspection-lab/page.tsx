@@ -8,8 +8,8 @@ import Simulation from '@/components/tools/ai-inspection-lab/Simulation';
 import '@/components/tools/LabHero.css';
 
 const title = "AI Inspection Lab";
-const seoTitle = "AI Inspection Lab: compare camera settings";
-const description = "Adjust inspection strictness on the same batch of parts. See which cracks the camera misses and how many good parts need a second check.";
+const seoTitle = "AI Visual Inspection Threshold Simulator";
+const description = "Change the inspection threshold for a batch of parts. Count missed cracks and good parts sent for review as you make the camera more or less strict.";
 const url = '/tools/ai-inspection-lab/';
 const hero = heroes['ai-inspection-lab'];
 export const metadata: Metadata = {
@@ -20,8 +20,8 @@ export const metadata: Metadata = {
 };
 const guide: Note = {
   slug:'ai-inspection-lab', title, seoTitle, seoDescription:description,
-  date:'2026-12-07', updated:'2026-12-07', status:'published', topic:"Industrial AI",
-  summary:description,
+  date:'2026-12-07', updated:'2026-12-17', status:'published', topic:"Industrial AI",
+  summary:"Set the camera’s inspection threshold and see which parts need review.",
   html:'', readingMinutes:1, words:200, keywords:["AI Inspection Lab"], toc:[], videos:[],
 };
 export default function Page() {

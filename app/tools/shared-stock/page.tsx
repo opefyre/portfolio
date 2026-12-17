@@ -8,8 +8,8 @@ import Simulation from '@/components/tools/shared-stock/Simulation';
 import '@/components/tools/LabHero.css';
 
 const title = "Shared Stock";
-const seoTitle = "Shared Stock: compare two inventory layouts";
-const description = "Compare two shops with six boxes each against one shared supply of twelve. Change the orders and see which customers each layout can serve.";
+const seoTitle = "Inventory Risk Pooling Simulator";
+const description = "Compare separate stock with shared inventory across two shops. Change their orders and see how many each setup can fill with the same 12 units.";
 const url = '/tools/shared-stock/';
 const hero = heroes['shared-stock'];
 export const metadata: Metadata = {
@@ -20,8 +20,8 @@ export const metadata: Metadata = {
 };
 const guide: Note = {
   slug:'shared-stock', title, seoTitle, seoDescription:description,
-  date:'2026-12-07', updated:'2026-12-07', status:'published', topic:"Supply chain",
-  summary:description,
+  date:'2026-12-07', updated:'2026-12-17', status:'published', topic:"Supply chain",
+  summary:"Compare separate stock and shared inventory across two shops.",
   html:'', readingMinutes:1, words:200, keywords:["Shared Stock"], toc:[], videos:[],
 };
 export default function Page() {

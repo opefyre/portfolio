@@ -8,8 +8,8 @@ import { ProjectDelayLab } from '@/components/tools/ProjectDelayLab';
 import '@/components/tools/LabHero.css';
 
 const title = "Project Delay Lab";
-const seoTitle = "Project Delay Lab: free 3D schedule simulator";
-const description = "Add a project delay, choose where to recover two days and see which change brings the finish date forward in a free 3D project simulator.";
+const seoTitle = "Critical Path Simulator for Project Delays";
+const description = "Delay one of two parallel tasks, then cut two days from either one. See which change moves the testing start and the project finish.";
 const url = '/tools/project-delay-lab/';
 const hero = heroes['project-delay-lab'];
 export const metadata: Metadata = {
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 };
 const guide: Note = {
   slug:'project-delay-lab', title, seoTitle, seoDescription:description,
-  date:'2026-12-03', updated:'2026-12-03', status:'published', topic:"Project management",
+  date:'2026-12-03', updated:'2026-12-17', status:'published', topic:"Project management",
   summary:"Shorten a task and watch whether testing starts sooner or the finish date stays put.",
   html:'', readingMinutes:1, words:200, keywords:["project delay simulator", "critical path tool", "project schedule recovery"], toc:[], videos:[],
 };

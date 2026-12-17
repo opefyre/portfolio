@@ -1,7 +1,7 @@
 ---
 title: Critical path method: a 39-day project, step by step
 date: 2026-09-29
-updated: 2026-10-23
+updated: 2026-12-17
 summary: How to find the critical path by hand: build the network, run the forward and backward pass, calculate float, and use the result to decide where extra effort actually shortens a project.
 status: published
 topic: Project management
@@ -120,6 +120,8 @@ Recalculate the same network after each proposed change:
 After cutting D to 9 days, C has only 1 day of float left. Reducing D below 8 days leaves the path through C controlling the finish. Recalculate both passes before paying for a further reduction in D.
 
 The other lesson is where *not* to spend. Adding people to write the training material (E) would cost money and change nothing, because E wasn't holding the project back.<span id="five-mistakes-i-see-most-often"></span>
+
+Try shortening a task in the [Project Delay Lab](/tools/project-delay-lab/) and check whether the finish date moves.
 
 ## Five planning mistakes to check
 

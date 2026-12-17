@@ -2,7 +2,7 @@
 title: Value stream mapping example: 40 minutes of work, 10 days of waiting
 date: 2026-10-03
 summary: Follow an order from release to dispatch. Map its work, queues and instructions, then compare speeding up one task with changing the wait between tasks.
-updated: 2026-11-11
+updated: 2026-12-17
 status: published
 topic: Operational excellence
 keywords: value stream mapping example, current state value stream map, value stream mapping lead time, value stream mapping template Excel, VSM cycle time vs lead time
@@ -123,6 +123,8 @@ Now test a different assumption: the final wait falls from five working days to 
 This comparison is a reason to investigate the final wait. It is not evidence that the team can remove four days just by asking it to work differently.
 
 Faster preparation may improve throughput if that stage constrains the operation. A large downstream queue may reflect a slow check, a release rule, a shipment schedule or several causes. Queue size alone cannot distinguish them.
+
+The [batch vs one-piece flow simulator](/tools/batch-vs-flow/) isolates one kind of wait. Change the size of the group moving between steps and compare when the order finishes.
 
 ## Turn the future map into a test
 

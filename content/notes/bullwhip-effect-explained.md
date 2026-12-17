@@ -1,7 +1,7 @@
 ---
 title: The bullwhip effect: why orders swing more than sales
 date: 2026-10-14
-updated: 2026-10-23
+updated: 2026-12-17
 summary: Customers buy about 100 units a week. The manufacturer sees orders of 400, then nothing. Follow the order batches to see how the same demand becomes a very different signal.
 seoTitle: Bullwhip effect: a worked supply chain example
 seoDescription: Understand the bullwhip effect with an interactive example. See how order batching changes the demand signal, why it happens and what to investigate.
@@ -45,6 +45,8 @@ If the distributor still releases orders every four weeks, more frequent retaile
 When both order weekly, the order series matches customer purchases in this example. That result follows from our deliberately simple rule: pass on the exact quantity purchased, without forecasting, stock adjustments or other constraints.
 
 It doesn't establish that weekly ordering would eliminate the bullwhip effect in a real supply chain. It isolates one mechanism so we can discuss the others clearly.
+
+Vrolen’s [bullwhip effect video](https://www.youtube.com/watch?v=Axil0DaEUiI) shows how a small change in customer demand can turn into much larger orders upstream.
 
 ## Why businesses create these patterns
 

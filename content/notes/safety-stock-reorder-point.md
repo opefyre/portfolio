@@ -1,7 +1,7 @@
 ---
 title: Safety stock formula: how much to hold and when to reorder
 date: 2026-09-29
-updated: 2026-12-11
+updated: 2026-12-17
 summary: Calculate safety stock and the reorder point for one spare part. Compare demand and supplier delays, distinguish cycle service from fill rate, and price a higher service target.
 status: published
 topic: Supply chain
@@ -16,6 +16,8 @@ searchAliases: safety stock formula|stockout prevention,reorder & safety stock,,
 The calculation below follows one spare part. Allowing for variable supplier lead time raises its safety stock from 148 to 422 units and sets its reorder point at 1,502 units.
 
 For an ecommerce item, use demand for the stock that actually fulfils those orders. If two channels draw from one shelf, include both when calculating its reorder point. Count the days until a replenishment is available to pick. A promised dispatch date alone leaves out the rest of the wait.
+
+Vrolen’s [safety stock video](https://www.youtube.com/watch?v=84Vw90LFdwU) explains why teams keep extra inventory when demand or deliveries vary.
 
 ## Safety stock formula: which one to use?
 

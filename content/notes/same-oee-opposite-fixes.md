@@ -1,7 +1,7 @@
 ---
 title: Same OEE, opposite fixes: turning the percentage back into minutes
 date: 2026-09-28
-updated: 2026-11-11
+updated: 2026-12-17
 summary: Two machines can report the same OEE and need completely different work. Here's how I turn the score back into minutes a team can act on.
 status: published
 topic: Operational excellence
@@ -81,6 +81,8 @@ Even the biggest loss isn't automatically the best thing to fix. Before committi
 4. **Which result would the change improve?** Check good output, lead time and delivery, alongside any safety or quality requirement that needs attention.
 
 That third question is where OEE and flow meet, and it's the subject of my note on [why busy machines make customers wait](/notes/busy-machines-slower-orders/).
+
+Use the [production bottleneck simulator](/tools/bottleneck-finder/) to speed up one station and see whether the whole line finishes sooner.
 
 ## Where software can help
 

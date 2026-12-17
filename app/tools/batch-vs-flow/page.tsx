@@ -6,8 +6,8 @@ import { NoteHero } from '@/components/notes/NoteHero';
 import { BatchFlow } from '@/components/tools/BatchFlow';
 
 const title = 'Batch vs one-piece flow';
-const seoTitle = 'Batch vs one-piece flow: free interactive tool';
-const description = 'Compare batch transfer and one-piece flow in a free 3D tool. Change group sizes and step times to see how waiting affects order completion.';
+const seoTitle = "Batch vs One-Piece Flow Simulator";
+const description = "Compare batch and one-piece flow on the same three-step line. Change the transfer size and see when the first part and the full order finish.";
 const hero = heroes['batch-vs-flow'];
 const url = '/tools/batch-vs-flow/';
 export const metadata: Metadata = {
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 };
 const guide: Note = {
   slug:'batch-vs-flow', title, seoTitle, seoDescription:description,
-  date:'2026-11-25', updated:'2026-11-25', status:'published', topic:'Operational excellence',
+  date:'2026-11-25', updated:'2026-12-17', status:'published', topic:'Operational excellence',
   summary:'Compare moving ten pieces together with passing smaller groups to the next step.',
   html:'', readingMinutes:1, words:160, keywords:['batch vs one-piece flow','transfer batch size','one-piece flow simulator'], toc:[], videos:[],
 };

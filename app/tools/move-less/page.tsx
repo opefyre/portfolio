@@ -8,8 +8,8 @@ import Simulation from '@/components/tools/move-less/Simulation';
 import '@/components/tools/LabHero.css';
 
 const title = "Move Less";
-const seoTitle = "Move Less: packing bench layout simulator";
-const description = "Move boxes, tape and labels closer to a packing bench. Compare the walking distance for the same six pickups and follow each return trip.";
+const seoTitle = "Packing Station Layout Simulator for 5S";
+const description = "Move boxes, tape and labels closer to the packing station. Play the pick route and compare metres walked per order.";
 const url = '/tools/move-less/';
 const hero = heroes['move-less'];
 export const metadata: Metadata = {
@@ -20,8 +20,8 @@ export const metadata: Metadata = {
 };
 const guide: Note = {
   slug:'move-less', title, seoTitle, seoDescription:description,
-  date:'2026-12-07', updated:'2026-12-07', status:'published', topic:"Continuous improvement",
-  summary:description,
+  date:'2026-12-07', updated:'2026-12-17', status:'published', topic:"Continuous improvement",
+  summary:"Rearrange a packing station and see how much walking you save.",
   html:'', readingMinutes:1, words:200, keywords:["Move Less"], toc:[], videos:[],
 };
 export default function Page() {

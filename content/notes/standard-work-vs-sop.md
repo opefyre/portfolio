@@ -1,7 +1,7 @@
 ---
 title: Standard work vs SOP: a packing-station example
 date: 2026-10-14
-updated: 2026-11-11
+updated: 2026-12-17
 summary: The procedure is approved, but each shift packs differently. Use one work cycle to see what sequence, timing and in-process stock add to the instructions.
 seoTitle: Standard work vs SOP: a practical comparison
 seoDescription: Compare standard work, SOPs and work instructions through a packing example. Explore takt time, overlapping machine work and the stock needed at the station.
@@ -70,6 +70,8 @@ Moving materials closer may still be worthwhile. In this example, though, you ca
 The demand setting raises a different question. At 560 cartons per day, takt becomes 45 seconds. Our 48-second cycle no longer fits that pace, even though the instructions haven't changed.
 
 That needs a review of the work, equipment and available capacity. Changing the number on the target board doesn't make the sequence faster. Check variation and interruptions too; a nominal cycle below takt isn't a promise that the whole day will meet demand.
+
+In the [packing station layout simulator](/tools/move-less/), move supplies closer to the bench and compare walking distance for the same order.
 
 ## Show the stock that makes the sequence possible
 

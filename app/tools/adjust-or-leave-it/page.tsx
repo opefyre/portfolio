@@ -8,8 +8,8 @@ import { AdjustOrLeaveIt } from '@/components/tools/AdjustOrLeaveIt';
 import '@/components/tools/LabHero.css';
 
 const title = "Adjust or Leave It?";
-const seoTitle = "Deming funnel experiment: adjust or leave it?";
-const description = "Watch Deming’s funnel experiment in 3D. Compare leaving a setting alone with adjusting after every miss, then test a lasting change.";
+const seoTitle = "Deming Funnel Experiment Simulator";
+const description = "Run Deming’s funnel experiment. Compare adjusting after every miss with leaving the setting alone, then see what happens when the process shifts.";
 const url = '/tools/adjust-or-leave-it/';
 const hero = heroes['adjust-or-leave-it'];
 export const metadata: Metadata = {
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 };
 const guide: Note = {
   slug:'adjust-or-leave-it', title, seoTitle, seoDescription:description,
-  date:'2026-12-03', updated:'2026-12-03', status:'published', topic:"Continuous improvement",
+  date:'2026-12-03', updated:'2026-12-17', status:'published', topic:"Continuous improvement",
   summary:"Adjusting after every small miss can make a steady process less consistent. Watch it happen.",
   html:'', readingMinutes:1, words:200, keywords:["Deming funnel experiment", "process variation", "overadjustment"], toc:[], videos:[],
 };
