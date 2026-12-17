@@ -36,7 +36,7 @@ function Lab(){
  const current=decisions[Math.min(39,completedAt(time))],phase=time%1,showDecision=phase>=.58;
  const summary=n.checked===0?'The camera checks each part, then passes it or holds it for review.':`${n.missed} cracked ${n.missed===1?'part':'parts'} passed. ${n.goodHeld} good ${n.goodHeld===1?'part needs':'parts need'} review.`;
  return <section id="lab" className="lab" aria-labelledby="lab-title" data-tool-module="ai-inspection-lab">
- <div className="lab-heading"><div><span className="eyebrow">Try it</span><h2 id="lab-title">Catch the cracks. Check the extra work.</h2></div><p>Move the slider. Try to catch every crack, then count the good parts waiting for review.</p></div>
+ <div className="lab-heading"><div><span className="eyebrow">Try it</span><h2 id="lab-title">Compare inspection thresholds</h2></div><p>Move the slider to change which parts the camera flags. Compare the cracks it misses with the good parts it sends for review.</p></div>
  <div className="controls" aria-label="Inspection controls">
   <div className="choices"><div className="strictness"><label htmlFor="strictness">How cautious is the camera? <output htmlFor="strictness">{strictness}</output></label><input id="strictness" type="range" min="0" max="100" step="1" value={strictness} onChange={e=>changeStrictness(Number(e.target.value))} aria-valuetext={`${strictness} out of 100; higher holds more parts`}/><div className="range-ends"><span>Hold fewer</span><span>Hold more</span></div></div>
   <div className="batch-choice"><label htmlFor="batch">Batch</label><select id="batch" value={batch} onChange={e=>changeBatch(e.target.value as Batch)}><option value="four">4 cracked in 40</option><option value="sixteen">16 cracked in 40</option></select></div>

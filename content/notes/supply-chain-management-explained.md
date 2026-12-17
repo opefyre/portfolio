@@ -1,6 +1,7 @@
 ---
 title: What is supply chain management? Follow one customer order
 date: 2026-10-19
+updated: 2026-12-17
 summary: Follow one customer order from demand and purchasing to delivery and returns. Learn how supply chain management differs from logistics and procurement.
 seoTitle: Supply chain management explained with an example
 seoDescription: Follow one customer order from demand and purchasing to delivery and returns. Learn how supply chain management differs from logistics and procurement.
@@ -26,6 +27,8 @@ Sales also needs to know whether the customer accepts a split delivery. Sixty pu
 A forecast helps prepare stock before orders arrive. It is not another order to add on top of the same demand. The [sales and operations planning example](/notes/sales-operations-planning-explained/) connects expected demand with supply and capacity over a longer horizon.
 
 ::figure paa-order-network | Fictional pump order. Goods move towards the customer, requirements and status move between partners, and payment follows agreed commercial terms. Returns can move goods back. Arrows show relationships, not transport times or payment deadlines.
+
+Vrolen’s [supply chain video](https://www.youtube.com/watch?v=lh6WUxRVVSk) follows an order across the teams that get it to the customer.
 
 ## Purchasing and logistics handle different parts
 

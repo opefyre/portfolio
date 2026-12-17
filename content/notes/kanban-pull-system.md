@@ -1,7 +1,7 @@
 ---
 title: Kanban explained: follow the signal that replaces a box
 date: 2026-10-14
-updated: 2026-11-11
+updated: 2026-12-17
 summary: A box leaves the parts shelf. What tells the upstream team to replace it? Follow the material and its signal separately to see how Kanban controls replenishment.
 seoTitle: Kanban pull system explained with an example
 seoDescription: Follow a container and its Kanban signal through a pull system. See what authorises replenishment, why pull still holds stock and how delays cause shortages.
@@ -58,6 +58,8 @@ If the upstream machine stops, the returned card can wait without producing a si
 Adding cards allows more replenishment stock or work into the loop. It does not repair the machine, shorten a changeover or make the transport route reliable. The [SMED example](/notes/smed-changeover-smaller-batches/) shows how changeover work can affect how often a process can replenish.
 
 The loop therefore needs a response when a card is late, a box contains the wrong part or stock is missing. Decide who investigates and how assembly gets help. An undocumented emergency batch can obscure the very shortage the signals are meant to expose.
+
+Use the [queue simulator](/tools/queue-capacity/) to see how the same work can pile up when it arrives in groups. The timing matters even if the bench has enough capacity for the hour.
 
 ## When should the signal return?
 

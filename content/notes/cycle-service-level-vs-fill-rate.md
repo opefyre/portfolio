@@ -1,6 +1,7 @@
 ---
 title: Cycle service level vs fill rate: count cycles and units separately
 date: 2026-10-14
+updated: 2026-12-17
 summary: One item has an 80% cycle service level and a 90% unit fill rate. Both are correct. Five replenishment cycles show what each number measures and what it misses.
 seoTitle: Cycle service level vs fill rate: worked example
 seoDescription: Compare cycle service level and unit fill rate using five replenishment cycles. Explore shortage size, different denominators and what a service target means.
@@ -52,6 +53,8 @@ With two units short in every cycle, all five cycles fail. Observed cycle servic
 With only two units short in the fifth cycle, cycle service level returns to 80% and unit fill rate rises to 98%. The cycle count hasn't noticed that the shortage became smaller. The quantity measure has.
 
 Neither result tells you the whole customer experience. Ten missing units could affect one customer or several. The history needs order and line identities before you can calculate those measures.
+
+The [inventory risk pooling simulator](/tools/shared-stock/) lets you compare how many orders two shops can fill from separate shelves or one shared stock.
 
 ## Unit, line and order fill rates are different too
 

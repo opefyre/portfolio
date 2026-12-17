@@ -1,6 +1,7 @@
 ---
 title: Lessons learned example: make the next project use the lesson
 date: 2026-10-15
+updated: 2026-12-17
 summary: “Involve IT earlier” sounds sensible, but gives the next team little to act on. Turn one integration delay into a specific check that another project can use.
 seoTitle: Lessons learned example: from report to reuse
 seoDescription: Write useful project lessons learned. Follow an integration delay from evidence to a changed readiness check, an owner and reuse in the next project.
@@ -73,6 +74,8 @@ A retrospective is a discussion of how a team worked and what it should change. 
 A lesson can emerge from that discussion, an incident or an ordinary milestone review. The wider learning process includes preserving enough context, finding the next relevant team and checking application. A meeting cannot perform all of those steps by itself.
 
 For the access problem, agree the readiness change as soon as the gap is understood. There is no benefit in waiting for project closure while another team is planning the same interface.
+
+Vrolen’s [after-action review video](https://www.youtube.com/watch?v=WYYks4aS9OQ) shows how a team turns an observation into a change for the next project.
 
 ## Put the lesson where the next decision happens
 

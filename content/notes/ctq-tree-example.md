@@ -1,7 +1,7 @@
 ---
 title: Critical-to-quality (CTQ) tree: a worked customer requirements example
 date: 2026-10-15
-updated: 2026-12-11
+updated: 2026-12-17
 summary: A customer asks for reliable deliveries. Does that mean earlier, within a receiving window, complete or usable? Build a CTQ tree before deciding what to measure.
 seoTitle: CTQ tree example: voice of the customer to CTQ
 seoDescription: Build a CTQ tree from customer feedback. Turn reliable delivery into agreed timing, quantity and condition requirements, then test the same shipment.
@@ -89,6 +89,8 @@ For a production characteristic, the next question may be whether the process ca
 A delivery discussion does not need a large tree. For this customer, three clear branches expose the important disagreement. Take those definitions back to the people receiving the goods before spending time improving the wrong version of reliability.
 
 Further reading: [Build a Manufacturing KPI Tree and Check Its Links](https://vrolen.com/blog/manufacturing-kpi-tree/) on Vrolen.
+
+When the team needs to decide which design targets to prioritise, Vrolen’s [House of Quality video](https://www.youtube.com/watch?v=B6AHPDdixiA) shows how to compare them against customer needs.
 
 ## Sources and example notes
 

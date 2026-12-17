@@ -1,7 +1,7 @@
 ---
 title: Design of experiments: a factorial example with two settings
 date: 2026-10-15
-updated: 2026-10-23
+updated: 2026-12-17
 summary: A higher temperature improves one seal and weakens another. A small factorial experiment shows why changing one setting at a time can miss the relationship.
 seoTitle: Design of experiments: a worked factorial example
 seoDescription: Learn DOE through a two-factor sealing example. Compare all four settings, inspect repeated readings and see what an interaction changes in the decision.
@@ -50,6 +50,8 @@ At 20 packs/min, the readings average 20 N at 160°C and 26 N at 180°C. The tem
 At 30 packs/min, the corresponding averages are 18 N and 14 N. The same increase subtracts **4 N**.
 
 The difference between those temperature changes is 6 − (−4) = 10 N. That describes how much the temperature change differs between the two speeds. A real study also needs to estimate uncertainty around it.
+
+Vrolen’s [factorial experiment video](https://www.youtube.com/watch?v=dgsf83f9Ilc) uses a worked example to show what you can miss when you change one setting at a time.
 
 ## Why changing one factor at a time can mislead
 

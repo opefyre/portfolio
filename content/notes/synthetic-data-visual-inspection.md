@@ -1,6 +1,7 @@
 ---
 title: Synthetic data for visual inspection explained
 date: 2026-10-25
+updated: 2026-12-17
 summary: Learn how synthetic data supports visual inspection training, why generated variation can help, and why real test evidence still matters.
 seoTitle: Synthetic data for visual inspection explained
 seoDescription: Learn how synthetic data supports visual inspection training, why generated variation can help, and why real test evidence still matters.
@@ -44,6 +45,8 @@ A detector trained to locate cans has not thereby been validated to detect crack
 Use independent captured examples covering relevant products, operating states and defects. Record performance separately for important defect categories; a combined measure can conceal a weak category.
 
 The [inspection business case](/notes/ai-visual-inspection-roi/) shows why the rate of good parts flagged matters alongside defects caught. Generated examples selected to contain many defects do not establish how often each outcome occurs in ordinary production.
+
+Try the [AI visual inspection threshold simulator](/tools/ai-inspection-lab/) to see how changing the cutoff affects missed defects and the number of good parts sent for review.
 
 ## Keep the evidence beside the model
 

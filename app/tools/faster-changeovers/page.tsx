@@ -8,8 +8,8 @@ import { FasterChangeovers } from '@/components/tools/FasterChangeovers';
 import '@/components/tools/LabHero.css';
 
 const title = "Faster Changeovers";
-const seoTitle = "Faster Changeovers: a free 3D SMED simulator";
-const description = "Prepare the next job while a machine runs. Try a 3D changeover comparison, move preparation before the stop and see how much downtime remains.";
+const seoTitle = "SMED Simulator for Faster Changeovers";
+const description = "Compare two machine changeovers. Move tool and material preparation before the stop and see how many minutes of downtime you save.";
 const url = '/tools/faster-changeovers/';
 const hero = heroes['faster-changeovers'];
 export const metadata: Metadata = {
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 };
 const guide: Note = {
   slug:'faster-changeovers', title, seoTitle, seoDescription:description,
-  date:'2026-12-03', updated:'2026-12-03', status:'published', topic:"Continuous improvement",
+  date:'2026-12-03', updated:'2026-12-17', status:'published', topic:"Continuous improvement",
   summary:"Prepare the next job before the machine stops. See how the same work can leave it idle for less time.",
   html:'', readingMinutes:1, words:200, keywords:["SMED simulator", "changeover time reduction", "external setup"], toc:[], videos:[],
 };

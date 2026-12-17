@@ -1,6 +1,7 @@
 ---
 title: Which control chart to use: a practical guide
 date: 2026-10-25
+updated: 2026-12-17
 summary: Choose a control chart using measurement type, subgroup design and denominator. Compare I-MR, Xbar-R, Xbar-S, p, np, c and u charts.
 seoTitle: Which control chart to use: a practical guide
 seoDescription: Choose a control chart using measurement type, subgroup design and denominator. Compare I-MR, Xbar-R, Xbar-S, p, np, c and u charts.
@@ -61,6 +62,8 @@ Record what one observation represents, when it is collected, the subgroup or de
 Then choose the chart and its baseline. Preserve the source observations so a later analyst can reconstruct what each plotted point means.
 
 Further reading: [Control Charts: When Should You Adjust the Process?](https://vrolen.com/blog/control-charts-manufacturing/) on Vrolen.
+
+Try the [Deming funnel experiment](/tools/adjust-or-leave-it/) to see what happens when you adjust a stable process after every miss.
 
 ## Sources
 

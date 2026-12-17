@@ -1,6 +1,7 @@
 ---
 title: Heijunka explained: production levelling with a worked example
 date: 2026-10-15
+updated: 2026-12-17
 summary: Orders vary from 60 to 160 pieces a day. A level plan makes 100 each day. Follow the finished stock to see how much buffer makes that week work.
 seoTitle: Heijunka: production levelling with an example
 seoDescription: Learn heijunka with a five-day production plan. Compare uneven orders with level output, change starting stock and follow the first shortage.
@@ -79,6 +80,8 @@ The [SMED example](/notes/smed-changeover-smaller-batches/) follows that changeo
 :::link https://vrolen.com/blog/heijunka-production-leveling/ | See heijunka with more than one product
 Vrolen's separate A, A, B, C example builds container quantities and a repeating sequence. It extends the quantity-only example here into product mix.
 :::
+
+The [SMED changeover simulator](/tools/faster-changeovers/) shows how moving preparation before a stop cuts the time between products.
 
 ## Check what would break the pattern
 

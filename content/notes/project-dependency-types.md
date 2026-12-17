@@ -1,6 +1,7 @@
 ---
 title: Project dependencies: what FS, SS, FF and SF actually mean
 date: 2026-10-14
+updated: 2026-12-17
 summary: A dependency connects task starts or finishes. Four timelines show how the link changes the earliest allowed dates, and why overlapping bars don't prove the work can overlap.
 seoTitle: Project dependencies: FS, SS, FF and SF explained
 seoDescription: Learn four project dependency types with examples and interactive timelines. Compare FS, SS, FF and SF, add lag and see which task endpoint each rule controls.
@@ -79,6 +80,8 @@ When a supplier date or deliverable changes, update the relevant activity and re
 For the next schedule review, choose one overlap and ask the receiving team what must be ready before its work can start, and what must be true before it can finish. Put those conditions into the plan. The dates become much easier to defend when the dependency describes a handoff people recognise.
 
 Further reading: [Critical Path and Critical Chain When Projects Share People](https://vrolen.com/blog/critical-path-critical-chain/) on Vrolen.
+
+Use the [critical path simulator](/tools/project-delay-lab/) to shorten one of two parallel tasks and see whether testing and handover move forward.
 
 ## Sources and example notes
 

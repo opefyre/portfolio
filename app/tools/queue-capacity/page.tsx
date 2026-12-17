@@ -6,8 +6,8 @@ import { NoteHero } from '@/components/notes/NoteHero';
 import { QueueCapacity } from '@/components/tools/QueueCapacity';
 
 const title = 'Queue and Capacity Playground';
-const seoTitle = 'Queue and capacity: free 3D waiting-time simulator';
-const description = 'See why queues form even with spare capacity. Compare even and grouped arrivals in a free 3D tool. Change job numbers and work times.';
+const seoTitle = "Queue Simulator for Arrival Rates and Waiting Time";
+const description = "Compare evenly spaced and grouped arrivals. Change jobs per hour and processing time to see how long work waits, even when there is spare capacity.";
 const hero = heroes['queue-capacity'];
 const url = '/tools/queue-capacity/';
 export const metadata: Metadata = {
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 };
 const guide: Note = {
   slug:'queue-capacity', title, seoTitle, seoDescription:description,
-  date:'2026-11-25', updated:'2026-11-25', status:'published', topic:'Operational excellence',
+  date:'2026-11-25', updated:'2026-12-17', status:'published', topic:'Operational excellence',
   summary:'See how arrival timing changes waiting, even when the work fits into the hour.',
   html:'', readingMinutes:1, words:160, keywords:['queue simulator','capacity and waiting time','queueing simulation'], toc:[], videos:[],
 };

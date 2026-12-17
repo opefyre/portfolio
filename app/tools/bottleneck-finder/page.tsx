@@ -6,8 +6,8 @@ import { NoteHero } from '@/components/notes/NoteHero';
 import { BottleneckFinder } from '@/components/tools/BottleneckFinder';
 
 const title = 'Bottleneck Finder';
-const seoTitle = 'Bottleneck Finder: free 3D production line simulator';
-const description = 'Choose a step to speed up in a free 3D production line. Compare waiting pieces, finished output and completion time to find the bottleneck.';
+const seoTitle = "Production Bottleneck Simulator";
+const description = "Speed up one step on a three-station line. See where work piles up and which change makes all ten pieces finish sooner.";
 const hero = heroes['bottleneck-finder'];
 const url = '/tools/bottleneck-finder/';
 export const metadata: Metadata = {
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 };
 const guide: Note = {
   slug:'bottleneck-finder', title, seoTitle, seoDescription:description,
-  date:'2026-11-25', updated:'2026-11-25', status:'published', topic:'Operational excellence',
+  date:'2026-11-25', updated:'2026-12-17', status:'published', topic:'Operational excellence',
   summary:'Speed up one step and see how much sooner the whole order finishes.',
   html:'', readingMinutes:1, words:160, keywords:['bottleneck simulator','production bottleneck','theory of constraints tool'], toc:[], videos:[],
 };

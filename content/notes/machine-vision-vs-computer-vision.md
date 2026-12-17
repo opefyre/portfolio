@@ -1,7 +1,7 @@
 ---
 title: Machine vision vs computer vision explained
 date: 2026-10-25
-updated: 2026-12-11
+updated: 2026-12-17
 summary: Compare machine vision and computer vision through an inspection station. See how optics, image analysis and the physical response fit together.
 seoTitle: Machine vision vs computer vision explained
 seoDescription: Compare machine vision and computer vision through an inspection station. See how optics, image analysis and the physical response fit together.
@@ -52,6 +52,8 @@ Retain the image, part identity, model or rule version, output and verified outc
 The [IT/OT explanation](/notes/it-vs-ot-explained/) helps separate an analytical service from the physical control it supports. Define the response to a missing or late result before testing ordinary production.
 
 For the economics, return to the [inspection business case](/notes/ai-visual-inspection-roi/). Its fictional pilot flags 293 parts, including 198 good ones. The cost depends on whether those flags create a review, a stop or scrap.
+
+In the [AI Inspection Lab](/tools/ai-inspection-lab/), move the rejection threshold and see how many good parts you reject and how many defects you miss.
 
 Write the system boundary into the acceptance plan. Test image capture, analysis, part tracking and the physical response together before describing the station as an accepted inspection system.
 
